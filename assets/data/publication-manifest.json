@@ -14,8 +14,8 @@
       "zh",
       "es"
     ],
-    "article_topics_prepared": 16,
-    "article_pages_prepared": 80
+    "article_topics_prepared": 21,
+    "article_pages_prepared": 105
   },
   "items": [
     {
@@ -1897,6 +1897,206 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/commit/58109e5d4c3ed02493abd54c70546a7f1c2b2a35"
+    },
+    {
+      "id": "report-2026-11-29-gs01-ownership-and-authority-ko",
+      "date": "2026-11-29",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs01-ownership-and-authority-ko.html",
+      "channel": "web",
+      "language": "ko",
+      "status": "prepared"
+    },
+    {
+      "id": "report-2026-11-29-gs01-ownership-and-authority-en",
+      "date": "2026-11-29",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs01-ownership-and-authority-en.html",
+      "channel": "web",
+      "language": "en",
+      "status": "prepared"
+    },
+    {
+      "id": "report-2026-11-29-gs01-ownership-and-authority-ja",
+      "date": "2026-11-29",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs01-ownership-and-authority-ja.html",
+      "channel": "web",
+      "language": "ja",
+      "status": "prepared"
+    },
+    {
+      "id": "report-2026-11-29-gs01-ownership-and-authority-zh",
+      "date": "2026-11-29",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs01-ownership-and-authority-zh.html",
+      "channel": "web",
+      "language": "zh",
+      "status": "prepared"
+    },
+    {
+      "id": "report-2026-11-29-gs01-ownership-and-authority-es",
+      "date": "2026-11-29",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs01-ownership-and-authority-es.html",
+      "channel": "web",
+      "language": "es",
+      "status": "prepared"
+    },
+    {
+      "id": "report-2026-11-29-gs02-energy-profit-cycle-ko",
+      "date": "2026-11-29",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs02-energy-profit-cycle-ko.html",
+      "channel": "web",
+      "language": "ko",
+      "status": "prepared"
+    },
+    {
+      "id": "report-2026-11-29-gs02-energy-profit-cycle-en",
+      "date": "2026-11-29",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs02-energy-profit-cycle-en.html",
+      "channel": "web",
+      "language": "en",
+      "status": "prepared"
+    },
+    {
+      "id": "report-2026-11-29-gs02-energy-profit-cycle-ja",
+      "date": "2026-11-29",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs02-energy-profit-cycle-ja.html",
+      "channel": "web",
+      "language": "ja",
+      "status": "prepared"
+    },
+    {
+      "id": "report-2026-11-29-gs02-energy-profit-cycle-zh",
+      "date": "2026-11-29",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs02-energy-profit-cycle-zh.html",
+      "channel": "web",
+      "language": "zh",
+      "status": "prepared"
+    },
+    {
+      "id": "report-2026-11-29-gs02-energy-profit-cycle-es",
+      "date": "2026-11-29",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs02-energy-profit-cycle-es.html",
+      "channel": "web",
+      "language": "es",
+      "status": "prepared"
+    },
+    {
+      "id": "report-2026-11-29-gs03-retail-profit-quality-ko",
+      "date": "2026-11-29",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs03-retail-profit-quality-ko.html",
+      "channel": "web",
+      "language": "ko",
+      "status": "prepared"
+    },
+    {
+      "id": "report-2026-11-29-gs03-retail-profit-quality-en",
+      "date": "2026-11-29",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs03-retail-profit-quality-en.html",
+      "channel": "web",
+      "language": "en",
+      "status": "prepared"
+    },
+    {
+      "id": "report-2026-11-29-gs03-retail-profit-quality-ja",
+      "date": "2026-11-29",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs03-retail-profit-quality-ja.html",
+      "channel": "web",
+      "language": "ja",
+      "status": "prepared"
+    },
+    {
+      "id": "report-2026-11-29-gs03-retail-profit-quality-zh",
+      "date": "2026-11-29",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs03-retail-profit-quality-zh.html",
+      "channel": "web",
+      "language": "zh",
+      "status": "prepared"
+    },
+    {
+      "id": "report-2026-11-29-gs03-retail-profit-quality-es",
+      "date": "2026-11-29",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs03-retail-profit-quality-es.html",
+      "channel": "web",
+      "language": "es",
+      "status": "prepared"
+    },
+    {
+      "id": "report-2026-11-29-gs04-construction-balance-sheet-ko",
+      "date": "2026-11-29",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs04-construction-balance-sheet-ko.html",
+      "channel": "web",
+      "language": "ko",
+      "status": "prepared"
+    },
+    {
+      "id": "report-2026-11-29-gs04-construction-balance-sheet-en",
+      "date": "2026-11-29",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs04-construction-balance-sheet-en.html",
+      "channel": "web",
+      "language": "en",
+      "status": "prepared"
+    },
+    {
+      "id": "report-2026-11-29-gs04-construction-balance-sheet-ja",
+      "date": "2026-11-29",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs04-construction-balance-sheet-ja.html",
+      "channel": "web",
+      "language": "ja",
+      "status": "prepared"
+    },
+    {
+      "id": "report-2026-11-29-gs04-construction-balance-sheet-zh",
+      "date": "2026-11-29",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs04-construction-balance-sheet-zh.html",
+      "channel": "web",
+      "language": "zh",
+      "status": "prepared"
+    },
+    {
+      "id": "report-2026-11-29-gs04-construction-balance-sheet-es",
+      "date": "2026-11-29",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs04-construction-balance-sheet-es.html",
+      "channel": "web",
+      "language": "es",
+      "status": "prepared"
+    },
+    {
+      "id": "report-2026-11-29-gs05-capital-allocation-test-ko",
+      "date": "2026-11-29",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs05-capital-allocation-test-ko.html",
+      "channel": "web",
+      "language": "ko",
+      "status": "prepared"
+    },
+    {
+      "id": "report-2026-11-29-gs05-capital-allocation-test-en",
+      "date": "2026-11-29",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs05-capital-allocation-test-en.html",
+      "channel": "web",
+      "language": "en",
+      "status": "prepared"
+    },
+    {
+      "id": "report-2026-11-29-gs05-capital-allocation-test-ja",
+      "date": "2026-11-29",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs05-capital-allocation-test-ja.html",
+      "channel": "web",
+      "language": "ja",
+      "status": "prepared"
+    },
+    {
+      "id": "report-2026-11-29-gs05-capital-allocation-test-zh",
+      "date": "2026-11-29",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs05-capital-allocation-test-zh.html",
+      "channel": "web",
+      "language": "zh",
+      "status": "prepared"
+    },
+    {
+      "id": "report-2026-11-29-gs05-capital-allocation-test-es",
+      "date": "2026-11-29",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs05-capital-allocation-test-es.html",
+      "channel": "web",
+      "language": "es",
+      "status": "prepared"
     }
   ],
   "release_state": "published_verified",
