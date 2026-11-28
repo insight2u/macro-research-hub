@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-11-29",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-11-29T07:02:06+09:00",
+  "updated_at": "2026-11-29T07:03:52+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 0,
-    "article_pages_published": 0,
+    "article_topics_published": 16,
+    "article_pages_published": 80,
     "languages": [
       "ko",
       "en",
@@ -22,801 +22,881 @@
       "id": "report-2026-11-29-morning-briefing-ko",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-morning-briefing-ko.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "ko",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-morning-briefing-ko.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-morning-briefing-en",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-morning-briefing-en.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "en",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-morning-briefing-en.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-morning-briefing-ja",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-morning-briefing-ja.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "ja",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-morning-briefing-ja.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-morning-briefing-zh",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-morning-briefing-zh.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "zh",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-morning-briefing-zh.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-morning-briefing-es",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-morning-briefing-es.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "es",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-morning-briefing-es.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-consumer-sentiment-baseline-ko",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-consumer-sentiment-baseline-ko.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "ko",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-consumer-sentiment-baseline-ko.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-consumer-sentiment-baseline-en",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-consumer-sentiment-baseline-en.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "en",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-consumer-sentiment-baseline-en.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-consumer-sentiment-baseline-ja",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-consumer-sentiment-baseline-ja.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "ja",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-consumer-sentiment-baseline-ja.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-consumer-sentiment-baseline-zh",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-consumer-sentiment-baseline-zh.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "zh",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-consumer-sentiment-baseline-zh.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-consumer-sentiment-baseline-es",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-consumer-sentiment-baseline-es.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "es",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-consumer-sentiment-baseline-es.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-semiconductor-cluster-proof-ko",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-semiconductor-cluster-proof-ko.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "ko",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-semiconductor-cluster-proof-ko.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-semiconductor-cluster-proof-en",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-semiconductor-cluster-proof-en.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "en",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-semiconductor-cluster-proof-en.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-semiconductor-cluster-proof-ja",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-semiconductor-cluster-proof-ja.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "ja",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-semiconductor-cluster-proof-ja.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-semiconductor-cluster-proof-zh",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-semiconductor-cluster-proof-zh.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "zh",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-semiconductor-cluster-proof-zh.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-semiconductor-cluster-proof-es",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-semiconductor-cluster-proof-es.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "es",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-semiconductor-cluster-proof-es.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-hyundai-fine-proportionality-ko",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-hyundai-fine-proportionality-ko.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "ko",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-hyundai-fine-proportionality-ko.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-hyundai-fine-proportionality-en",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-hyundai-fine-proportionality-en.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "en",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-hyundai-fine-proportionality-en.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-hyundai-fine-proportionality-ja",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-hyundai-fine-proportionality-ja.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "ja",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-hyundai-fine-proportionality-ja.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-hyundai-fine-proportionality-zh",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-hyundai-fine-proportionality-zh.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "zh",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-hyundai-fine-proportionality-zh.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-hyundai-fine-proportionality-es",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-hyundai-fine-proportionality-es.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "es",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-hyundai-fine-proportionality-es.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-bus-wifi-shared-speed-ko",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-bus-wifi-shared-speed-ko.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "ko",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-bus-wifi-shared-speed-ko.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-bus-wifi-shared-speed-en",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-bus-wifi-shared-speed-en.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "en",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-bus-wifi-shared-speed-en.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-bus-wifi-shared-speed-ja",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-bus-wifi-shared-speed-ja.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "ja",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-bus-wifi-shared-speed-ja.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-bus-wifi-shared-speed-zh",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-bus-wifi-shared-speed-zh.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "zh",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-bus-wifi-shared-speed-zh.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-bus-wifi-shared-speed-es",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-bus-wifi-shared-speed-es.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "es",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-bus-wifi-shared-speed-es.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-retirement-income-gap-ko",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-retirement-income-gap-ko.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "ko",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-retirement-income-gap-ko.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-retirement-income-gap-en",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-retirement-income-gap-en.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "en",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-retirement-income-gap-en.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-retirement-income-gap-ja",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-retirement-income-gap-ja.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "ja",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-retirement-income-gap-ja.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-retirement-income-gap-zh",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-retirement-income-gap-zh.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "zh",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-retirement-income-gap-zh.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-retirement-income-gap-es",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-retirement-income-gap-es.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "es",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-retirement-income-gap-es.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-research-data-reproducibility-ko",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-research-data-reproducibility-ko.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "ko",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-research-data-reproducibility-ko.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-research-data-reproducibility-en",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-research-data-reproducibility-en.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "en",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-research-data-reproducibility-en.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-research-data-reproducibility-ja",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-research-data-reproducibility-ja.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "ja",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-research-data-reproducibility-ja.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-research-data-reproducibility-zh",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-research-data-reproducibility-zh.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "zh",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-research-data-reproducibility-zh.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-research-data-reproducibility-es",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-research-data-reproducibility-es.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "es",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-research-data-reproducibility-es.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-post-breach-scope-ko",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-post-breach-scope-ko.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "ko",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-post-breach-scope-ko.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-post-breach-scope-en",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-post-breach-scope-en.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "en",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-post-breach-scope-en.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-post-breach-scope-ja",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-post-breach-scope-ja.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "ja",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-post-breach-scope-ja.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-post-breach-scope-zh",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-post-breach-scope-zh.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "zh",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-post-breach-scope-zh.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-post-breach-scope-es",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-post-breach-scope-es.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "es",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-post-breach-scope-es.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-services-permit-cost-ko",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-services-permit-cost-ko.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "ko",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-services-permit-cost-ko.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-services-permit-cost-en",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-services-permit-cost-en.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "en",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-services-permit-cost-en.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-services-permit-cost-ja",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-services-permit-cost-ja.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "ja",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-services-permit-cost-ja.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-services-permit-cost-zh",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-services-permit-cost-zh.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "zh",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-services-permit-cost-zh.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-services-permit-cost-es",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-services-permit-cost-es.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "es",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-services-permit-cost-es.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-savings-after-window-ko",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-savings-after-window-ko.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "ko",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-savings-after-window-ko.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-savings-after-window-en",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-savings-after-window-en.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "en",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-savings-after-window-en.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-savings-after-window-ja",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-savings-after-window-ja.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "ja",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-savings-after-window-ja.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-savings-after-window-zh",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-savings-after-window-zh.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "zh",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-savings-after-window-zh.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-savings-after-window-es",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-savings-after-window-es.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "es",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-savings-after-window-es.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-film-home-a-loan-ko",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-film-home-a-loan-ko.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "ko",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-film-home-a-loan-ko.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-film-home-a-loan-en",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-film-home-a-loan-en.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "en",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-film-home-a-loan-en.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-film-home-a-loan-ja",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-film-home-a-loan-ja.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "ja",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-film-home-a-loan-ja.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-film-home-a-loan-zh",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-film-home-a-loan-zh.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "zh",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-film-home-a-loan-zh.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-film-home-a-loan-es",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-film-home-a-loan-es.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "es",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-film-home-a-loan-es.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-big-ocean-visible-music-ko",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-big-ocean-visible-music-ko.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "ko",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-big-ocean-visible-music-ko.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-big-ocean-visible-music-en",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-big-ocean-visible-music-en.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "en",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-big-ocean-visible-music-en.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-big-ocean-visible-music-ja",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-big-ocean-visible-music-ja.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "ja",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-big-ocean-visible-music-ja.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-big-ocean-visible-music-zh",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-big-ocean-visible-music-zh.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "zh",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-big-ocean-visible-music-zh.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-big-ocean-visible-music-es",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-big-ocean-visible-music-es.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "es",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-big-ocean-visible-music-es.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-kokujo-power-and-mystery-ko",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-kokujo-power-and-mystery-ko.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "ko",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-kokujo-power-and-mystery-ko.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-kokujo-power-and-mystery-en",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-kokujo-power-and-mystery-en.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "en",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-kokujo-power-and-mystery-en.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-kokujo-power-and-mystery-ja",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-kokujo-power-and-mystery-ja.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "ja",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-kokujo-power-and-mystery-ja.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-kokujo-power-and-mystery-zh",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-kokujo-power-and-mystery-zh.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "zh",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-kokujo-power-and-mystery-zh.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-kokujo-power-and-mystery-es",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-kokujo-power-and-mystery-es.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "es",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-kokujo-power-and-mystery-es.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-un181-vote-without-handover-ko",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-un181-vote-without-handover-ko.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "ko",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-un181-vote-without-handover-ko.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-un181-vote-without-handover-en",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-un181-vote-without-handover-en.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "en",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-un181-vote-without-handover-en.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-un181-vote-without-handover-ja",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-un181-vote-without-handover-ja.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "ja",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-un181-vote-without-handover-ja.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-un181-vote-without-handover-zh",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-un181-vote-without-handover-zh.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "zh",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-un181-vote-without-handover-zh.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-un181-vote-without-handover-es",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-un181-vote-without-handover-es.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "es",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-un181-vote-without-handover-es.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-seed-zero-shinn-announcement-ko",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-seed-zero-shinn-announcement-ko.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "ko",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-seed-zero-shinn-announcement-ko.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-seed-zero-shinn-announcement-en",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-seed-zero-shinn-announcement-en.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "en",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-seed-zero-shinn-announcement-en.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-seed-zero-shinn-announcement-ja",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-seed-zero-shinn-announcement-ja.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "ja",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-seed-zero-shinn-announcement-ja.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-seed-zero-shinn-announcement-zh",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-seed-zero-shinn-announcement-zh.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "zh",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-seed-zero-shinn-announcement-zh.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-seed-zero-shinn-announcement-es",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-seed-zero-shinn-announcement-es.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "es",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-seed-zero-shinn-announcement-es.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-housing-guarantee-risk-ko",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-housing-guarantee-risk-ko.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "ko",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-housing-guarantee-risk-ko.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-housing-guarantee-risk-en",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-housing-guarantee-risk-en.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "en",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-housing-guarantee-risk-en.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-housing-guarantee-risk-ja",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-housing-guarantee-risk-ja.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "ja",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-housing-guarantee-risk-ja.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-housing-guarantee-risk-zh",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-housing-guarantee-risk-zh.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "zh",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-housing-guarantee-risk-zh.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-29-housing-guarantee-risk-es",
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-housing-guarantee-risk-es.html",
-      "published_at": null,
+      "published_at": "2026-11-29T07:03:52+09:00",
       "channel": "web",
       "language": "es",
-      "status": "deployment_pending",
-      "evidence_url": null
+      "status": "published_verified",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-housing-guarantee-risk-es.html",
+      "verified_at": "2026-11-29T07:03:52+09:00"
     },
     {
       "id": "report-2026-11-28-morning-briefing-ko",
@@ -1819,5 +1899,12 @@
       "evidence_url": "https://github.com/insight2u/macro-research-hub/commit/58109e5d4c3ed02493abd54c70546a7f1c2b2a35"
     }
   ],
-  "release_state": "deployment pending"
+  "release_state": "published_verified",
+  "verification": {
+    "verified_at": "2026-11-29T07:03:52+09:00",
+    "verified_page_count": 80,
+    "method": "All linked article responses matched published HTML bytes",
+    "homepage_url": "https://insight2u.github.io/macro-research-hub/",
+    "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
+  }
 }
