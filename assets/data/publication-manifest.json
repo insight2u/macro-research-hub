@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-11-29",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-11-29T07:03:52+09:00",
+  "updated_at": "2026-11-29T08:03:29+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 16,
-    "article_pages_published": 80,
+    "article_topics_published": 21,
+    "article_pages_published": 105,
     "languages": [
       "ko",
       "en",
@@ -1904,7 +1904,10 @@
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs01-ownership-and-authority-ko.html",
       "channel": "web",
       "language": "ko",
-      "status": "prepared"
+      "status": "published_verified",
+      "published_at": "2026-11-29T08:02:58+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs01-ownership-and-authority-ko.html",
+      "verified_at": "2026-11-29T08:03:29+09:00"
     },
     {
       "id": "report-2026-11-29-gs01-ownership-and-authority-en",
@@ -1912,7 +1915,10 @@
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs01-ownership-and-authority-en.html",
       "channel": "web",
       "language": "en",
-      "status": "prepared"
+      "status": "published_verified",
+      "published_at": "2026-11-29T08:02:58+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs01-ownership-and-authority-en.html",
+      "verified_at": "2026-11-29T08:03:29+09:00"
     },
     {
       "id": "report-2026-11-29-gs01-ownership-and-authority-ja",
@@ -1920,7 +1926,10 @@
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs01-ownership-and-authority-ja.html",
       "channel": "web",
       "language": "ja",
-      "status": "prepared"
+      "status": "published_verified",
+      "published_at": "2026-11-29T08:02:58+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs01-ownership-and-authority-ja.html",
+      "verified_at": "2026-11-29T08:03:29+09:00"
     },
     {
       "id": "report-2026-11-29-gs01-ownership-and-authority-zh",
@@ -1928,7 +1937,10 @@
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs01-ownership-and-authority-zh.html",
       "channel": "web",
       "language": "zh",
-      "status": "prepared"
+      "status": "published_verified",
+      "published_at": "2026-11-29T08:02:58+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs01-ownership-and-authority-zh.html",
+      "verified_at": "2026-11-29T08:03:29+09:00"
     },
     {
       "id": "report-2026-11-29-gs01-ownership-and-authority-es",
@@ -1936,7 +1948,10 @@
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs01-ownership-and-authority-es.html",
       "channel": "web",
       "language": "es",
-      "status": "prepared"
+      "status": "published_verified",
+      "published_at": "2026-11-29T08:02:58+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs01-ownership-and-authority-es.html",
+      "verified_at": "2026-11-29T08:03:29+09:00"
     },
     {
       "id": "report-2026-11-29-gs02-energy-profit-cycle-ko",
@@ -1944,7 +1959,10 @@
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs02-energy-profit-cycle-ko.html",
       "channel": "web",
       "language": "ko",
-      "status": "prepared"
+      "status": "published_verified",
+      "published_at": "2026-11-29T08:02:58+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs02-energy-profit-cycle-ko.html",
+      "verified_at": "2026-11-29T08:03:29+09:00"
     },
     {
       "id": "report-2026-11-29-gs02-energy-profit-cycle-en",
@@ -1952,7 +1970,10 @@
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs02-energy-profit-cycle-en.html",
       "channel": "web",
       "language": "en",
-      "status": "prepared"
+      "status": "published_verified",
+      "published_at": "2026-11-29T08:02:58+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs02-energy-profit-cycle-en.html",
+      "verified_at": "2026-11-29T08:03:29+09:00"
     },
     {
       "id": "report-2026-11-29-gs02-energy-profit-cycle-ja",
@@ -1960,7 +1981,10 @@
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs02-energy-profit-cycle-ja.html",
       "channel": "web",
       "language": "ja",
-      "status": "prepared"
+      "status": "published_verified",
+      "published_at": "2026-11-29T08:02:58+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs02-energy-profit-cycle-ja.html",
+      "verified_at": "2026-11-29T08:03:29+09:00"
     },
     {
       "id": "report-2026-11-29-gs02-energy-profit-cycle-zh",
@@ -1968,7 +1992,10 @@
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs02-energy-profit-cycle-zh.html",
       "channel": "web",
       "language": "zh",
-      "status": "prepared"
+      "status": "published_verified",
+      "published_at": "2026-11-29T08:02:58+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs02-energy-profit-cycle-zh.html",
+      "verified_at": "2026-11-29T08:03:29+09:00"
     },
     {
       "id": "report-2026-11-29-gs02-energy-profit-cycle-es",
@@ -1976,7 +2003,10 @@
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs02-energy-profit-cycle-es.html",
       "channel": "web",
       "language": "es",
-      "status": "prepared"
+      "status": "published_verified",
+      "published_at": "2026-11-29T08:02:58+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs02-energy-profit-cycle-es.html",
+      "verified_at": "2026-11-29T08:03:29+09:00"
     },
     {
       "id": "report-2026-11-29-gs03-retail-profit-quality-ko",
@@ -1984,7 +2014,10 @@
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs03-retail-profit-quality-ko.html",
       "channel": "web",
       "language": "ko",
-      "status": "prepared"
+      "status": "published_verified",
+      "published_at": "2026-11-29T08:02:58+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs03-retail-profit-quality-ko.html",
+      "verified_at": "2026-11-29T08:03:29+09:00"
     },
     {
       "id": "report-2026-11-29-gs03-retail-profit-quality-en",
@@ -1992,7 +2025,10 @@
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs03-retail-profit-quality-en.html",
       "channel": "web",
       "language": "en",
-      "status": "prepared"
+      "status": "published_verified",
+      "published_at": "2026-11-29T08:02:58+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs03-retail-profit-quality-en.html",
+      "verified_at": "2026-11-29T08:03:29+09:00"
     },
     {
       "id": "report-2026-11-29-gs03-retail-profit-quality-ja",
@@ -2000,7 +2036,10 @@
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs03-retail-profit-quality-ja.html",
       "channel": "web",
       "language": "ja",
-      "status": "prepared"
+      "status": "published_verified",
+      "published_at": "2026-11-29T08:02:58+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs03-retail-profit-quality-ja.html",
+      "verified_at": "2026-11-29T08:03:29+09:00"
     },
     {
       "id": "report-2026-11-29-gs03-retail-profit-quality-zh",
@@ -2008,7 +2047,10 @@
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs03-retail-profit-quality-zh.html",
       "channel": "web",
       "language": "zh",
-      "status": "prepared"
+      "status": "published_verified",
+      "published_at": "2026-11-29T08:02:58+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs03-retail-profit-quality-zh.html",
+      "verified_at": "2026-11-29T08:03:29+09:00"
     },
     {
       "id": "report-2026-11-29-gs03-retail-profit-quality-es",
@@ -2016,7 +2058,10 @@
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs03-retail-profit-quality-es.html",
       "channel": "web",
       "language": "es",
-      "status": "prepared"
+      "status": "published_verified",
+      "published_at": "2026-11-29T08:02:58+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs03-retail-profit-quality-es.html",
+      "verified_at": "2026-11-29T08:03:29+09:00"
     },
     {
       "id": "report-2026-11-29-gs04-construction-balance-sheet-ko",
@@ -2024,7 +2069,10 @@
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs04-construction-balance-sheet-ko.html",
       "channel": "web",
       "language": "ko",
-      "status": "prepared"
+      "status": "published_verified",
+      "published_at": "2026-11-29T08:02:58+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs04-construction-balance-sheet-ko.html",
+      "verified_at": "2026-11-29T08:03:29+09:00"
     },
     {
       "id": "report-2026-11-29-gs04-construction-balance-sheet-en",
@@ -2032,7 +2080,10 @@
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs04-construction-balance-sheet-en.html",
       "channel": "web",
       "language": "en",
-      "status": "prepared"
+      "status": "published_verified",
+      "published_at": "2026-11-29T08:02:58+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs04-construction-balance-sheet-en.html",
+      "verified_at": "2026-11-29T08:03:29+09:00"
     },
     {
       "id": "report-2026-11-29-gs04-construction-balance-sheet-ja",
@@ -2040,7 +2091,10 @@
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs04-construction-balance-sheet-ja.html",
       "channel": "web",
       "language": "ja",
-      "status": "prepared"
+      "status": "published_verified",
+      "published_at": "2026-11-29T08:02:58+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs04-construction-balance-sheet-ja.html",
+      "verified_at": "2026-11-29T08:03:29+09:00"
     },
     {
       "id": "report-2026-11-29-gs04-construction-balance-sheet-zh",
@@ -2048,7 +2102,10 @@
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs04-construction-balance-sheet-zh.html",
       "channel": "web",
       "language": "zh",
-      "status": "prepared"
+      "status": "published_verified",
+      "published_at": "2026-11-29T08:02:58+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs04-construction-balance-sheet-zh.html",
+      "verified_at": "2026-11-29T08:03:29+09:00"
     },
     {
       "id": "report-2026-11-29-gs04-construction-balance-sheet-es",
@@ -2056,7 +2113,10 @@
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs04-construction-balance-sheet-es.html",
       "channel": "web",
       "language": "es",
-      "status": "prepared"
+      "status": "published_verified",
+      "published_at": "2026-11-29T08:02:58+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs04-construction-balance-sheet-es.html",
+      "verified_at": "2026-11-29T08:03:29+09:00"
     },
     {
       "id": "report-2026-11-29-gs05-capital-allocation-test-ko",
@@ -2064,7 +2124,10 @@
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs05-capital-allocation-test-ko.html",
       "channel": "web",
       "language": "ko",
-      "status": "prepared"
+      "status": "published_verified",
+      "published_at": "2026-11-29T08:02:58+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs05-capital-allocation-test-ko.html",
+      "verified_at": "2026-11-29T08:03:29+09:00"
     },
     {
       "id": "report-2026-11-29-gs05-capital-allocation-test-en",
@@ -2072,7 +2135,10 @@
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs05-capital-allocation-test-en.html",
       "channel": "web",
       "language": "en",
-      "status": "prepared"
+      "status": "published_verified",
+      "published_at": "2026-11-29T08:02:58+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs05-capital-allocation-test-en.html",
+      "verified_at": "2026-11-29T08:03:29+09:00"
     },
     {
       "id": "report-2026-11-29-gs05-capital-allocation-test-ja",
@@ -2080,7 +2146,10 @@
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs05-capital-allocation-test-ja.html",
       "channel": "web",
       "language": "ja",
-      "status": "prepared"
+      "status": "published_verified",
+      "published_at": "2026-11-29T08:02:58+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs05-capital-allocation-test-ja.html",
+      "verified_at": "2026-11-29T08:03:29+09:00"
     },
     {
       "id": "report-2026-11-29-gs05-capital-allocation-test-zh",
@@ -2088,7 +2157,10 @@
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs05-capital-allocation-test-zh.html",
       "channel": "web",
       "language": "zh",
-      "status": "prepared"
+      "status": "published_verified",
+      "published_at": "2026-11-29T08:02:58+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs05-capital-allocation-test-zh.html",
+      "verified_at": "2026-11-29T08:03:29+09:00"
     },
     {
       "id": "report-2026-11-29-gs05-capital-allocation-test-es",
@@ -2096,7 +2168,10 @@
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs05-capital-allocation-test-es.html",
       "channel": "web",
       "language": "es",
-      "status": "prepared"
+      "status": "published_verified",
+      "published_at": "2026-11-29T08:02:58+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs05-capital-allocation-test-es.html",
+      "verified_at": "2026-11-29T08:03:29+09:00"
     }
   ],
   "release_state": "published_verified",
