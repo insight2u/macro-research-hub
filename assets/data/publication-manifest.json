@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-11-30",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-11-30T08:41:00+09:00",
+  "updated_at": "2026-11-30T08:42:00+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 20,
-    "article_pages_published": 20,
+    "article_topics_published": 21,
+    "article_pages_published": 21,
     "languages": [
       "ko",
       "en",
@@ -2597,6 +2597,16 @@
       "language": "ko",
       "status": "published",
       "section": "Today's Bookz"
+    },
+    {
+      "id": "2026-11-30-weekend-boxoffice-1130-ko",
+      "date": "2026-11-30",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-11-30-weekend-boxoffice-1130-ko.html",
+      "published_at": "2026-11-30T08:42:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "section": "어울렁더울렁(엔터테인먼트)"
     }
   ],
   "release_state": "published_verified",
