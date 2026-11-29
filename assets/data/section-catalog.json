@@ -58,7 +58,7 @@
     ],
     [
       "entertainment",
-      "연예계"
+      "어울렁더울렁(엔터테인먼트)"
     ]
   ],
   "labels": {
@@ -258,17 +258,17 @@
       "it": "Today's Bookz"
     },
     "entertainment": {
-      "ko": "연예계",
-      "en": "Entertainment",
-      "ja": "Entertainment",
-      "zh": "Entertainment",
-      "es": "Entertainment",
-      "ru": "Entertainment",
-      "ar": "Entertainment",
-      "sw": "Entertainment",
-      "fr": "Entertainment",
-      "de": "Entertainment",
-      "it": "Entertainment"
+      "ko": "어울렁더울렁(엔터테인먼트)",
+      "en": "어울렁더울렁(엔터테인먼트)",
+      "ja": "어울렁더울렁(엔터테인먼트)",
+      "zh": "어울렁더울렁(엔터테인먼트)",
+      "es": "어울렁더울렁(엔터테인먼트)",
+      "ru": "어울렁더울렁(엔터테인먼트)",
+      "ar": "어울렁더울렁(엔터테인먼트)",
+      "sw": "어울렁더울렁(엔터테인먼트)",
+      "fr": "어울렁더울렁(엔터테인먼트)",
+      "de": "어울렁더울렁(엔터테인먼트)",
+      "it": "어울렁더울렁(엔터테인먼트)"
     }
   },
   "ui": {
@@ -962,7 +962,7 @@
     {
       "id": "2026-11-29-entertainment-leejiah-channel-ko",
       "section": "entertainment",
-      "category": "연예계",
+      "category": "어울렁더울렁(엔터테인먼트)",
       "date": "2026.11.29",
       "title": "이지아의 새 채널, 첫 콘텐츠가 꺼낸 것은 작품 밖의 말투",
       "summary": "작품평과 구별해 배우의 공개 채널과 발언 맥락을 읽는다. 사생활 상대나 현재 연애 여부를 추측하지 않는다.",
@@ -979,7 +979,7 @@
     {
       "id": "2026-11-29-entertainment-cha-casting-ko",
       "section": "entertainment",
-      "category": "연예계",
+      "category": "어울렁더울렁(엔터테인먼트)",
       "date": "2026.11.29",
       "title": "차강윤의 '빌보드 특수 공작원', 출연 검토와 확정은 다르다",
       "summary": "소속사가 전한 상태는 긍정 검토다. 출연 계약·촬영·편성 확정과 구별한다.",
