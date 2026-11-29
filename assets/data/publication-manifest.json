@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-11-30",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-11-30T03:05:00+09:00",
+  "updated_at": "2026-11-30T03:10:00+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 9,
-    "article_pages_published": 9,
+    "article_topics_published": 10,
+    "article_pages_published": 10,
     "languages": [
       "ko",
       "en",
@@ -2268,6 +2268,15 @@
       "date": "2026-11-30",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-30-2027-growth-forecast-gap-ko.html",
       "published_at": "2026-11-30T03:05:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published"
+    },
+    {
+      "id": "2026-11-30-population-structure-growth-ko",
+      "date": "2026-11-30",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-11-30-population-structure-growth-ko.html",
+      "published_at": "2026-11-30T03:10:00+09:00",
       "channel": "web",
       "language": "ko",
       "status": "published"
