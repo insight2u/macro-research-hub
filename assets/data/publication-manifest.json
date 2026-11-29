@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-11-29T23:53:00+09:00",
+  "updated_at": "2026-11-30T02:16:00+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 23,
-    "article_pages_published": 107,
+    "article_topics_published": 4,
+    "article_pages_published": 4,
     "languages": [
       "ko",
       "en",
@@ -2187,6 +2187,42 @@
       "date": "2026-11-29",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-29-entertainment-cha-casting-ko.html",
       "published_at": "2026-11-29T23:53:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published"
+    },
+    {
+      "id": "2026-11-30-stability-fund-kospi-ko",
+      "date": "2026-11-30",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-11-30-stability-fund-kospi-ko.html",
+      "published_at": "2026-11-30T02:16:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published"
+    },
+    {
+      "id": "2026-11-30-bok-rate-325-loan-interest-ko",
+      "date": "2026-11-30",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-11-30-bok-rate-325-loan-interest-ko.html",
+      "published_at": "2026-11-30T02:16:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published"
+    },
+    {
+      "id": "2026-11-30-export-774-semiconductor-half-ko",
+      "date": "2026-11-30",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-11-30-export-774-semiconductor-half-ko.html",
+      "published_at": "2026-11-30T02:16:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published"
+    },
+    {
+      "id": "2026-11-30-budget-deadline-future-fund-ko",
+      "date": "2026-11-30",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-11-30-budget-deadline-future-fund-ko.html",
+      "published_at": "2026-11-30T02:16:00+09:00",
       "channel": "web",
       "language": "ko",
       "status": "published"
