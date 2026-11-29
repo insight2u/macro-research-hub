@@ -55,6 +55,10 @@
     [
       "housing",
       "의식주 솔루션(소득 투자)"
+    ],
+    [
+      "entertainment",
+      "연예계"
     ]
   ],
   "labels": {
@@ -252,6 +256,19 @@
       "fr": "Today's Bookz",
       "de": "Today's Bookz",
       "it": "Today's Bookz"
+    },
+    "entertainment": {
+      "ko": "연예계",
+      "en": "Entertainment",
+      "ja": "Entertainment",
+      "zh": "Entertainment",
+      "es": "Entertainment",
+      "ru": "Entertainment",
+      "ar": "Entertainment",
+      "sw": "Entertainment",
+      "fr": "Entertainment",
+      "de": "Entertainment",
+      "it": "Entertainment"
     }
   },
   "ui": {
@@ -414,6 +431,40 @@
     ]
   },
   "rows": [
+    {
+      "id": "2026-11-29-entertainment-leejiah-channel-ko",
+      "section": "entertainment",
+      "category": "연예계",
+      "date": "2026.11.29",
+      "title": "이지아의 새 채널, 첫 콘텐츠가 꺼낸 것은 작품 밖의 말투",
+      "summary": "작품평과 구별해 배우의 공개 채널과 발언 맥락을 읽는다. 사생활 상대나 현재 연애 여부를 추측하지 않는다.",
+      "local": {
+        "ko": {
+          "title": "이지아의 새 채널, 첫 콘텐츠가 꺼낸 것은 작품 밖의 말투",
+          "summary": "작품평과 구별해 배우의 공개 채널과 발언 맥락을 읽는다. 사생활 상대나 현재 연애 여부를 추측하지 않는다."
+        }
+      },
+      "urls": {
+        "ko": "2026-11-29-entertainment-leejiah-channel-ko.html"
+      }
+    },
+    {
+      "id": "2026-11-29-entertainment-cha-casting-ko",
+      "section": "entertainment",
+      "category": "연예계",
+      "date": "2026.11.29",
+      "title": "차강윤의 '빌보드 특수 공작원', 출연 검토와 확정은 다르다",
+      "summary": "소속사가 전한 상태는 긍정 검토다. 출연 계약·촬영·편성 확정과 구별한다.",
+      "local": {
+        "ko": {
+          "title": "차강윤의 '빌보드 특수 공작원', 출연 검토와 확정은 다르다",
+          "summary": "소속사가 전한 상태는 긍정 검토다. 출연 계약·촬영·편성 확정과 구별한다."
+        }
+      },
+      "urls": {
+        "ko": "2026-11-29-entertainment-cha-casting-ko.html"
+      }
+    },
     {
       "id": "report-2026-11-29-hanjinkal-ownership-investigation",
       "title": "한진칼의 주인은 지분율 순위만으로 정해지지 않는다",
@@ -30636,6 +30687,19 @@
       "fr": "Books, economics, society and everyday life.",
       "de": "Books, economics, society and everyday life.",
       "it": "Books, economics, society and everyday life."
+    },
+    "entertainment": {
+      "ko": "작품평과 별도로, 공개 활동·제작·산업·자체 채널을 읽습니다.",
+      "en": "Public activities, production, industry and original creator channels. Articles currently in Korean.",
+      "ja": "Public activities, production, industry and original creator channels. Articles currently in Korean.",
+      "zh": "Public activities, production, industry and original creator channels. Articles currently in Korean.",
+      "es": "Public activities, production, industry and original creator channels. Articles currently in Korean.",
+      "ru": "Public activities, production, industry and original creator channels. Articles currently in Korean.",
+      "ar": "Public activities, production, industry and original creator channels. Articles currently in Korean.",
+      "sw": "Public activities, production, industry and original creator channels. Articles currently in Korean.",
+      "fr": "Public activities, production, industry and original creator channels. Articles currently in Korean.",
+      "de": "Public activities, production, industry and original creator channels. Articles currently in Korean.",
+      "it": "Public activities, production, industry and original creator channels. Articles currently in Korean."
     }
   }
 }
