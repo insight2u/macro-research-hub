@@ -10,7 +10,7 @@ function compact(){
   const label=el.cloneNode(true);label.querySelectorAll('a,.corner-badge-sprite').forEach(x=>x.remove());
   a.textContent=label.textContent.trim().replace(/\s+/g,' ');nav.append(a);
  }
- const ent=document.createElement('a');ent.href='entertainment.html';ent.textContent='연예계';nav.append(ent);
+ const ent=document.createElement('a');ent.href='entertainment.html';ent.textContent='어울렁더울렁(엔터테인먼트)';nav.append(ent);
  const previous=old.previousElementSibling;if(previous?.tagName==='H2')previous.remove();old.remove();side.append(nav);
  for(const a of document.querySelectorAll('.nr-nav a[href="#nr-programs"]'))a.href='#nr-section-links';
 }
