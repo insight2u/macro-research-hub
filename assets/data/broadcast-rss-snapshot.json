@@ -1,7 +1,115 @@
 {
   "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQLg57KWFEweA6IiXJPteLA",
-  "updated_at": "2026-11-29T07:24:00+09:00",
+  "updated_at": "2026-11-30T06:41:57+09:00",
   "items": [
+    {
+      "id": "pbevqFczXRM",
+      "title": "2026.11.30 | 경제 체온계 | 가계빚 2,030조 역대 최대, 늘어난 속도는 1년 반 만에 가장 느렸다",
+      "url": "https://www.youtube.com/watch?v=pbevqFczXRM",
+      "date": "2026.11.30",
+      "published_at": "2026-11-29T21:41:56+00:00",
+      "article": "https://insight2u.github.io/macro-research-hub/2026-11-30-household-debt-q3-record-slowdown-ko.html",
+      "order": 0
+    },
+    {
+      "id": "y1I_pLotqtU",
+      "title": "2026.11.30 | 경제 체온계 | 기준금리 3.25%, 내 대출 이자는 얼마나 오르나",
+      "url": "https://www.youtube.com/watch?v=y1I_pLotqtU",
+      "date": "2026.11.30",
+      "published_at": "2026-11-29T21:41:56+00:00",
+      "article": "https://insight2u.github.io/macro-research-hub/2026-11-30-bok-rate-325-loan-interest-ko.html",
+      "order": 1
+    },
+    {
+      "id": "VQD5Sutk5fM",
+      "title": "2026.11.30 | 경제 체온계 | 2027년 성장률 전망, 기관마다 이만큼 다르다",
+      "url": "https://www.youtube.com/watch?v=VQD5Sutk5fM",
+      "date": "2026.11.30",
+      "published_at": "2026-11-29T21:41:56+00:00",
+      "article": "https://insight2u.github.io/macro-research-hub/2026-11-30-2027-growth-forecast-gap-ko.html",
+      "order": 2
+    },
+    {
+      "id": "3xaGXEPtHwc",
+      "title": "2026.11.30 | 경제 체온계 | 11월 1~20일 수출 774억달러, 반도체가 절반",
+      "url": "https://www.youtube.com/watch?v=3xaGXEPtHwc",
+      "date": "2026.11.30",
+      "published_at": "2026-11-29T21:41:56+00:00",
+      "article": "https://insight2u.github.io/macro-research-hub/2026-11-30-export-774-semiconductor-half-ko.html",
+      "order": 3
+    },
+    {
+      "id": "DtJVB1aUvDo",
+      "title": "2026.11.30 | 경제 체온계 | 증안펀드 점검회의 날, 코스피 4,915는 바닥 신호일까",
+      "url": "https://www.youtube.com/watch?v=DtJVB1aUvDo",
+      "date": "2026.11.30",
+      "published_at": "2026-11-29T21:41:56+00:00",
+      "article": "https://insight2u.github.io/macro-research-hub/2026-11-30-stability-fund-kospi-ko.html",
+      "order": 4
+    },
+    {
+      "id": "AIAw_LXOPYA",
+      "title": "2026.11.30 | 글로벌 체온계 | 이번 주 뉴욕 증시, 고용지표와 FOMC 인상 전망이 가른다",
+      "url": "https://www.youtube.com/watch?v=AIAw_LXOPYA",
+      "date": "2026.11.30",
+      "published_at": "2026-11-29T21:41:56+00:00",
+      "article": "https://insight2u.github.io/macro-research-hub/2026-11-30-us-jobs-fomc-huang-week-ko.html",
+      "order": 5
+    },
+    {
+      "id": "CJKZ-vmSzcU",
+      "title": "2026.11.30 | 정책 체온계 | 예산 시한 이틀 앞, 미래대응기금이 막판 쟁점",
+      "url": "https://www.youtube.com/watch?v=CJKZ-vmSzcU",
+      "date": "2026.11.30",
+      "published_at": "2026-11-29T21:41:56+00:00",
+      "article": "https://insight2u.github.io/macro-research-hub/2026-11-30-budget-deadline-future-fund-ko.html",
+      "order": 6
+    },
+    {
+      "id": "CG4hTFMviMU",
+      "title": "2026.11.30 | 경제 체온계 | 성장률 전망 뒤의 숫자, 인구는 경제의 바닥 변수다",
+      "url": "https://www.youtube.com/watch?v=CG4hTFMviMU",
+      "date": "2026.11.30",
+      "published_at": "2026-11-29T21:41:56+00:00",
+      "article": "https://insight2u.github.io/macro-research-hub/2026-11-30-population-structure-growth-ko.html",
+      "order": 7
+    },
+    {
+      "id": "pnFvLjtPgbs",
+      "title": "2026.11.30 | 생활 체온계 | 12월 1일부터 13~18세도 모두의카드, 발급 전 확인할 것",
+      "url": "https://www.youtube.com/watch?v=pnFvLjtPgbs",
+      "date": "2026.11.30",
+      "published_at": "2026-11-29T21:41:56+00:00",
+      "article": "https://insight2u.github.io/macro-research-hub/2026-11-30-modu-card-teen-dec1-ko.html",
+      "order": 8
+    },
+    {
+      "id": "NuCLSTDSIfg",
+      "title": "2026.11.30 | 생활 체온계 | 오늘부터 공공기관 냉방 26도, 난방 20도 기준",
+      "url": "https://www.youtube.com/watch?v=NuCLSTDSIfg",
+      "date": "2026.11.30",
+      "published_at": "2026-11-29T21:41:56+00:00",
+      "article": "https://insight2u.github.io/macro-research-hub/2026-11-30-public-office-temperature-26-20-ko.html",
+      "order": 9
+    },
+    {
+      "id": "bq4Fl-ipimc",
+      "title": "2026.11.30 | 종합 | 11월 30일 데일리샷 종합",
+      "url": "https://www.youtube.com/watch?v=bq4Fl-ipimc",
+      "date": "2026.11.30",
+      "published_at": "2026-11-29T21:41:56+00:00",
+      "article": "",
+      "order": 10
+    },
+    {
+      "id": "TmxPe95VYQc",
+      "title": "2026.11.30 | 경제 체온계 | 국고채 3년물 3.685%, 금리는 오르는데 곡선은 왜 평평해질까",
+      "url": "https://www.youtube.com/watch?v=TmxPe95VYQc",
+      "date": "2026.11.30",
+      "published_at": "2026-11-29T21:41:56+00:00",
+      "article": "https://insight2u.github.io/macro-research-hub/2026-11-30-bond-yield-curve-flattening-ko.html",
+      "order": 11
+    },
     {
       "id": "ZX9V-RgWVKc",
       "title": "2026-11-29 | 아침 브리핑(종합) | 11월 29일 아침 브리핑, 큰 숫자보다 먼저 볼 분모와 달력",
@@ -9,7 +117,7 @@
       "date": "2026.11.29",
       "published_at": "2026-11-28T22:04:09+00:00",
       "article": "https://insight2u.github.io/macro-research-hub/2026-11-29-morning-briefing-ko.html",
-      "order": 0
+      "order": 12
     },
     {
       "id": "BGe6hHCiSdM",
@@ -18,7 +126,7 @@
       "date": "2026.11.29",
       "published_at": "2026-11-28T22:05:46+00:00",
       "article": "https://insight2u.github.io/macro-research-hub/2026-11-29-consumer-sentiment-baseline-ko.html",
-      "order": 1
+      "order": 13
     },
     {
       "id": "KJhs7xxtsTg",
@@ -27,7 +135,7 @@
       "date": "2026.11.29",
       "published_at": "2026-11-28T22:06:16+00:00",
       "article": "https://insight2u.github.io/macro-research-hub/2026-11-29-semiconductor-cluster-proof-ko.html",
-      "order": 2
+      "order": 14
     },
     {
       "id": "nrnMW-k1tZc",
@@ -36,7 +144,7 @@
       "date": "2026.11.29",
       "published_at": "2026-11-28T22:06:42+00:00",
       "article": "https://insight2u.github.io/macro-research-hub/2026-11-29-hyundai-fine-proportionality-ko.html",
-      "order": 3
+      "order": 15
     },
     {
       "id": "SborVpVIFR8",
@@ -45,7 +153,7 @@
       "date": "2026.11.29",
       "published_at": "2026-11-28T22:07:49+00:00",
       "article": "https://insight2u.github.io/macro-research-hub/2026-11-29-bus-wifi-shared-speed-ko.html",
-      "order": 4
+      "order": 16
     },
     {
       "id": "m3OGXpyQ7E4",
@@ -54,7 +162,7 @@
       "date": "2026.11.29",
       "published_at": "2026-11-28T22:08:21+00:00",
       "article": "https://insight2u.github.io/macro-research-hub/2026-11-29-retirement-income-gap-ko.html",
-      "order": 5
+      "order": 17
     },
     {
       "id": "FEMn91xejLA",
@@ -63,7 +171,7 @@
       "date": "2026.11.29",
       "published_at": "2026-11-28T22:09:07+00:00",
       "article": "https://insight2u.github.io/macro-research-hub/2026-11-29-research-data-reproducibility-ko.html",
-      "order": 6
+      "order": 18
     },
     {
       "id": "kjMDw0n9-TE",
@@ -72,7 +180,7 @@
       "date": "2026.11.29",
       "published_at": "2026-11-28T22:09:35+00:00",
       "article": "https://insight2u.github.io/macro-research-hub/2026-11-29-services-permit-cost-ko.html",
-      "order": 7
+      "order": 19
     },
     {
       "id": "hgGFe2onzFY",
@@ -81,7 +189,7 @@
       "date": "2026.11.29",
       "published_at": "2026-11-28T22:09:55+00:00",
       "article": "https://insight2u.github.io/macro-research-hub/2026-11-29-savings-after-window-ko.html",
-      "order": 8
+      "order": 20
     },
     {
       "id": "2dCyhHm5NH8",
@@ -90,7 +198,7 @@
       "date": "2026.11.29",
       "published_at": "2026-11-28T22:10:37+00:00",
       "article": "https://insight2u.github.io/macro-research-hub/2026-11-29-un181-vote-without-handover-ko.html",
-      "order": 9
+      "order": 21
     },
     {
       "id": "2_RBUQJuefc",
@@ -99,7 +207,7 @@
       "date": "2026.11.29",
       "published_at": "2026-11-28T22:11:16+00:00",
       "article": "https://insight2u.github.io/macro-research-hub/2026-11-29-kokujo-power-and-mystery-ko.html",
-      "order": 10
+      "order": 22
     },
     {
       "id": "T7WLVEyNNE8",
@@ -108,7 +216,7 @@
       "date": "2026.11.29",
       "published_at": "2026-11-28T22:15:50+00:00",
       "article": "https://insight2u.github.io/macro-research-hub/2026-11-29-big-ocean-visible-music-ko.html",
-      "order": 11
+      "order": 23
     },
     {
       "id": "36irvAQl6KY",
@@ -117,7 +225,7 @@
       "date": "2026.11.28",
       "published_at": "2026-11-28T14:25:41+00:00",
       "article": "",
-      "order": 12
+      "order": 24
     },
     {
       "id": "EbtcmT0P_JM",
@@ -126,7 +234,7 @@
       "date": "2026.11.28",
       "published_at": "2026-11-28T14:24:47+00:00",
       "article": "",
-      "order": 13
+      "order": 25
     },
     {
       "id": "Fzp-DcKQWw8",
@@ -135,7 +243,7 @@
       "date": "2026.11.28",
       "published_at": "2026-11-27T23:27:13+00:00",
       "article": "",
-      "order": 14
+      "order": 26
     },
     {
       "id": "8hNrsVHyndg",
@@ -144,7 +252,7 @@
       "date": "2026.11.28",
       "published_at": "2026-11-27T23:26:23+00:00",
       "article": "",
-      "order": 15
+      "order": 27
     },
     {
       "id": "H35siyvPHKI",
@@ -153,7 +261,7 @@
       "date": "2026.11.28",
       "published_at": "2026-11-27T16:20:33+00:00",
       "article": "",
-      "order": 16
+      "order": 28
     },
     {
       "id": "csg2TiqHp4c",
@@ -162,7 +270,7 @@
       "date": "2026.11.28",
       "published_at": "2026-11-27T16:20:16+00:00",
       "article": "",
-      "order": 17
+      "order": 29
     },
     {
       "id": "evdXmjxGylw",
@@ -171,7 +279,7 @@
       "date": "2026.11.28",
       "published_at": "2026-11-27T16:19:59+00:00",
       "article": "",
-      "order": 18
+      "order": 30
     },
     {
       "id": "8tGvHAP4wX4",
@@ -180,7 +288,7 @@
       "date": "2026.11.28",
       "published_at": "2026-11-27T16:19:41+00:00",
       "article": "",
-      "order": 19
+      "order": 31
     },
     {
       "id": "0q_FW6BhPcs",
@@ -189,7 +297,7 @@
       "date": "2026.11.28",
       "published_at": "2026-11-27T16:19:25+00:00",
       "article": "",
-      "order": 20
+      "order": 32
     }
   ]
 }
