@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-11-30",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-11-30T02:16:00+09:00",
+  "updated_at": "2026-11-30T02:52:00+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 4,
-    "article_pages_published": 4,
+    "article_topics_published": 8,
+    "article_pages_published": 8,
     "languages": [
       "ko",
       "en",
@@ -2223,6 +2223,42 @@
       "date": "2026-11-30",
       "url": "https://insight2u.github.io/macro-research-hub/2026-11-30-budget-deadline-future-fund-ko.html",
       "published_at": "2026-11-30T02:16:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published"
+    },
+    {
+      "id": "2026-11-30-us-jobs-fomc-huang-week-ko",
+      "date": "2026-11-30",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-11-30-us-jobs-fomc-huang-week-ko.html",
+      "published_at": "2026-11-30T02:52:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published"
+    },
+    {
+      "id": "2026-11-30-modu-card-teen-dec1-ko",
+      "date": "2026-11-30",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-11-30-modu-card-teen-dec1-ko.html",
+      "published_at": "2026-11-30T02:52:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published"
+    },
+    {
+      "id": "2026-11-30-public-office-temperature-26-20-ko",
+      "date": "2026-11-30",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-11-30-public-office-temperature-26-20-ko.html",
+      "published_at": "2026-11-30T02:52:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published"
+    },
+    {
+      "id": "2026-11-30-box-office-snowfall-11days-ko",
+      "date": "2026-11-30",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-11-30-box-office-snowfall-11days-ko.html",
+      "published_at": "2026-11-30T02:52:00+09:00",
       "channel": "web",
       "language": "ko",
       "status": "published"
