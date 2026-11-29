@@ -2385,7 +2385,8 @@
       "published_at": "2026-11-29T23:53:00+09:00",
       "channel": "web",
       "language": "ko",
-      "status": "published"
+      "status": "published",
+      "section": "연예계"
     },
     {
       "id": "2026-11-29-entertainment-cha-casting-ko",
@@ -2394,7 +2395,8 @@
       "published_at": "2026-11-29T23:53:00+09:00",
       "channel": "web",
       "language": "ko",
-      "status": "published"
+      "status": "published",
+      "section": "연예계"
     },
     {
       "id": "2026-11-30-stability-fund-kospi-ko",
