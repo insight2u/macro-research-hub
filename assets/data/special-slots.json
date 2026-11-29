@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "default_slots": 1,
+  "maximum_slots": 2,
+  "owner_second_slot_enabled": false,
+  "owner_second_feature": null,
+  "placement": "before-morning-briefing"
+}
