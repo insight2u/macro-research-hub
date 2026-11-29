@@ -17,3 +17,5 @@ Image credit standard: description, creator, provider, rights, verified original
 ## History daily-event quality hold (2026-11-28)
 
 Do not publish a date anniversary as a short encyclopedia summary. Operational review floor: 1600 Korean body characters (not a user-ordered numerical rule), primary evidence plus independently authored historical analysis from at least two directly read sources, chronology, causal limits, actors and competing interests, and limits of present-day analogy. Repetition does not meet the floor. Hold substandard drafts privately. The Nov28 Tehran feature is withdrawn; originals are retained privately and in version history. Any rewritten withdrawn article requires owner approval before republication.
+
+2026-11-29 22:27: No standalone verification/reporting scope block in any language, including collapsed details. Remove at generation stage; source/check limits belong only to bottom key references. The publication gate rejects reappearance. Keep original article body and key sources unchanged during the one-time removal.
