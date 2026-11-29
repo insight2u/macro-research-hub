@@ -1,0 +1,181 @@
+<!DOCTYPE html><html lang="ko"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>만평 보관함 | 저널e 먼데이</title>
+<meta content="떠도는 소문, 어디서 나왔고 어디까지 맞나. 인용하고 대조하고 판정까지 붙이는 B급 저널." name="description"/>
+<meta content="저널e 먼데이? Journal Monday" property="og:title"/>
+<meta content="떠도는 소문, 어디서 나왔고 어디까지 맞나. 인용 → 대조 → 판정." property="og:description"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&amp;family=Do+Hyeon&amp;family=Noto+Sans+KR:wght@400;700;900&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{--y:#ffe600;--p:#ff2e7e;--k:#111;--w:#fffdf2;--g:#1fa84f;--r:#e5201b;--b:#1c4bff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--w);color:var(--k);font:16px/1.65 "Noto Sans KR",system-ui,sans-serif;
+background-image:radial-gradient(#0000001a 1px,transparent 1.3px);background-size:9px 9px}
+a{color:inherit}
+.ticker{background:var(--k);color:var(--y);overflow:hidden;white-space:nowrap;font:700 14px/34px "Do Hyeon","Noto Sans KR",sans-serif}
+.ticker span{display:inline-block;padding-left:100%;animation:t 38s linear infinite}
+@keyframes t{to{transform:translateX(-100%)}}
+@media (prefers-reduced-motion:reduce){.ticker span{animation:none;padding-left:12px}}
+header{background:var(--y);border-bottom:6px solid var(--k);text-align:center;padding:28px 16px 22px;position:relative;overflow:hidden}
+.kicker{display:inline-block;background:var(--k);color:var(--y);font:700 13px "Do Hyeon";padding:3px 12px;letter-spacing:.12em;transform:rotate(-2deg)}
+h1{margin:10px 0 0;font:400 clamp(52px,13vw,128px)/.95 "Black Han Sans","Noto Sans KR",sans-serif;letter-spacing:-.02em;
+color:var(--k);text-shadow:4px 4px 0 var(--p),8px 8px 0 #0003;transform:rotate(-1.2deg)}
+.sub{font:400 clamp(18px,3.4vw,30px)/1.2 "Do Hyeon",sans-serif;margin-top:16px}
+.sub b{background:var(--k);color:var(--y);padding:0 8px}
+.stamp{position:absolute;right:3%;top:18px;border:4px solid var(--r);color:var(--r);font:400 22px/1.1 "Black Han Sans";padding:6px 12px;transform:rotate(9deg);opacity:.88;background:#fff8}
+nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:14px;background:var(--k)}
+nav a{background:var(--w);text-decoration:none;font:700 15px "Do Hyeon";padding:7px 14px;border:2px solid var(--w);min-height:44px;display:inline-flex;align-items:center}
+nav a:hover,nav a:focus{background:var(--p);color:#fff}
+main{max-width:1040px;margin:0 auto;padding:28px 16px 60px}
+h2{font:400 clamp(28px,5vw,44px)/1.1 "Black Han Sans",sans-serif;margin:46px 0 14px;display:inline-block;background:var(--k);color:var(--y);padding:4px 14px;transform:rotate(-.8deg)}
+h2 small{font:700 14px "Do Hyeon";color:#fff;margin-left:8px}
+.lead{font:400 clamp(20px,3.6vw,30px)/1.4 "Do Hyeon",sans-serif;border-left:10px solid var(--p);padding:4px 0 4px 16px;margin:6px 0 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.card{background:#fff;border:3px solid var(--k);box-shadow:6px 6px 0 var(--k);padding:16px 18px}
+.card:nth-child(odd){transform:rotate(-.5deg)}.card:nth-child(even){transform:rotate(.5deg)}
+.card .n{font:400 34px/1 "Black Han Sans";color:var(--p)}
+.card h3{margin:4px 0 6px;font:400 24px/1.2 "Do Hyeon"}
+.card p{margin:0;font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;counter-reset:s}
+.step{background:var(--b);color:#fff;padding:16px;border:3px solid var(--k);box-shadow:5px 5px 0 var(--k)}
+.step b{font:400 26px "Black Han Sans"}.step p{margin:6px 0 0;font-size:15px}
+table{width:100%;border-collapse:collapse;background:#fff;border:3px solid var(--k);margin-top:16px}
+th,td{padding:10px 12px;border-bottom:2px solid var(--k);text-align:left;vertical-align:top;font-size:15px}
+th{background:var(--k);color:var(--y);font:400 17px "Do Hyeon"}
+.badge{display:inline-block;font:400 18px "Black Han Sans";padding:2px 10px;border:3px solid;transform:rotate(-3deg);white-space:nowrap}
+.ok{color:var(--g)}.part{color:#c77700}.hold{color:#555}.bad{color:var(--r)}
+.day{margin-top:18px;font:400 clamp(17px,3vw,24px)/1.4 "Do Hyeon",sans-serif}
+.day #dayline{display:inline-block;background:var(--k);color:var(--y);padding:4px 12px;transform:rotate(1deg)}
+.day button{margin-left:6px;font:400 17px "Do Hyeon";background:var(--p);color:#fff;border:3px solid var(--k);box-shadow:3px 3px 0 var(--k);padding:6px 14px;min-height:44px;cursor:pointer}
+.table-wrap{overflow-x:auto}
+.sample{background:var(--y);border:4px dashed var(--k);padding:18px;margin-top:16px;position:relative}
+.sample .tag{position:absolute;top:-14px;left:12px;background:var(--r);color:#fff;font:700 13px "Do Hyeon";padding:2px 10px}
+.sample h3{margin:6px 0 8px;font:400 clamp(22px,4vw,32px)/1.25 "Black Han Sans"}
+.sample ul{margin:8px 0;padding-left:0;list-style:none}.sample li{padding:3px 0}
+.sample li::before{content:"◼ ";color:var(--p)}
+.rule{background:var(--k);color:#fff;padding:20px;margin-top:18px;border:3px solid var(--k);box-shadow:6px 6px 0 var(--p)}
+.rule h3{margin:0 0 6px;color:var(--y);font:400 26px "Black Han Sans"}
+.rule p{margin:0}
+.src{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:10px}
+.src span{background:#fff;border:2px solid var(--k);padding:6px 10px;font:700 14px "Do Hyeon"}
+.tip{display:inline-block;margin-top:14px;background:var(--p);color:#fff;font:400 22px "Black Han Sans";padding:12px 20px;text-decoration:none;border:3px solid var(--k);box-shadow:5px 5px 0 var(--k);min-height:44px}
+footer{background:var(--k);color:#ddd;padding:26px 16px;text-align:center;font-size:14px}
+footer b{color:var(--y)}
+@media(max-width:600px){.stamp{position:static;display:inline-block;margin-top:12px}.card:nth-child(n){transform:none}}
+.hd{display:flex;align-items:center;justify-content:center;gap:16px;text-align:left}.hd .lg img{display:block;width:clamp(96px,22vw,220px);height:auto;border:4px solid var(--k);box-shadow:5px 5px 0 var(--p)}.hd .tt h1{margin:6px 0 0}.hd .sub{margin-top:8px}header{padding:14px 16px 12px}.day{margin-top:10px}@media(max-width:600px){.hd{gap:10px}.hd .sub{font-size:14px}.hd .tt h1{font-size:clamp(30px,10vw,44px)}.hd .kicker{font-size:10px;letter-spacing:.04em}.stamp{margin-top:8px;font-size:16px}}
+.topstrip{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;max-width:1320px;margin:0 auto;padding:6px 16px;font:700 12px "Do Hyeon";letter-spacing:.08em;border-bottom:2px solid var(--k)}
+.art{background:#fff;border:3px solid var(--k);box-shadow:5px 5px 0 var(--k);padding:0;margin:0}
+.art .sec{background:var(--k);color:var(--y);font:700 12px "Do Hyeon";padding:2px 8px}
+.art .badge{font-size:14px;border-width:2px;padding:0 6px}
+.art h3{margin:8px 0;font:400 clamp(18px,2.2vw,22px)/1.3 "Black Han Sans"}.art .no{color:var(--p)}
+.facts{list-style:none;padding:0;margin:8px 0}.facts li{padding:6px 0;border-bottom:1px dashed #0004}
+.k{display:inline-block;min-width:3.4em;background:var(--y);border:2px solid var(--k);padding:0 6px;font:700 13px "Do Hyeon";margin-right:6px}
+.lim{background:#f3f3f3;border-left:6px solid var(--k);padding:8px 12px;margin:10px 0}.srcs{margin:6px 0;padding-left:18px;font-size:14px}.chk{margin:4px 0 0;font-size:13px;color:#555}
+nav.mnav{display:flex;gap:6px;justify-content:center;flex-wrap:nowrap;overflow-x:auto;padding:8px 12px;background:var(--k);border-bottom:3px solid var(--y)}
+nav.mnav a{flex:0 0 auto;min-height:40px;padding:4px 14px;background:var(--w);color:var(--k);font:700 15px "Do Hyeon";border:2px solid var(--w);text-decoration:none;display:inline-flex;align-items:center;white-space:nowrap}
+nav.mnav a:hover,nav.mnav a:focus{background:var(--p);color:#fff}
+.m2{max-width:1320px;margin:0 auto;padding:18px 16px 50px;display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:26px;align-items:start}
+.lead2{background:var(--y);border:4px solid var(--k);box-shadow:6px 6px 0 var(--p);padding:16px 20px;margin-bottom:16px}
+.lk{font:700 13px "Do Hyeon";color:var(--r);letter-spacing:.06em}
+.lead2 h2{margin:6px 0 8px;display:block;background:none;color:var(--k);padding:0;transform:none;font:400 clamp(24px,3.4vw,38px)/1.2 "Black Han Sans"}
+.lead2 h2 a{text-decoration:none}.lead2 p{margin:0 0 8px}
+a.go{font:700 15px "Do Hyeon";text-decoration:none;display:inline-block;padding:6px 0}
+.brief{background:#fff;border:3px solid var(--k);padding:12px 18px;margin-bottom:6px}.brief h2{display:block;background:none;color:var(--k);padding:0;margin:4px 0 6px;transform:none;font:400 clamp(18px,2.4vw,24px)/1.3 "Do Hyeon"}.brief p{margin:0;font-size:14px}
+.sechead{display:flex;align-items:baseline;justify-content:space-between;gap:10px;border-top:5px solid var(--k);margin:22px 0 12px;padding-top:8px}
+.sechead h2{margin:0;display:block;background:none;color:var(--k);padding:0;transform:none;font:400 clamp(24px,3.4vw,34px)/1.1 "Black Han Sans"}
+.sechead small{font:700 12px "Do Hyeon";color:#555}
+.sechead.s{margin-top:24px}.sechead.s h2{font-size:22px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+.grid2 details.art[open]{grid-column:1/-1}
+.grid2 details.art>summary{list-style:none;cursor:pointer;display:block;padding:12px 14px 10px;min-height:48px}
+.grid2 details.art>summary::-webkit-details-marker{display:none}
+.cm{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:12px}.cm .dt{color:#555}
+.grid2 .sn{margin:0 0 6px;font-size:14px;line-height:1.55;color:#222}
+.grid2 .more{font:700 14px "Do Hyeon";color:var(--p)}
+.grid2 details.art[open]>summary{background:var(--y);border-bottom:3px solid var(--k)}
+.grid2 details.art[open] .sn,.grid2 details.art[open] .more{display:none}
+.grid2 details.art>:not(summary){margin-left:16px;margin-right:16px}.grid2 details.art>:last-child{margin-bottom:14px}
+.sidec{display:flex;flex-direction:column;gap:12px}
+.tl{background:var(--y);border:3px solid var(--k);padding:8px 10px;min-width:0}
+.tl label,.tl .lb{display:block;font:700 13px "Do Hyeon";margin-bottom:4px}.tl label span{font-weight:400}
+.tl .row{display:flex;gap:6px}
+.tl input[type=search],.tl input[type=email]{flex:1;min-width:0;min-height:44px;border:3px solid var(--k);padding:6px 10px;font:16px "Noto Sans KR",sans-serif;background:#fff}
+.tl button,.tl a.btn{min-height:44px;border:3px solid var(--k);background:var(--p);color:#fff;font:400 16px "Do Hyeon";padding:6px 12px;box-shadow:3px 3px 0 var(--k);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;white-space:nowrap}
+.tl small{display:block;font-size:12px;line-height:1.5;margin-top:4px}
+.tl details summary{cursor:pointer;font-size:12px;margin-top:6px}
+#scount{font:700 13px "Do Hyeon";margin-top:4px}
+#tip{display:flex;flex-wrap:wrap;align-items:center;gap:8px}#tip .lb{margin:0}#tip small{flex-basis:100%;margin:0}
+.rm{background:#fff;border:3px solid var(--k);box-shadow:4px 4px 0 var(--p);padding:9px 12px;margin:0 0 10px}
+.rm.old{box-shadow:4px 4px 0 var(--g)}.rm .badge{font-size:14px;border-width:2px;padding:0 6px}
+.rm .tg{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:4px}
+.rm .un{background:var(--r);color:#fff;font:700 12px "Do Hyeon";padding:1px 8px;transform:rotate(-2deg)}
+.rm .st{font:700 12px "Do Hyeon";border:2px solid var(--k);padding:0 6px;background:var(--y)}
+.rm h3{margin:2px 0 4px;font:400 17px/1.3 "Do Hyeon"}
+.rm dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:1px 8px;font-size:12.5px;line-height:1.45}.rm dt{font-weight:700}.rm dd{margin:0;overflow-wrap:anywhere}
+.rnote{font-size:12px;background:#f3f3f3;border-left:6px solid var(--r);padding:6px 10px;margin:0 0 10px}
+.toon{border-top:5px solid var(--k);margin-top:12px;padding-top:8px}
+.toon .tk{font:700 14px "Do Hyeon";color:var(--r)}
+.tframe{border:3px solid var(--k);background:repeating-linear-gradient(45deg,#fffbe0,#fffbe0 10px,#fff 10px,#fff 20px);aspect-ratio:4/5;display:flex;align-items:center;justify-content:center;text-align:center;margin:8px 0;box-shadow:5px 5px 0 var(--p)}
+.tph{padding:16px}.tph b{display:block;font:400 22px "Black Han Sans";margin-bottom:6px}.tph span{font-size:13px;color:#444}
+.toon h3{margin:8px 0 4px;font:400 20px/1.3 "Black Han Sans"}.toon p{margin:0 0 6px;font-size:13px;color:#333}
+.corners .grid{grid-template-columns:1fr;gap:8px}.corners .card{box-shadow:3px 3px 0 var(--k);padding:8px 10px;transform:none!important}.corners .card .n{font-size:20px;display:inline}.corners .card h3{font-size:17px;display:inline;margin:0 0 0 6px}.corners .card p{font-size:13px;margin-top:2px}
+.intro details.ac{border:3px solid var(--k);margin-bottom:8px;background:#fff}
+details.ac>summary{cursor:pointer;list-style:none;padding:10px 12px;font:400 18px "Do Hyeon";min-height:46px;display:flex;align-items:center;justify-content:space-between}
+details.ac>summary::-webkit-details-marker{display:none}details.ac>summary::after{content:"+";font:400 24px "Black Han Sans";color:var(--p)}details.ac[open]>summary::after{content:"-"}
+details.ac[open]>summary{background:var(--y)}
+.acb{padding:8px 12px 12px;font-size:14px}.acb p,.acb li{font-size:14px}
+.acb .grid,.acb .steps{grid-template-columns:1fr;gap:8px}
+.acb .card{box-shadow:3px 3px 0 var(--k);padding:8px 10px;transform:none!important}.acb .step{padding:8px 10px;box-shadow:3px 3px 0 var(--k)}.acb .step b{font-size:17px}.acb .step p{font-size:13px}
+.acb table{font-size:12px}.acb th,.acb td{padding:5px 6px;font-size:12px}.acb .badge{font-size:13px;border-width:2px}
+.acb .rule{padding:10px;box-shadow:3px 3px 0 var(--p)}.acb .sample{padding:10px}.acb .sample h3{font-size:16px}.acb h3{font-size:16px}.acb .src{grid-template-columns:1fr 1fr}.acb section{margin:0}
+.tabs{display:none}
+@media(max-width:1000px){.m2{grid-template-columns:1fr}.tabs{display:flex;gap:6px;max-width:1320px;margin:12px auto 0;padding:0 16px}.tabs button{flex:1;min-height:48px;border:3px solid var(--k);background:#fff;font:400 16px "Black Han Sans";cursor:pointer;box-shadow:3px 3px 0 var(--k)}.tabs button.on{background:var(--y)}
+.m2[data-tab="1"] [data-p="2"],.m2[data-tab="1"] [data-p="3"],.m2[data-tab="1"] [data-p="4"]{display:none}
+.m2[data-tab="2"] [data-p="1"],.m2[data-tab="2"] [data-p="3"],.m2[data-tab="2"] [data-p="4"]{display:none}
+.m2[data-tab="3"] [data-p="1"],.m2[data-tab="3"] [data-p="2"],.m2[data-tab="3"] [data-p="4"]{display:none}
+.m2[data-tab="4"] [data-p="1"],.m2[data-tab="4"] [data-p="2"],.m2[data-tab="4"] [data-p="3"]{display:none}
+.m2[data-tab] .tl{display:flex;flex-direction:column}.sidec{display:block}.sidec>*{margin-bottom:12px}
+.grid2{grid-template-columns:1fr}nav.mnav{justify-content:flex-start}}
+@media(max-width:600px){header{padding:10px 12px 8px}.topstrip span:last-child{display:none}}
+.sharelink{margin:10px 0 0;font-weight:700}.sharelink a{color:#000;text-decoration:underline}
+
+
+.board{display:grid;grid-template-columns:1fr 1fr;background:#000;border-top:3px solid #000;border-bottom:3px solid #000}
+.bcol{padding:10px 18px 12px;border-right:3px solid #ff3d9a;min-width:0}.bcol:last-child{border-right:0}
+.bh{color:#ffe600;font-weight:900;font-size:13px;letter-spacing:.02em}.bh small{color:#fff;font-weight:500;margin-left:8px;font-size:11.5px}
+.rot{list-style:none;margin:6px 0 0;padding:0;position:relative;height:3.2em;overflow:hidden}
+.rot li{position:absolute;inset:0;opacity:0;transform:translateY(8px);transition:opacity .35s,transform .35s;pointer-events:none}
+.rot li.on{opacity:1;transform:none;pointer-events:auto}
+.rot a{color:#fff;text-decoration:none;font-weight:700;font-size:15px;line-height:1.35;display:block;overflow:hidden;max-height:2.7em}
+.rot a b{color:#ff3d9a}.rot a em{font-style:normal;background:#ff3d9a;color:#000;padding:0 6px;font-size:12px;margin-right:4px}.rot a small{color:#ffe600;font-weight:500}
+@media(max-width:720px){.board{grid-template-columns:1fr}.bcol{border-right:0;border-bottom:3px solid #ff3d9a;padding:8px 12px 10px}.bcol:last-child{border-bottom:0}.rot a{font-size:14px}}
+.hd .lg img{border:0!important;box-shadow:none!important;width:clamp(150px,30vw,330px)!important;filter:drop-shadow(4px 4px 0 var(--p))}
+@media(max-width:720px){.hd .lg img{width:clamp(130px,52vw,230px)!important}}
+@media(max-width:720px){.hd{flex-direction:column!important;text-align:center!important;gap:6px}.hd .lg img{width:min(74vw,300px)!important}}
+.tl .dn{background:#fff;color:var(--k);font-size:13px;padding:6px 8px}
+h1 .te{color:var(--p);font-size:.82em;display:inline-block;transform:rotate(-6deg) translateY(-.04em);margin:0 .02em}
+.navwrap{position:relative;background:var(--k)}
+.navwrap nav.mnav{padding-right:150px}
+.introbtn{position:absolute;right:12px;top:8px;min-height:40px;padding:4px 14px;background:var(--y);color:var(--k);font:700 15px "Do Hyeon";border:2px solid var(--w);cursor:pointer;white-space:nowrap}
+.introbtn[aria-expanded="true"],.introbtn:hover{background:var(--p);color:#fff}
+h1 .te{color:#fff!important;font-size:1.18em!important;-webkit-text-stroke:3px #111;paint-order:stroke fill;text-shadow:3px 3px 0 var(--p);transform:rotate(-6deg) translateY(-.02em)!important;margin:0 .03em!important}
+.board .bh{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.board .bc{margin-left:auto;display:inline-flex;align-items:center;gap:4px}
+.board .bc i{font:700 12px "Do Hyeon";color:var(--y);font-style:normal;margin-right:4px}
+.board .bc button{min-height:26px;min-width:30px;padding:0 8px;background:#111;color:#fff;border:1px solid #fff;font:700 13px sans-serif;cursor:pointer}
+.board .bc button:hover{background:var(--p)}
+.bottomintro{max-width:1320px;margin:0 auto;padding:10px 16px 40px}
+.bottomintro .acgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:start}
+.bottomintro details.ac{margin:0;background:#fff;border:3px solid var(--k);box-shadow:5px 5px 0 var(--k)}
+.bottomintro details.ac:nth-child(odd){background:var(--y)}
+.bottomintro details.ac:nth-child(even){background:#fff}
+.bottomintro details.ac[open]{grid-column:1/-1}
+.bottomintro details.ac>summary{min-height:64px;display:flex;align-items:center}
+.bottomintro .acb{background:#fff}
+@media(max-width:760px){.bottomintro .acgrid{grid-template-columns:1fr}}
+@media(max-width:760px){.navwrap nav.mnav{padding-right:12px}.introbtn{position:static;display:block;margin:0 12px 8px;width:calc(100% - 24px)}}
+header{padding:14px 16px 10px}.day{margin-top:8px}.hd .tt h1{margin-top:2px}@media(max-width:760px){header{padding:8px 12px 6px}}
+</style>
+<link href="assets/favicon.ico" rel="icon" sizes="any"/><link href="assets/logo_32.png" rel="icon" sizes="32x32" type="image/png"/><link href="assets/logo_192.png" rel="icon" sizes="192x192" type="image/png"/><link href="assets/logo_180.png" rel="apple-touch-icon" sizes="180x180"/><meta content="https://insight2u.github.io/macro-research-hub/journal-monday/assets/og_logo_1200x630.png" property="og:image"/><style>@media(max-width:700px){html,body{min-width:0!important;max-width:100%!important;overflow-x:hidden}.wrap,.m2,.grid,.mainc,.sidec,.board{min-width:0!important;max-width:100%!important}.mnav{overflow-x:auto}.tl input{min-width:0!important;width:100%!important;box-sizing:border-box}.bcol{min-width:0!important}.bc{flex-wrap:wrap}}</style><style>.today-toon{display:block;width:100%;height:auto;border:3px solid #111;background:#fff;margin:8px 0;box-shadow:5px 5px 0 #ff2e7e}#s-toon{scroll-margin-top:16px}</style></head><body><header><div class="kicker">JOURNAL MONDAY · 만평 보관함</div><h1 style="font-size:clamp(36px,9vw,76px)">저널e 먼데이 만평</h1><p>상징은 그림에, 사실 확인은 기사에.</p><a href="./">저널 홈으로 →</a></header><main style="max-width:1080px"><section id="toon-20261130"><div class="tk">2026.11.30(월) · 풍자 만평</div><h2>많이 쌓았다고, 운전대까지?</h2><img class="today-toon" src="https://lh3.googleusercontent.com/d/1qBwmCbJxa46EXb6NjIeR3BtTuwKfS2Lv" width="1600" height="900" alt="큰 토큰 더미와 빈 의자, 투표함과 운전대가 서로 떨어져 있는 상징 풍자 그림" referrerpolicy="no-referrer"/><p>지분의 크기와 경영권의 행사 절차를 구분한 상징 풍자입니다. 실제 인물이나 특정 회의 장면을 재현하지 않았습니다.</p><p><a href="2026-11-29-hanjinkal-factcheck.html">관련 기사: 호반이 최대주주면 한진칼 경영권도 넘어갔다? →</a></p><p><a href="https://drive.google.com/file/d/1qBwmCbJxa46EXb6NjIeR3BtTuwKfS2Lv/view?usp=drivesdk&authuser=youngsun1976%40gmail.com" target="_blank" rel="noopener">그림 원본 보기</a></p></section><hr/><p>현재 등록된 만평은 1편입니다. 새 만평을 올리면 날짜순으로 이곳에 보관합니다.</p><a href="./#s-toon">홈 만평으로 →</a></main><footer>저널e 먼데이 · 풍자라는 성격은 표시하며 실제 인물에 대한 확인되지 않은 의혹을 사실로 단정하지 않습니다.</footer></body></html>
