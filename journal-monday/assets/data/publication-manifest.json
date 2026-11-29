@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-11-29",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-11-30T01:09:13+09:00",
+  "updated_at": "2026-11-30T02:01:06+09:00",
   "targets": {
     "article_topics": 26,
     "article_topics_published": 26,
@@ -18,7 +18,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-11-30T01:09:13+09:00"
+      "modified_at": "2026-11-30T02:01:06+09:00"
     },
     {
       "id": "a2",
@@ -29,7 +29,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-11-30T01:09:13+09:00"
+      "modified_at": "2026-11-30T02:01:06+09:00"
     },
     {
       "id": "a3",
@@ -40,7 +40,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-11-30T01:09:13+09:00"
+      "modified_at": "2026-11-30T02:01:06+09:00"
     },
     {
       "id": "a4",
@@ -51,7 +51,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-11-30T01:09:13+09:00"
+      "modified_at": "2026-11-30T02:01:06+09:00"
     },
     {
       "id": "a5",
@@ -62,7 +62,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-11-30T01:09:13+09:00"
+      "modified_at": "2026-11-30T02:01:06+09:00"
     },
     {
       "id": "a6",
@@ -73,7 +73,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-11-30T01:09:13+09:00"
+      "modified_at": "2026-11-30T02:01:06+09:00"
     },
     {
       "id": "a7",
@@ -84,7 +84,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-11-30T01:09:13+09:00"
+      "modified_at": "2026-11-30T02:01:06+09:00"
     },
     {
       "id": "a8",
@@ -95,7 +95,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-11-30T01:09:13+09:00"
+      "modified_at": "2026-11-30T02:01:06+09:00"
     },
     {
       "id": "a9",
@@ -106,7 +106,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-11-30T01:09:13+09:00"
+      "modified_at": "2026-11-30T02:01:06+09:00"
     },
     {
       "id": "a10",
@@ -117,7 +117,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-11-30T01:09:13+09:00"
+      "modified_at": "2026-11-30T02:01:06+09:00"
     },
     {
       "id": "a11",
@@ -128,7 +128,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-11-30T01:09:13+09:00"
+      "modified_at": "2026-11-30T02:01:06+09:00"
     },
     {
       "id": "a12",
@@ -139,7 +139,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-11-30T01:09:13+09:00"
+      "modified_at": "2026-11-30T02:01:06+09:00"
     },
     {
       "id": "a13",
@@ -150,7 +150,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-11-30T01:09:13+09:00"
+      "modified_at": "2026-11-30T02:01:06+09:00"
     },
     {
       "id": "a14",
@@ -161,7 +161,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-11-30T01:09:13+09:00"
+      "modified_at": "2026-11-30T02:01:06+09:00"
     },
     {
       "id": "a15",
@@ -172,7 +172,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-11-30T01:09:13+09:00"
+      "modified_at": "2026-11-30T02:01:06+09:00"
     },
     {
       "id": "a16",
@@ -183,7 +183,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-11-30T01:09:13+09:00"
+      "modified_at": "2026-11-30T02:01:06+09:00"
     },
     {
       "id": "a17",
@@ -194,7 +194,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-11-30T01:09:13+09:00"
+      "modified_at": "2026-11-30T02:01:06+09:00"
     },
     {
       "id": "a18",
@@ -205,7 +205,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-11-30T01:09:13+09:00"
+      "modified_at": "2026-11-30T02:01:06+09:00"
     },
     {
       "id": "a19",
@@ -216,7 +216,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-11-30T01:09:13+09:00"
+      "modified_at": "2026-11-30T02:01:06+09:00"
     },
     {
       "id": "a20",
@@ -227,7 +227,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-11-30T01:09:13+09:00"
+      "modified_at": "2026-11-30T02:01:06+09:00"
     },
     {
       "id": "a21",
@@ -238,7 +238,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-11-30T01:09:13+09:00"
+      "modified_at": "2026-11-30T02:01:06+09:00"
     },
     {
       "id": "a22",
@@ -249,7 +249,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-11-30T01:09:13+09:00"
+      "modified_at": "2026-11-30T02:01:06+09:00"
     },
     {
       "id": "a24",
@@ -260,7 +260,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-11-30T01:09:13+09:00"
+      "modified_at": "2026-11-30T02:01:06+09:00"
     },
     {
       "id": "a25",
@@ -271,7 +271,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-11-30T01:09:13+09:00"
+      "modified_at": "2026-11-30T02:01:06+09:00"
     },
     {
       "id": "a23",
@@ -282,7 +282,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-11-30T01:09:13+09:00"
+      "modified_at": "2026-11-30T02:01:06+09:00"
     },
     {
       "id": "2026-11-29-hanjinkal-factcheck",
@@ -292,16 +292,16 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-11-29T19:33:51+09:00"
+      "modified_at": "2026-11-30T02:01:06+09:00"
     }
   ],
-  "last_content_modified_at": "2026-11-30T01:09:13+09:00",
+  "last_content_modified_at": "2026-11-30T02:01:06+09:00",
   "cartoon": {
     "date": "2026-11-30",
     "url": "https://insight2u.github.io/macro-research-hub/journal-monday/cartoons.html#toon-20261130",
     "image_host": "Google Drive",
     "status": "published",
-    "modified_at": "2026-11-30T01:09:13+09:00"
+    "modified_at": "2026-11-30T02:01:06+09:00"
   },
   "manifest_policy": "Rebuilt from published HTML and content commit times before every checked push; revisions do not count as new articles.",
   "indexed_totals": {
