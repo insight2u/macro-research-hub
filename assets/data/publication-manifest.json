@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-11-30",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-11-30T10:08:00+09:00",
+  "updated_at": "2026-12-01T00:05:00+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 22,
-    "article_pages_published": 22,
+    "article_topics_published": 23,
+    "article_pages_published": 23,
     "languages": [
       "ko",
       "en",
@@ -2617,6 +2617,17 @@
       "language": "ko",
       "status": "published",
       "section": "재벌집 속으로"
+    },
+    {
+      "id": "2026-11-30-market-100-halts-stability-fund-ko",
+      "date": "2026-11-30",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-11-30-market-100-halts-stability-fund-ko.html",
+      "published_at": "2026-11-30T23:55:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "section": "마이다스의 Z-Tech",
+      "modified_at": "2026-11-30T23:51:24+09:00"
     }
   ],
   "release_state": "published_verified",
@@ -2626,5 +2637,10 @@
     "method": "All linked article responses matched published HTML bytes",
     "homepage_url": "https://insight2u.github.io/macro-research-hub/",
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
+  },
+  "indexed_totals": {
+    "article_topics": 230,
+    "article_pages": 230,
+    "scope": "existing manifest plus article HTML with publication metadata"
   }
 }
