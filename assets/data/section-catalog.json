@@ -13,6 +13,10 @@
       "회장님의 도박판"
     ],
     [
+      "chaebol",
+      "재벌집 속으로"
+    ],
+    [
       "consumer",
       "트렌드人체크카드"
     ],
@@ -269,6 +273,19 @@
       "fr": "어울렁더울렁(엔터테인먼트)",
       "de": "어울렁더울렁(엔터테인먼트)",
       "it": "어울렁더울렁(엔터테인먼트)"
+    },
+    "chaebol": {
+      "ko": "재벌집 속으로",
+      "en": "재벌집 속으로",
+      "ja": "재벌집 속으로",
+      "zh": "재벌집 속으로",
+      "es": "재벌집 속으로",
+      "ru": "재벌집 속으로",
+      "ar": "재벌집 속으로",
+      "sw": "재벌집 속으로",
+      "fr": "재벌집 속으로",
+      "de": "재벌집 속으로",
+      "it": "재벌집 속으로"
     }
   },
   "ui": {
@@ -428,6 +445,10 @@
     "housing": [
       "의식주·소득·투자",
       "Living costs, income and investment"
+    ],
+    "chaebol": [
+      "재벌그룹의 역사·현재·미래 연재",
+      "재벌그룹의 역사·현재·미래 연재"
     ]
   },
   "rows": [
@@ -435,9 +456,9 @@
       "id": "report-2026-11-30-sam01-chip-profit-structure",
       "title": "삼성 ① 영업이익 107조 원 중 106조 원이 반도체, 숫자가 보여 주는 이익의 구조",
       "subtitle": "삼성전자 3분기 공시를 부문별로 나누면 이익이 어디서 나오는지 보인다. 같은 숫자를 낙관과 신중, 두 시나리오로 읽는다.",
-      "category": "회장님의 도박판",
-      "field": "회장님의 도박판",
-      "tag": "2026.11.30 삼성 특별연재",
+      "category": "재벌집 속으로",
+      "field": "재벌집 속으로",
+      "tag": "2026.11.30 재벌집 속으로 · 삼성 ①",
       "date": "2026.11.30",
       "author": "데일리샷 마크로 리서치",
       "impact": "NORMAL",
@@ -461,7 +482,8 @@
           "summary": "삼성전자 3분기 공시를 부문별로 나누면 이익이 어디서 나오는지 보인다. 같은 숫자를 낙관과 신중, 두 시나리오로 읽는다.",
           "category": "회장님의 도박판"
         }
-      }
+      },
+      "section": "chaebol"
     },
     {
       "id": "report-2026-11-30-weekend-boxoffice-1130",
@@ -31420,6 +31442,19 @@
       "fr": "Public activities, production, industry and original creator channels. Articles currently in Korean.",
       "de": "Public activities, production, industry and original creator channels. Articles currently in Korean.",
       "it": "Public activities, production, industry and original creator channels. Articles currently in Korean."
+    },
+    "chaebol": {
+      "ko": "재벌그룹의 역사·현재·미래를 공개 자료로 읽는 연재",
+      "en": "재벌그룹의 역사·현재·미래를 공개 자료로 읽는 연재",
+      "ja": "재벌그룹의 역사·현재·미래를 공개 자료로 읽는 연재",
+      "zh": "재벌그룹의 역사·현재·미래를 공개 자료로 읽는 연재",
+      "es": "재벌그룹의 역사·현재·미래를 공개 자료로 읽는 연재",
+      "ru": "재벌그룹의 역사·현재·미래를 공개 자료로 읽는 연재",
+      "ar": "재벌그룹의 역사·현재·미래를 공개 자료로 읽는 연재",
+      "sw": "재벌그룹의 역사·현재·미래를 공개 자료로 읽는 연재",
+      "fr": "재벌그룹의 역사·현재·미래를 공개 자료로 읽는 연재",
+      "de": "재벌그룹의 역사·현재·미래를 공개 자료로 읽는 연재",
+      "it": "재벌그룹의 역사·현재·미래를 공개 자료로 읽는 연재"
     }
   }
 }
