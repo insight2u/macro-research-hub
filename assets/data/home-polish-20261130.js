@@ -13,9 +13,9 @@ if(!document.getElementById('home-polish-style')){const st=document.createElemen
 #nr-article-grid>.nr-card>.nr-read,#nr-article-grid>.nr-card>a:last-child{grid-column:2;grid-row:var(--rr,auto);white-space:nowrap;align-self:end;margin:0 0 2px;padding:0;background:none;border:0;font-size:13px;cursor:pointer;color:var(--accent,#24716a);font-weight:700}
 #nr-media #nm-prev,#nr-media #nm-pause,#nr-media #nm-next{padding:2px 9px!important;min-height:0!important;height:auto!important;line-height:1.4!important;font-size:12px!important;width:auto!important}
 #nr-media #nm-prev,#nr-media #nm-pause,#nr-media #nm-next{margin:0 4px 0 0!important}
-#nr-section-links{display:flex!important;flex-direction:column;align-items:stretch!important;gap:7px;text-align:left!important}
-#nr-section-links>h2{margin:0 0 4px}
-#nr-section-links>a.sec-chip{display:flex!important;flex-direction:column;align-items:flex-start!important;width:100%!important;max-width:none!important;margin:0!important;text-align:left!important;box-sizing:border-box;gap:1px;padding:9px 12px 9px 14px;border:1px solid #d7d2c3;border-left:5px solid var(--sc,#24716a);border-radius:6px;background:#fffdf8;text-decoration:none;color:#173e39;line-height:1.35}
+#nr-section-links{display:flex!important;flex-direction:column!important;flex-wrap:nowrap!important;width:100%!important;max-width:100%!important;box-sizing:border-box;overflow:hidden;align-items:stretch!important;gap:7px;text-align:left!important}
+#nr-section-links>h2{margin:0 0 4px;width:100%!important;flex:0 0 auto!important}#nr-section-links>a.sec-chip b,#nr-section-links>a.sec-chip small{overflow-wrap:anywhere;word-break:keep-all;white-space:normal;max-width:100%}
+#nr-section-links>a.sec-chip{display:flex!important;min-width:0!important;flex:0 0 auto!important;flex-direction:column;align-items:flex-start!important;width:100%!important;max-width:none!important;margin:0!important;text-align:left!important;box-sizing:border-box;gap:1px;padding:9px 12px 9px 14px;border:1px solid #d7d2c3;border-left:5px solid var(--sc,#24716a);border-radius:6px;background:#fffdf8;text-decoration:none;color:#173e39;line-height:1.35}
 #nr-section-links>a.sec-chip b{font-size:15px;font-weight:700}
 #nr-section-links>a.sec-chip small{font-size:12px;color:#6b7472}
 #nr-section-links>a.sec-chip:hover,#nr-section-links>a.sec-chip:focus{background:#f1f5ef}
