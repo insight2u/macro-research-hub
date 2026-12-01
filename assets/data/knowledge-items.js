@@ -30,6 +30,28 @@ const items = [{"id": "208e42c8c5e280818967ce36a5ab4e9f", "title": "Chemical Eng
   },
   "full_markdown": "# 12월 1일 아침 브리핑: 코스피 6% 반등 뒤, 수출 발표와 예산 시한\n\n11월 30일 코스피 5,221.17(+6.21%)·코스닥 736.55(+3.89%) 마감, 여야 예산안은 12월 2일 처리 목표. 오늘 11월 수출입동향 발표."
 },
+ {
+  "id": "report-2026-12-01-export-1216-record-semiconductor",
+  "title": "11월 수출 1216억달러, 역대 최대…반도체가 51.8%",
+  "subtitle": "산업통상부 12월 1일 11월 수출입동향. 수출 1216억4000만달러로 역대 최대, 반도체는 630억달러로 전체의 51.8%다.",
+  "category": "공장장 보고",
+  "field": "공장장 보고",
+  "tag": "2026.12.01 발행",
+  "date": "2026.12.01",
+  "author": "데일리샷 마크로 리서치",
+  "impact": "NORMAL",
+  "summary": "산업통상부 12월 1일 11월 수출입동향. 수출 1216억4000만달러로 역대 최대, 반도체는 630억달러로 전체의 51.8%다.",
+  "filename": "2026-12-01-export-1216-record-semiconductor-ko.html",
+  "read_time": "4분",
+  "edition": "daily",
+  "available_languages": [
+    "ko"
+  ],
+  "publication_urls": {
+    "ko": "2026-12-01-export-1216-record-semiconductor-ko.html"
+  },
+  "full_markdown": "# 11월 수출 1216억달러, 역대 최대…반도체가 51.8%\n\n산업통상부 12월 1일 11월 수출입동향. 수출 1216억4000만달러로 역대 최대, 반도체는 630억달러로 전체의 51.8%다."
+},
   {
   "id": "report-2026-12-01-industrial-activity-three-months-down",
   "title": "10월 산업활동, 생산·소비·투자 동반 감소…건설기성 -5.6% 최대 폭",

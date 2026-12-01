@@ -453,6 +453,28 @@
   },
   "rows": [
     {
+      "id": "report-2026-12-01-export-1216-record-semiconductor",
+      "title": "11월 수출 1216억달러, 역대 최대…반도체가 51.8%",
+      "subtitle": "산업통상부 12월 1일 11월 수출입동향. 수출 1216억4000만달러로 역대 최대, 반도체는 630억달러로 전체의 51.8%다.",
+      "category": "공장장 보고",
+      "field": "공장장 보고",
+      "tag": "2026.12.01 발행",
+      "date": "2026.12.01",
+      "author": "데일리샷 마크로 리서치",
+      "impact": "NORMAL",
+      "summary": "산업통상부 12월 1일 11월 수출입동향. 수출 1216억4000만달러로 역대 최대, 반도체는 630억달러로 전체의 51.8%다.",
+      "filename": "2026-12-01-export-1216-record-semiconductor-ko.html",
+      "read_time": "4분",
+      "edition": "daily",
+      "available_languages": [
+        "ko"
+      ],
+      "publication_urls": {
+        "ko": "2026-12-01-export-1216-record-semiconductor-ko.html"
+      },
+      "full_markdown": "# 11월 수출 1216억달러, 역대 최대…반도체가 51.8%\n\n산업통상부 12월 1일 11월 수출입동향. 수출 1216억4000만달러로 역대 최대, 반도체는 630억달러로 전체의 51.8%다."
+    },
+    {
       "id": "report-2026-11-30-sam01-chip-profit-structure",
       "title": "삼성 ① 영업이익 107조 원 중 106조 원이 반도체, 숫자가 보여 주는 이익의 구조",
       "subtitle": "삼성전자 3분기 공시를 부문별로 나누면 이익이 어디서 나오는지 보인다. 같은 숫자를 낙관과 신중, 두 시나리오로 읽는다.",
