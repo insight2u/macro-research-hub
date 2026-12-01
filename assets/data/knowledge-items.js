@@ -220,6 +220,28 @@ const items = [{"id": "208e42c8c5e280818967ce36a5ab4e9f", "title": "Chemical Eng
   },
   "full_markdown": "# 11월 수출 1216억달러, 역대 최대…반도체가 51.8%\n\n산업통상부 12월 1일 11월 수출입동향. 수출 1216억4000만달러로 역대 최대, 반도체는 630억달러로 전체의 51.8%다."
 },
+{
+  "id": "report-2026-12-01-kim-youngik-export-stock-signal",
+  "title": "수출은 역대 최대인데 주가는 다른 신호를 보냈다 — 김영익의 지표 네 개로 읽는 11월",
+  "subtitle": "김영익 서강대 겸임교수가 12월 1일 영상에서 제시한 네 지표. 일평균 수출로 본 적정 코스피 5,909, 반도체 수출과 삼성전자 주가의 괴리, HP필터 추세 이탈, 7월 정점의 선행지수로 11월 수출과 주가를 다시 읽는다.",
+  "category": "마이다스의 Z-Tech",
+  "field": "마이다스의 Z-Tech",
+  "tag": "2026.12.01 발행",
+  "date": "2026.12.01",
+  "author": "데일리샷 마크로 리서치",
+  "impact": "NORMAL",
+  "summary": "김영익 서강대 겸임교수가 12월 1일 영상에서 제시한 네 지표. 일평균 수출로 본 적정 코스피 5,909, 반도체 수출과 삼성전자 주가의 괴리, HP필터 추세 이탈, 7월 정점의 선행지수로 11월 수출과 주가를 다시 읽는다.",
+  "filename": "2026-12-01-kim-youngik-export-stock-signal-ko.html",
+  "read_time": "6분",
+  "edition": "daily",
+  "available_languages": [
+   "ko"
+  ],
+  "publication_urls": {
+   "ko": "2026-12-01-kim-youngik-export-stock-signal-ko.html"
+  },
+  "full_markdown": "# 수출은 역대 최대인데 주가는 다른 신호를 보냈다 — 김영익의 지표 네 개로 읽는 11월\n\n김영익 서강대 겸임교수가 12월 1일 영상에서 제시한 네 지표. 일평균 수출로 본 적정 코스피 5,909, 반도체 수출과 삼성전자 주가의 괴리, HP필터 추세 이탈, 7월 정점의 선행지수로 11월 수출과 주가를 다시 읽는다."
+ },
   {
   "id": "report-2026-12-01-industrial-activity-three-months-down",
   "title": "10월 산업활동, 생산·소비·투자 동반 감소…건설기성 -5.6% 최대 폭",
