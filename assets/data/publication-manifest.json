@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-01",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-01T11:08:00+09:00",
+  "updated_at": "2026-12-01T12:35:13+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 20,
-    "article_pages_published": 20,
+    "article_topics_published": 21,
+    "article_pages_published": 21,
     "languages": [
       "ko",
       "en",
@@ -3075,8 +3075,19 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": null,
+      "modified_at": "2026-12-01T12:29:22+09:00",
       "section": "네 생각, 내 생각, 우리 생각"
+    },
+    {
+      "id": "2026-12-01-dl01-leehaewook-structure-jv-ko",
+      "date": "2026-12-01",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-01-dl01-leehaewook-structure-jv-ko.html",
+      "published_at": "2026-12-01T13:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": null,
+      "section": "재벌집 속으로"
     }
   ],
   "release_state": "published_verified",
@@ -3088,11 +3099,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 250,
-    "article_pages": 250,
+    "article_topics": 251,
+    "article_pages": 251,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-01T11:08:00+09:00",
+  "last_content_modified_at": "2026-12-01T12:35:13+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
