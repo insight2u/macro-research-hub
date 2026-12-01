@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-01",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-01T12:35:13+09:00",
+  "updated_at": "2026-12-01T14:40:00+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 21,
-    "article_pages_published": 21,
+    "article_topics_published": 22,
+    "article_pages_published": 22,
     "languages": [
       "ko",
       "en",
@@ -3083,6 +3083,17 @@
       "date": "2026-12-01",
       "url": "https://insight2u.github.io/macro-research-hub/2026-12-01-dl01-leehaewook-structure-jv-ko.html",
       "published_at": "2026-12-01T13:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": null,
+      "section": "재벌집 속으로"
+    },
+    {
+      "id": "2026-12-01-yulsan-daewoo-01-growth-financing-ko",
+      "date": "2026-12-01",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-01-yulsan-daewoo-01-growth-financing-ko.html",
+      "published_at": "2026-12-01T14:40:00+09:00",
       "channel": "web",
       "language": "ko",
       "status": "published",
