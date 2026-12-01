@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-01",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-01T09:12:11+09:00",
+  "updated_at": "2026-12-01T10:54:41+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 18,
-    "article_pages_published": 18,
+    "article_topics_published": 19,
+    "article_pages_published": 19,
     "languages": [
       "ko",
       "en",
@@ -3046,15 +3046,15 @@
       "modified_at": "2026-12-01T07:44:50+09:00"
     },
     {
-        "id": "2026-12-01-sam02-ownership-structure-ko",
-        "date": "2026-12-01",
-        "url": "https://insight2u.github.io/macro-research-hub/2026-12-01-sam02-ownership-structure-ko.html",
-        "published_at": "2026-12-01T11:00:00+09:00",
-        "channel": "web",
-        "language": "ko",
-        "status": "published",
-        "modified_at": "2026-12-01T10:55:00+09:00",
-        "section": "재벌집 속으로"
+      "id": "2026-12-01-sam02-ownership-structure-ko",
+      "date": "2026-12-01",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-01-sam02-ownership-structure-ko.html",
+      "published_at": "2026-12-01T11:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-01T10:54:41+09:00",
+      "section": "재벌집 속으로"
     },
     {
       "id": "2026-12-01-export-1216-record-semiconductor-ko",
@@ -3077,11 +3077,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 248,
-    "article_pages": 248,
+    "article_topics": 249,
+    "article_pages": 249,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-01T09:12:11+09:00",
+  "last_content_modified_at": "2026-12-01T10:54:41+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
