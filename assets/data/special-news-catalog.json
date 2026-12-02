@@ -586,6 +586,23 @@
         "it"
       ],
       "translation_status": "complete"
+    },
+    {
+      "id": "special-2026-12-02-buffett-tribute",
+      "group": "buffett-tribute",
+      "desk": "finance",
+      "category": "마이다스의 Z-Tech",
+      "date": "2026.12.02",
+      "titles": {
+        "ko": "투자의 신, 가장 위대한 선생으로 가다 — 워런 버핏 96년의 기록",
+        "en": "The god of investing departs as its greatest teacher: Warren Buffett, 1930-2026",
+        "ja": "投資の神、最も偉大な先生として逝く — ウォーレン・バフェット96年の記録",
+        "zh": "投资之神，作为最伟大的老师离去 — 沃伦·巴菲特96年的记录"
+      },
+      "urls": {
+        "ko": "2026-12-02-buffett-great-american-tribute-ko.html"
+      },
+      "status": "published"
     }
   ]
 }
