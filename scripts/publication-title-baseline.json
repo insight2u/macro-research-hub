@@ -1,4 +1,24 @@
 {
+ "2026-12-01-budget-no-floor-today-dec2-target-ko.html": [
+  "90b1ce8e27ec6e0adec65f19ea5cafef8535a114ceb2ca379ec23c053a7a7c0d"
+ ],
+ "2026-12-02-buffett-great-american-tribute-ko.html": [
+  "da9c46df77f95bb40ac7072a4239aa0ac08f2098961e24b3ca051ce6d1053e66",
+  "c23416cb73e5d1c85b08f2d3c4e7f2cfd0b71c6609a04ee42dcb76ce13d61af5",
+  "3f377e42304c0a3573366edaa26f3ba507c75ef82dc7b4df7924f548b8abc61b"
+ ],
+ "2026-12-03-berkshire-60years-investment-company-ko.html": [
+  "0c0608b828f25bf4ec9c0c181152f5e6fce3f2fefce89b618802225d4efeb647"
+ ],
+ "2026-12-03-berkshire-after-buffett-market-ko.html": [
+  "7fd4e47e62f39e53ebb50b1b8388a2474728772abd2fd3ea85588fc6beb7d64f"
+ ],
+ "2026-12-03-daily-cartoon-ko.html": [
+  "a3191c7527c526c3cf34ca59f99beab6e99dd197a2dc4e75108fd21758a02e0b"
+ ],
+ "2026-12-03-morning-briefing-ko.html": [
+  "a9a72ef462298201322ceb1dd627a4d3e7a13455e89d0c27231fda67cd660c63"
+ ],
  "assets/data/economic-trends.js": [
   "53f8f61c01fc98a3628c65aad81661b89a5761c92a8dee906b0182246f79c953",
   "6348dfb29e0ea9d8097e2a82c530b109a06ddaeab61684038139764f744ca3e2"
@@ -132,13 +152,5 @@
   "6fc5da225cdd190ba3432eb54daebdbc8109b64aa19eed1a7b92bbd0a00da98e",
   "6f44e22cbd94f0b6fa6c20c3ae186ec1ddba80219a13d00ff2cb387602d8839f",
   "fcaf1a5e7509ea83182ebef783809b110094ab2abfd6416f0c243a2daa473157"
- ],
- "2026-12-01-budget-no-floor-today-dec2-target-ko.html": [
-  "90b1ce8e27ec6e0adec65f19ea5cafef8535a114ceb2ca379ec23c053a7a7c0d"
- ],
- "2026-12-02-buffett-great-american-tribute-ko.html": [
-  "da9c46df77f95bb40ac7072a4239aa0ac08f2098961e24b3ca051ce6d1053e66",
-  "c23416cb73e5d1c85b08f2d3c4e7f2cfd0b71c6609a04ee42dcb76ce13d61af5",
-  "3f377e42304c0a3573366edaa26f3ba507c75ef82dc7b4df7924f548b8abc61b"
  ]
 }
