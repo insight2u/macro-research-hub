@@ -3,6 +3,7 @@ set -eu
 cd "$(dirname "$0")/.."
 python3 scripts/publication-title-gate.py
 python3 scripts/no-scope-block-gate.py
+python3 scripts/ticker-freshness-gate.py
 git diff --check
 python3 scripts/sync-publication-manifest.py
 if [ -d journal-monday ]; then
