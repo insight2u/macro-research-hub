@@ -8,10 +8,14 @@ Object.keys(NEW_LANGUAGE_STATUS).forEach(function(l){DICT[l]=NEW_LANGUAGE_STATUS
 Object.keys(DICT).forEach(function(l){DICT[l]['마감·과거자료']='Dated snapshots';DICT[l]['자동갱신 아님']='Not auto-updated';});
 DICT.en['과거자료 · 2026-11-17 미국 마감']='Archive: US close 2026-11-17';
 var LANGS = ['ko','en','zh','ja','es','ru','ar','sw','fr','de','it'];
+// 2026-12-02: only languages with current-edition content stay selectable.
+// Planned languages (2027~) fall back to Korean instead of showing stale editions.
+var ACTIVE_LANGS = ['ko','en','zh','ja','es'];
 var cur = 'ko';
 try { cur = localStorage.getItem('magazine-lang') || 'ko'; } catch(e) {}
 var requestedLang=new URLSearchParams(location.search).get('lang');if(requestedLang)cur=requestedLang;
 if (LANGS.indexOf(cur) < 0) cur = 'ko';
+if (ACTIVE_LANGS.indexOf(cur) < 0) cur = 'ko';
 var origCache = new Map();
 var FALLBACK = {"en": "Full translation of this article is in progress. The Korean original is shown below.", "zh": "本文完整翻译正在准备中，以下为韩语原文。", "ja": "本文の全文翻訳は準備中です。韓国語の原文を表示します。", "es": "La traducción completa de este artículo está en preparación; se muestra el original en coreano.", "ru": "Полный перевод этой статьи готовится; ниже показан корейский оригинал.", "ar": "الترجمة الكاملة لهذا المقال قيد الإعداد؛ يظهر النص الكوري الأصلي أدناه.", "sw": "Tafsiri kamili ya makala hii inaendelea; tunaonyesha asili ya Kikorea hapa chini."};
 window.BODY_I18N = {
@@ -2745,6 +2749,13 @@ function greetOnce(lang){
   greetLang(lang);
 }
 document.querySelectorAll('#lang-bar .lang-btn').forEach(function(b){
+  if (ACTIVE_LANGS.indexOf(b.dataset.lang) < 0) {
+    b.disabled = true;
+    b.setAttribute('aria-disabled','true');
+    b.classList.add('lang-off');
+    b.title = (b.title ? b.title + ' · ' : '') + '준비 중 · In preparation';
+    return;
+  }
   b.addEventListener('click', function(){ applyLang(b.dataset.lang, true); });
   b.addEventListener('mouseenter', function(){ greetOnce(b.dataset.lang); });
   b.addEventListener('touchstart', function(){ greetOnce(b.dataset.lang); }, {passive:true});
