@@ -470,6 +470,270 @@
   },
   "rows": [
     {
+      "id": "report-2026-12-02-daily-cartoon",
+      "title": "오늘의 만평: 달력을 넘기는 아침, 덩굴이 오른다",
+      "subtitle": "12월 2일 아침판 기사들을 한 장의 텍스트 없는 그림으로 엮은 만평과 해설.",
+      "category": "만평",
+      "field": "만평",
+      "tag": "2026.12.02 발행",
+      "date": "2026.12.02",
+      "author": "데일리샷 마크로 리서치",
+      "impact": "NORMAL",
+      "summary": "12월 2일 아침판 기사들을 한 장의 텍스트 없는 그림으로 엮은 만평과 해설.",
+      "filename": "2026-12-02-daily-cartoon-ko.html",
+      "read_time": "5분",
+      "edition": "daily",
+      "available_languages": [
+        "ko"
+      ],
+      "publication_urls": {
+        "ko": "2026-12-02-daily-cartoon-ko.html"
+      },
+      "full_markdown": "# report-2026-12-02-daily-cartoon"
+    },
+    {
+      "id": "report-2026-12-02-book-gumyeongcheong-baekheena-kyobo",
+      "title": "백희나 『구멍청』 — 독자 10만 명이 뽑은 2026 올해의 책",
+      "subtitle": "교보문고 '2026 올해의 책' 1위에 백희나 작가의 그림책 『구멍청』이 올랐다. 독자 10만여 표가 참여한 투표 결과다.",
+      "category": "Bookz 북리뷰",
+      "field": "Bookz 북리뷰",
+      "tag": "2026.12.02 발행",
+      "date": "2026.12.02",
+      "author": "데일리샷 마크로 리서치",
+      "impact": "NORMAL",
+      "summary": "교보문고 '2026 올해의 책' 1위에 백희나 작가의 그림책 『구멍청』이 올랐다. 독자 10만여 표가 참여한 투표 결과다.",
+      "filename": "2026-12-02-book-gumyeongcheong-baekheena-kyobo-ko.html",
+      "read_time": "5분",
+      "edition": "daily",
+      "available_languages": [
+        "ko"
+      ],
+      "publication_urls": {
+        "ko": "2026-12-02-book-gumyeongcheong-baekheena-kyobo-ko.html"
+      },
+      "full_markdown": "# report-2026-12-02-book-gumyeongcheong-baekheena-kyobo"
+    },
+    {
+      "id": "report-2026-12-02-chicago-pile-1942-first-reactor",
+      "title": "1942년 12월 2일, 스태그 필드의 원자로 — 인류가 핵에너지를 연 날",
+      "subtitle": "1942년 12월 2일 시카고대학 스태그 필드에서 인류 최초의 자기지속 핵연쇄반응이 성공했다. Chicago Pile-1의 이 날이 연 날이다.",
+      "category": "역사의 순간",
+      "field": "역사의 순간",
+      "tag": "2026.12.02 발행",
+      "date": "2026.12.02",
+      "author": "데일리샷 마크로 리서치",
+      "impact": "NORMAL",
+      "summary": "1942년 12월 2일 시카고대학 스태그 필드에서 인류 최초의 자기지속 핵연쇄반응이 성공했다. Chicago Pile-1의 이 날이 연 날이다.",
+      "filename": "2026-12-02-chicago-pile-1942-first-reactor-ko.html",
+      "read_time": "5분",
+      "edition": "daily",
+      "available_languages": [
+        "ko"
+      ],
+      "publication_urls": {
+        "ko": "2026-12-02-chicago-pile-1942-first-reactor-ko.html"
+      },
+      "full_markdown": "# report-2026-12-02-chicago-pile-1942-first-reactor"
+    },
+    {
+      "id": "report-2026-12-02-boxoffice-boksul-december-hold",
+      "title": "'폭설', 12월에도 1위 — 3주차 흥행의 무게",
+      "subtitle": "김윤석·구교환 주연 '폭설'이 12월 1일에도 박스오피스 1위를 지켰다. 주말 3주 연속 1위에 이어 12월 첫 거래일도 수성했다.",
+      "category": "도파민 공장",
+      "field": "도파민 공장",
+      "tag": "2026.12.02 발행",
+      "date": "2026.12.02",
+      "author": "데일리샷 마크로 리서치",
+      "impact": "NORMAL",
+      "summary": "김윤석·구교환 주연 '폭설'이 12월 1일에도 박스오피스 1위를 지켰다. 주말 3주 연속 1위에 이어 12월 첫 거래일도 수성했다.",
+      "filename": "2026-12-02-boxoffice-boksul-december-hold-ko.html",
+      "read_time": "5분",
+      "edition": "daily",
+      "available_languages": [
+        "ko"
+      ],
+      "publication_urls": {
+        "ko": "2026-12-02-boxoffice-boksul-december-hold-ko.html"
+      },
+      "full_markdown": "# report-2026-12-02-boxoffice-boksul-december-hold"
+    },
+    {
+      "id": "report-2026-12-02-duet-morning-alone-first-day",
+      "title": "이창섭·솔라 '아침에 혼자 눈을 뜨더라도' — 91년생 절친의 첫 듀엣",
+      "subtitle": "마마무 솔라와 비투비 이창섭이 12월 1일 듀엣 발라드 '아침에 혼자 눈을 뜨더라도'를 발매했다. 1991년생 동갑내기 절친의 첫 듀엣곡이다.",
+      "category": "도파민 공장",
+      "field": "도파민 공장",
+      "tag": "2026.12.02 발행",
+      "date": "2026.12.02",
+      "author": "데일리샷 마크로 리서치",
+      "impact": "NORMAL",
+      "summary": "마마무 솔라와 비투비 이창섭이 12월 1일 듀엣 발라드 '아침에 혼자 눈을 뜨더라도'를 발매했다. 1991년생 동갑내기 절친의 첫 듀엣곡이다.",
+      "filename": "2026-12-02-duet-morning-alone-first-day-ko.html",
+      "read_time": "5분",
+      "edition": "daily",
+      "available_languages": [
+        "ko"
+      ],
+      "publication_urls": {
+        "ko": "2026-12-02-duet-morning-alone-first-day-ko.html"
+      },
+      "full_markdown": "# report-2026-12-02-duet-morning-alone-first-day"
+    },
+    {
+      "id": "report-2026-12-02-opinion02-nbs-choheidae-impeachment",
+      "title": "여론 ② 대법원장 탄핵, 찬성 34% 대 반대 44% — 지지층은 완전히 갈렸다",
+      "subtitle": "전국지표조사(NBS)에서 대법원장 탄핵 추진에 대한 찬성 34%, 반대 44%로 나타났다. 지지 정당별로는 민주당 지지층 찬성 61%, 국민의힘 지지층 반대 80%로 완전히 갈렸다. 조사 개요와 함께 숫자를 읽는다.",
+      "category": "네 생각, 내 생각, 우리 생각",
+      "field": "여론",
+      "tag": "2026.12.02 발행",
+      "date": "2026.12.02",
+      "author": "데일리샷 마크로 리서치",
+      "impact": "NORMAL",
+      "summary": "전국지표조사(NBS)에서 대법원장 탄핵 추진에 대한 찬성 34%, 반대 44%로 나타났다. 지지 정당별로는 민주당 지지층 찬성 61%, 국민의힘 지지층 반대 80%로 완전히 갈렸다. 조사 개요와 함께 숫자를 읽는다.",
+      "filename": "2026-12-02-opinion02-nbs-choheidae-impeachment-ko.html",
+      "read_time": "5분",
+      "edition": "daily",
+      "available_languages": [
+        "ko"
+      ],
+      "publication_urls": {
+        "ko": "2026-12-02-opinion02-nbs-choheidae-impeachment-ko.html"
+      },
+      "full_markdown": "# report-2026-12-02-opinion02-nbs-choheidae-impeachment"
+    },
+    {
+      "id": "report-2026-12-02-yulsan-02-expansion-liquidity",
+      "title": "율산그룹 ② 확장과 유동성 — 사우디 풍문에서 1979년 4월까지",
+      "subtitle": "종합무역상사로 성장한 율산그룹은 1978년 여름 사우디아라비아발 풍문과 함께 자금줄이 말랐고, 1979년 4월 총수 구속과 연쇄 부도로 무너졌다. 당대 보도와 회고 자료로 붕괴의 열흘을 재구성한다.",
+      "category": "재벌집 속으로",
+      "field": "재벌집 속으로",
+      "tag": "2026.12.02 발행",
+      "date": "2026.12.02",
+      "author": "데일리샷 마크로 리서치",
+      "impact": "NORMAL",
+      "summary": "종합무역상사로 성장한 율산그룹은 1978년 여름 사우디아라비아발 풍문과 함께 자금줄이 말랐고, 1979년 4월 총수 구속과 연쇄 부도로 무너졌다. 당대 보도와 회고 자료로 붕괴의 열흘을 재구성한다.",
+      "filename": "2026-12-02-yulsan-02-expansion-liquidity-ko.html",
+      "read_time": "5분",
+      "edition": "daily",
+      "available_languages": [
+        "ko"
+      ],
+      "publication_urls": {
+        "ko": "2026-12-02-yulsan-02-expansion-liquidity-ko.html"
+      },
+      "full_markdown": "# report-2026-12-02-yulsan-02-expansion-liquidity"
+    },
+    {
+      "id": "report-2026-12-02-stabilization-fund-fact-check",
+      "title": "증안펀드 18년 만 재가동? — 보도와 부인 사이",
+      "subtitle": "증시안정펀드 재가동 준비 보도가 나온 가운데 한국증권금융은 'PBR 0.85배 가동' 보도에 대해 사실이 아니라고 밝혔다. 확인된 것과 아닌 것을 나눠 정리한다.",
+      "category": "마이다스의 Z-Tech",
+      "field": "마이다스의 Z-Tech",
+      "tag": "2026.12.02 발행",
+      "date": "2026.12.02",
+      "author": "데일리샷 마크로 리서치",
+      "impact": "NORMAL",
+      "summary": "증시안정펀드 재가동 준비 보도가 나온 가운데 한국증권금융은 'PBR 0.85배 가동' 보도에 대해 사실이 아니라고 밝혔다. 확인된 것과 아닌 것을 나눠 정리한다.",
+      "filename": "2026-12-02-stabilization-fund-fact-check-ko.html",
+      "read_time": "5분",
+      "edition": "daily",
+      "available_languages": [
+        "ko"
+      ],
+      "publication_urls": {
+        "ko": "2026-12-02-stabilization-fund-fact-check-ko.html"
+      },
+      "full_markdown": "# report-2026-12-02-stabilization-fund-fact-check"
+    },
+    {
+      "id": "report-2026-12-02-export-trillion-structure-semiconductor",
+      "title": "연간 수출 1조달러 확정 — 숫자가 말하는 구조",
+      "subtitle": "11월 수출 1216억4000만달러로 1~11월 누적 1조518억달러를 기록하며 연간 1조달러 돌파가 확정됐다. 반도체 비중 51.8%, 무역수지 486억달러 흑자의 구조를 수출기업 심리지수와 함께 읽는다.",
+      "category": "공장장 보고",
+      "field": "공장장 보고",
+      "tag": "2026.12.02 발행",
+      "date": "2026.12.02",
+      "author": "데일리샷 마크로 리서치",
+      "impact": "NORMAL",
+      "summary": "11월 수출 1216억4000만달러로 1~11월 누적 1조518억달러를 기록하며 연간 1조달러 돌파가 확정됐다. 반도체 비중 51.8%, 무역수지 486억달러 흑자의 구조를 수출기업 심리지수와 함께 읽는다.",
+      "filename": "2026-12-02-export-trillion-structure-semiconductor-ko.html",
+      "read_time": "5분",
+      "edition": "daily",
+      "available_languages": [
+        "ko"
+      ],
+      "publication_urls": {
+        "ko": "2026-12-02-export-trillion-structure-semiconductor-ko.html"
+      },
+      "full_markdown": "# report-2026-12-02-export-trillion-structure-semiconductor"
+    },
+    {
+      "id": "report-2026-12-02-kim-xi-beijing-summit-first-day",
+      "title": "김정은 첫 국빈 방중, 베이징에서 6개월 만의 북중 정상회담",
+      "subtitle": "김정은 북한 국무위원장이 집권 후 처음으로 중국을 국빈 방문해 1일 시진핑 주석과 회담했다. 6월 시 주석의 방북 이후 6개월 만의 만남으로, 공식 정상회담은 2일 열릴 것이라는 보도도 나온다.",
+      "category": "글로벌 트렌드 모니터",
+      "field": "글로벌 트렌드 모니터",
+      "tag": "2026.12.02 발행",
+      "date": "2026.12.02",
+      "author": "데일리샷 마크로 리서치",
+      "impact": "NORMAL",
+      "summary": "김정은 북한 국무위원장이 집권 후 처음으로 중국을 국빈 방문해 1일 시진핑 주석과 회담했다. 6월 시 주석의 방북 이후 6개월 만의 만남으로, 공식 정상회담은 2일 열릴 것이라는 보도도 나온다.",
+      "filename": "2026-12-02-kim-xi-beijing-summit-first-day-ko.html",
+      "read_time": "5분",
+      "edition": "daily",
+      "available_languages": [
+        "ko"
+      ],
+      "publication_urls": {
+        "ko": "2026-12-02-kim-xi-beijing-summit-first-day-ko.html"
+      },
+      "full_markdown": "# report-2026-12-02-kim-xi-beijing-summit-first-day"
+    },
+    {
+      "id": "report-2026-12-02-budget-deadline-day-floor-scenarios",
+      "title": "예산안 법정 시한일 — 오늘 본회의, 세 가지 시나리오",
+      "subtitle": "내년도 예산안의 법정 처리 시한일인 2일, 국회가 본회의를 열어 처리를 시도한다. 미래대응기금을 둘러싼 여야 견해차가 남은 가운데 합의 처리, 단독 처리, 3일 추가 소집의 세 경로가 거론된다. 기금 규모는 매체별 보도가 104조원과 162조원으로 엇갈린다.",
+      "category": "여의도 포커스",
+      "field": "여의도 포커스",
+      "tag": "2026.12.02 발행",
+      "date": "2026.12.02",
+      "author": "데일리샷 마크로 리서치",
+      "impact": "NORMAL",
+      "summary": "내년도 예산안의 법정 처리 시한일인 2일, 국회가 본회의를 열어 처리를 시도한다. 미래대응기금을 둘러싼 여야 견해차가 남은 가운데 합의 처리, 단독 처리, 3일 추가 소집의 세 경로가 거론된다. 기금 규모는 매체별 보도가 104조원과 162조원으로 엇갈린다.",
+      "filename": "2026-12-02-budget-deadline-day-floor-scenarios-ko.html",
+      "read_time": "5분",
+      "edition": "daily",
+      "available_languages": [
+        "ko"
+      ],
+      "publication_urls": {
+        "ko": "2026-12-02-budget-deadline-day-floor-scenarios-ko.html"
+      },
+      "full_markdown": "# report-2026-12-02-budget-deadline-day-floor-scenarios"
+    },
+    {
+      "id": "report-2026-12-02-morning-briefing",
+      "title": "12월 2일 아침 브리핑: 예산 시한일, 코스피 4일 연속 상승 뒤",
+      "subtitle": "예산안 법정 처리 시한일인 12월 2일 아침. 코스피는 4거래일 연속 올라 5284.58에 마감했고, 국회는 오늘 본회의에서 예산안 처리를 시도한다. 마감 수치와 일정, 확인되지 않은 것을 나눠 정리했다.",
+      "category": "시장",
+      "field": "시장",
+      "tag": "2026.12.02 발행",
+      "date": "2026.12.02",
+      "author": "데일리샷 마크로 리서치",
+      "impact": "NORMAL",
+      "summary": "예산안 법정 처리 시한일인 12월 2일 아침. 코스피는 4거래일 연속 올라 5284.58에 마감했고, 국회는 오늘 본회의에서 예산안 처리를 시도한다. 마감 수치와 일정, 확인되지 않은 것을 나눠 정리했다.",
+      "filename": "2026-12-02-morning-briefing-ko.html",
+      "read_time": "5분",
+      "edition": "daily",
+      "available_languages": [
+        "ko"
+      ],
+      "publication_urls": {
+        "ko": "2026-12-02-morning-briefing-ko.html"
+      },
+      "full_markdown": "# report-2026-12-02-morning-briefing"
+    },
+    {
       "id": "report-2026-12-02-yusimin-candid-advice-analysis",
       "title": "쓴소리가 불편한 이유, 그리고 쓴소리가 필요한 이유",
       "subtitle": "유시민의 '권력 중독' 경고를 국가와 시민의 눈으로 읽다. 12월 1일 유시민 작가가 유튜브 '새날' 방송에서 던진 '권력 중독' 경고와 거친 비유가 논쟁을 불렀다. 비판이 거센 구조적 이유를 짚고, 그 조언이 국가와 시민에게 의미하는 바를 읽는다.",
