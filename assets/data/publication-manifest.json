@@ -3152,7 +3152,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-02T05:47:02+09:00"
+      "modified_at": "2026-12-02T05:47:02+09:00",
+      "section": "Bookz 북리뷰"
     },
     {
       "id": "2026-12-02-boxoffice-boksul-december-hold-ko",
@@ -3162,7 +3163,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-02T03:56:42+09:00"
+      "modified_at": "2026-12-02T03:56:42+09:00",
+      "section": "도파민 공장"
     },
     {
       "id": "2026-12-02-budget-deadline-day-floor-scenarios-ko",
@@ -3172,7 +3174,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-02T04:41:12+09:00"
+      "modified_at": "2026-12-02T04:41:12+09:00",
+      "section": "여의도 포커스"
     },
     {
       "id": "2026-12-02-chicago-pile-1942-first-reactor-ko",
@@ -3182,7 +3185,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-02T05:47:02+09:00"
+      "modified_at": "2026-12-02T05:47:02+09:00",
+      "section": "역사의 순간"
     },
     {
       "id": "2026-12-02-daily-cartoon-ko",
@@ -3192,7 +3196,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-02T05:47:02+09:00"
+      "modified_at": "2026-12-02T05:47:02+09:00",
+      "section": "만평"
     },
     {
       "id": "2026-12-02-duet-morning-alone-first-day-ko",
@@ -3202,7 +3207,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-02T03:56:42+09:00"
+      "modified_at": "2026-12-02T03:56:42+09:00",
+      "section": "도파민 공장"
     },
     {
       "id": "2026-12-02-export-trillion-structure-semiconductor-ko",
@@ -3212,7 +3218,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-02T06:34:31+09:00"
+      "modified_at": "2026-12-02T06:34:31+09:00",
+      "section": "공장장 보고"
     },
     {
       "id": "2026-12-02-kim-xi-beijing-summit-first-day-ko",
@@ -3222,7 +3229,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-02T06:34:31+09:00"
+      "modified_at": "2026-12-02T06:34:31+09:00",
+      "section": "글로벌 트렌드 모니터"
     },
     {
       "id": "2026-12-02-morning-briefing-ko",
@@ -3232,7 +3240,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-02T05:47:02+09:00"
+      "modified_at": "2026-12-02T05:47:02+09:00",
+      "section": "시장"
     },
     {
       "id": "2026-12-02-opinion02-nbs-choheidae-impeachment-ko",
@@ -3242,7 +3251,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-02T03:56:42+09:00"
+      "modified_at": "2026-12-02T03:56:42+09:00",
+      "section": "네 생각, 내 생각, 우리 생각"
     },
     {
       "id": "2026-12-02-stabilization-fund-fact-check-ko",
@@ -3252,7 +3262,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-02T05:47:02+09:00"
+      "modified_at": "2026-12-02T05:47:02+09:00",
+      "section": "마이다스의 Z-Tech"
     },
     {
       "id": "2026-12-02-yulsan-02-expansion-liquidity-ko",
@@ -3262,7 +3273,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-02T05:47:02+09:00"
+      "modified_at": "2026-12-02T05:47:02+09:00",
+      "section": "재벌집 속으로"
     }
   ],
   "release_state": "published_verified",
