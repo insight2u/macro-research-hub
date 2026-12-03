@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-02T15:31:02+09:00",
+  "updated_at": "2026-12-03T06:30:23+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 13,
-    "article_pages_published": 13,
+    "article_topics_published": 11,
+    "article_pages_published": 11,
     "languages": [
       "ko",
       "en",
@@ -3163,7 +3163,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-02T03:56:42+09:00",
+      "modified_at": "2026-12-02T23:30:29+09:00",
       "section": "도파민 공장"
     },
     {
@@ -3285,7 +3285,117 @@
       "language": "ko",
       "status": "published",
       "section": "SPECIAL NEWS",
-      "modified_at": "2026-12-02T16:07:51+09:00"
+      "modified_at": "2026-12-02T16:07:32+09:00"
+    },
+    {
+      "id": "2026-12-03-boxoffice-boksul-dec2-ko",
+      "date": "2026-12-03",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-03-boxoffice-boksul-dec2-ko.html",
+      "published_at": "2026-12-03T06:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-03T05:02:14+09:00"
+    },
+    {
+      "id": "2026-12-03-history-1997-imf-agreement-ko",
+      "date": "2026-12-03",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-03-history-1997-imf-agreement-ko.html",
+      "published_at": "2026-12-03T06:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-03T06:30:00+09:00"
+    },
+    {
+      "id": "2026-12-03-opinion-jowon-budget-approval-ko",
+      "date": "2026-12-03",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-03-opinion-jowon-budget-approval-ko.html",
+      "published_at": "2026-12-03T06:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-03T05:02:14+09:00"
+    },
+    {
+      "id": "2026-12-03-berkshire-60years-investment-company-ko",
+      "date": "2026-12-03",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-03-berkshire-60years-investment-company-ko.html",
+      "published_at": "2026-12-03T06:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-03T05:02:14+09:00"
+    },
+    {
+      "id": "2026-12-03-exo-kai-sehun-unit-debut-ko",
+      "date": "2026-12-03",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-03-exo-kai-sehun-unit-debut-ko.html",
+      "published_at": "2026-12-03T06:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-03T05:02:14+09:00"
+    },
+    {
+      "id": "2026-12-03-berkshire-after-buffett-market-ko",
+      "date": "2026-12-03",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-03-berkshire-after-buffett-market-ko.html",
+      "published_at": "2026-12-03T06:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-03T05:02:14+09:00"
+    },
+    {
+      "id": "2026-12-03-morning-briefing-ko",
+      "date": "2026-12-03",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-03-morning-briefing-ko.html",
+      "published_at": "2026-12-03T06:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-03T06:30:00+09:00"
+    },
+    {
+      "id": "2026-12-03-yulsan-03-after-collapse-ko",
+      "date": "2026-12-03",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-03-yulsan-03-after-collapse-ko.html",
+      "published_at": "2026-12-03T06:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-03T05:02:14+09:00"
+    },
+    {
+      "id": "2026-12-03-daily-cartoon-ko",
+      "date": "2026-12-03",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-03-daily-cartoon-ko.html",
+      "published_at": "2026-12-03T06:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-03T06:30:00+09:00"
+    },
+    {
+      "id": "2026-12-03-budget-passed-assembly-yeouido-ko",
+      "date": "2026-12-03",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-03-budget-passed-assembly-yeouido-ko.html",
+      "published_at": "2026-12-03T06:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-03T05:02:14+09:00"
+    },
+    {
+      "id": "2026-12-03-nk-china-summit-sovereignty-ko",
+      "date": "2026-12-03",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-03-nk-china-summit-sovereignty-ko.html",
+      "published_at": "2026-12-03T06:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-03T05:02:14+09:00"
     }
   ],
   "release_state": "published_verified",
@@ -3297,11 +3407,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 268,
-    "article_pages": 268,
+    "article_topics": 280,
+    "article_pages": 280,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-02T15:31:02+09:00",
+  "last_content_modified_at": "2026-12-03T06:30:23+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
