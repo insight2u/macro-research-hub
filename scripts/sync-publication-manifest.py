@@ -92,6 +92,7 @@ def sync(folder,base,journal=False):
 if (ROOT/'journal-monday').is_dir():
  sync('journal-monday','https://insight2u.github.io/macro-research-hub/journal-monday/',True)
  fill_sections('journal-monday','journal')
+ sync('.','https://insight2u.github.io/macro-research-hub/')
  fill_sections('.','macro')
 else:
  sync('.','https://insight2u.github.io/innovation-magazine/')
