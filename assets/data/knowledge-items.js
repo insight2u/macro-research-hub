@@ -8781,6 +8781,28 @@ const items = [{"id": "208e42c8c5e280818967ce36a5ab4e9f", "title": "Chemical Eng
     "ko": "2026-12-04-book-seoneulhan-daehwa-jeong-jaeseung-no1-ko.html"
   },
   "full_markdown": "# 정재승 『서늘한 대화』 2주 연속 1위…AI 시대 책이 팔리는 방식\n\n예스24가 집계한 12월 1주(11월 26일~12월 2일) 종합 베스트셀러에서 KAIST 정재승 교수의 신간 『서늘한 대화』가 2주 연속 1위를 차지했다. 인공지능 시대 인간의 미래를 다룬 책으로, 자연과학 분야에서는 7주 연속 정상이고 이번 주 판매량은 전주 대비 30.9% 늘었다(기준일: 예스24 12월 1주, 더리포트 2026-12-03 보도)."
+},
+{
+  "id": "report-2026-12-04-daily-cartoon",
+  "title": "오늘의 만평: 저울 위의 보석함과 금고로 쏟아지는 금화",
+  "subtitle": "12월 4일 아침판 기사들을 한 장의 텍스트 없는 그림으로 엮은 만평과 해설.",
+  "category": "만평",
+  "field": "만평",
+  "tag": "2026.12.04 발행",
+  "date": "2026.12.04",
+  "author": "데일리샷 마크로 리서치",
+  "impact": "NORMAL",
+  "summary": "12월 4일 아침판 기사들을 한 장의 텍스트 없는 그림으로 엮은 만평과 해설.",
+  "filename": "2026-12-04-daily-cartoon-ko.html",
+  "read_time": "5분",
+  "edition": "daily",
+  "available_languages": [
+    "ko"
+  ],
+  "publication_urls": {
+    "ko": "2026-12-04-daily-cartoon-ko.html"
+  },
+  "full_markdown": "# 오늘의 만평: 저울 위의 보석함과 금고로 쏟아지는 금화\n\n12월 4일 아침판 기사들을 한 장의 텍스트 없는 그림으로 엮은 만평과 해설."
 }
 ];
 
