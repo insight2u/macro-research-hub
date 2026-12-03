@@ -76,6 +76,13 @@
    "href": "2026-12-04-book-seoneulhan-daehwa-jeong-jaeseung-no1-ko.html"
   }
  },
+ "report-2026-12-04-daily-cartoon": {
+  "ko": {
+   "title": "오늘의 만평: 저울 위의 보석함과 금고로 쏟아지는 금화",
+   "summary": "12월 4일 아침판 기사들을 한 장의 텍스트 없는 그림으로 엮은 만평과 해설.",
+   "href": "2026-12-04-daily-cartoon-ko.html"
+  }
+ },
  "report-2026-12-03-secretariat-01-birth-1959": {
   "ko": {
    "title": "비서실의 역사 ① 1959년, 이병철은 왜 '작은 청와대'를 만들었나",
