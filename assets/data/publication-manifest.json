@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-03T21:56:26+09:00",
+  "updated_at": "2026-12-04T06:52:32+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 17,
-    "article_pages_published": 17,
+    "article_topics_published": 15,
+    "article_pages_published": 15,
     "languages": [
       "ko",
       "en",
@@ -3295,7 +3295,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-03T05:02:14+09:00"
+      "modified_at": "2026-12-03T05:02:14+09:00",
+      "section": "도파민 공장"
     },
     {
       "id": "2026-12-03-history-1997-imf-agreement-ko",
@@ -3305,7 +3306,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-03T06:30:00+09:00"
+      "modified_at": "2026-12-03T06:30:00+09:00",
+      "section": "역사의 순간"
     },
     {
       "id": "2026-12-03-opinion-jowon-budget-approval-ko",
@@ -3315,7 +3317,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-03T05:02:14+09:00"
+      "modified_at": "2026-12-03T05:02:14+09:00",
+      "section": "여론"
     },
     {
       "id": "2026-12-03-berkshire-60years-investment-company-ko",
@@ -3325,7 +3328,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-03T05:02:14+09:00"
+      "modified_at": "2026-12-03T05:02:14+09:00",
+      "section": "SPECIAL NEWS"
     },
     {
       "id": "2026-12-03-exo-kai-sehun-unit-debut-ko",
@@ -3335,7 +3339,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-03T21:25:49+09:00"
+      "modified_at": "2026-12-03T21:25:49+09:00",
+      "section": "도파민 공장"
     },
     {
       "id": "2026-12-03-berkshire-after-buffett-market-ko",
@@ -3345,7 +3350,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-03T05:02:14+09:00"
+      "modified_at": "2026-12-03T05:02:14+09:00",
+      "section": "외신종합"
     },
     {
       "id": "2026-12-03-morning-briefing-ko",
@@ -3355,7 +3361,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-03T21:56:26+09:00"
+      "modified_at": "2026-12-03T21:56:26+09:00",
+      "section": "시장"
     },
     {
       "id": "2026-12-03-yulsan-03-after-collapse-ko",
@@ -3365,7 +3372,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-03T05:02:14+09:00"
+      "modified_at": "2026-12-03T05:02:14+09:00",
+      "section": "재벌집 속으로"
     },
     {
       "id": "2026-12-03-daily-cartoon-ko",
@@ -3375,7 +3383,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-03T06:30:00+09:00"
+      "modified_at": "2026-12-03T06:30:00+09:00",
+      "section": "만평"
     },
     {
       "id": "2026-12-03-budget-passed-assembly-yeouido-ko",
@@ -3385,7 +3394,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-03T05:02:14+09:00"
+      "modified_at": "2026-12-03T05:02:14+09:00",
+      "section": "여의도 포커스"
     },
     {
       "id": "2026-12-03-nk-china-summit-sovereignty-ko",
@@ -3395,7 +3405,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-03T05:02:14+09:00"
+      "modified_at": "2026-12-03T05:02:14+09:00",
+      "section": "글로벌 트렌드 모니터"
     },
     {
       "id": "2026-12-03-budget-line-items-yeouido-ko",
@@ -3405,7 +3416,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-03T12:40:34+09:00"
+      "modified_at": "2026-12-03T12:40:34+09:00",
+      "section": "여의도 포커스"
     },
     {
       "id": "report-2026-12-03-secretariat-01-birth-1959-ko",
@@ -3471,6 +3483,170 @@
       "verified_at": "2026-12-03T20:55:00+09:00",
       "section": "재벌집 속으로",
       "modified_at": "2026-12-03T20:08:01+09:00"
+    },
+    {
+      "id": "2026-12-04-world-nvidia-senate-hearing-chip-index-ko",
+      "date": "2026-12-04",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-04-world-nvidia-senate-hearing-chip-index-ko.html",
+      "published_at": "2026-12-04T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-04T06:52:32+09:00"
+    },
+    {
+      "id": "2026-12-04-tech-claude-agent-skills-explained-ko",
+      "date": "2026-12-04",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-04-tech-claude-agent-skills-explained-ko.html",
+      "published_at": "2026-12-04T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-04T06:25:29+09:00",
+      "section": "글로벌 트렌드 모니터"
+    },
+    {
+      "id": "2026-12-04-chohuidae-impeachment-timeline-ko",
+      "date": "2026-12-04",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-04-chohuidae-impeachment-timeline-ko.html",
+      "published_at": "2026-12-04T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-04T03:45:10+09:00",
+      "section": "여의도 포커스"
+    },
+    {
+      "id": "2026-12-04-buffett-series-02-value-investing-textbook-ko",
+      "date": "2026-12-04",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-04-buffett-series-02-value-investing-textbook-ko.html",
+      "published_at": "2026-12-04T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-04T03:45:10+09:00",
+      "section": "SPECIAL NEWS"
+    },
+    {
+      "id": "2026-12-04-history-1884-gapsin-coup-three-days-ko",
+      "date": "2026-12-04",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-04-history-1884-gapsin-coup-three-days-ko.html",
+      "published_at": "2026-12-04T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-04T03:45:10+09:00",
+      "section": "역사의 순간"
+    },
+    {
+      "id": "2026-12-04-boxoffice-boksul-dec3-16days-1st-ko",
+      "date": "2026-12-04",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-04-boxoffice-boksul-dec3-16days-1st-ko.html",
+      "published_at": "2026-12-04T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-04T03:45:10+09:00",
+      "section": "도파민 공장"
+    },
+    {
+      "id": "2026-12-04-future-fund-201trillion-local-108-ko",
+      "date": "2026-12-04",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-04-future-fund-201trillion-local-108-ko.html",
+      "published_at": "2026-12-04T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-04T03:45:10+09:00",
+      "section": "경제 체온계"
+    },
+    {
+      "id": "2026-12-04-book-seoneulhan-daehwa-jeong-jaeseung-no1-ko",
+      "date": "2026-12-04",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-04-book-seoneulhan-daehwa-jeong-jaeseung-no1-ko.html",
+      "published_at": "2026-12-04T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-04T03:45:10+09:00",
+      "section": "Bookz 북리뷰"
+    },
+    {
+      "id": "2026-12-04-daily-cartoon-ko",
+      "date": "2026-12-04",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-04-daily-cartoon-ko.html",
+      "published_at": "2026-12-04T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-04T03:47:05+09:00",
+      "section": "만평"
+    },
+    {
+      "id": "2026-12-04-hanwha-01-top5-defense-assets-ko",
+      "date": "2026-12-04",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-04-hanwha-01-top5-defense-assets-ko.html",
+      "published_at": "2026-12-04T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-04T03:45:10+09:00",
+      "section": "재벌집 속으로"
+    },
+    {
+      "id": "2026-12-04-mark-windmill-album-release-day-ko",
+      "date": "2026-12-04",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-04-mark-windmill-album-release-day-ko.html",
+      "published_at": "2026-12-04T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-04T03:45:10+09:00",
+      "section": "도파민 공장"
+    },
+    {
+      "id": "2026-12-04-morning-briefing-ko",
+      "date": "2026-12-04",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-04-morning-briefing-ko.html",
+      "published_at": "2026-12-04T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-04T06:52:32+09:00",
+      "section": "시장"
+    },
+    {
+      "id": "2026-12-04-kimgunhee-prison-5y-confirmed-ko",
+      "date": "2026-12-04",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-04-kimgunhee-prison-5y-confirmed-ko.html",
+      "published_at": "2026-12-04T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-04T03:45:10+09:00",
+      "section": "여의도 포커스"
+    },
+    {
+      "id": "2026-12-04-reconstruction-levy-88-complexes-over-100m-ko",
+      "date": "2026-12-04",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-04-reconstruction-levy-88-complexes-over-100m-ko.html",
+      "published_at": "2026-12-04T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-04T03:45:10+09:00",
+      "section": "의식주의 변화"
+    },
+    {
+      "id": "2026-12-04-poll-mediatomato-204-approval-381-ko",
+      "date": "2026-12-04",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-04-poll-mediatomato-204-approval-381-ko.html",
+      "published_at": "2026-12-04T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-04T03:45:10+09:00",
+      "section": "네 생각, 내 생각, 우리 생각"
     }
   ],
   "release_state": "published_verified",
@@ -3482,11 +3658,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 286,
-    "article_pages": 286,
+    "article_topics": 301,
+    "article_pages": 301,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-03T21:56:26+09:00",
+  "last_content_modified_at": "2026-12-04T06:52:32+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
