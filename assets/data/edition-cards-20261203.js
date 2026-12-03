@@ -13,6 +13,13 @@
    "href": "2026-12-03-budget-passed-assembly-yeouido-ko.html"
   }
  },
+ "report-2026-12-03-budget-line-items-yeouido": {
+  "ko": {
+   "title": "4.1조 순증의 셈법: 10.3조 증액·6.2조 감액, 무엇이 바뀌었나",
+   "summary": "12월 2일 통과된 825조260억원 예산안의 항목별 증감 내역과 미래대응기금 구조 변화, 역대 최대 순증 논란을 정리했다(기준일: 2026-12-02, 한겨레·매일경제·농민신문·YTN).",
+   "href": "2026-12-03-budget-line-items-yeouido-ko.html"
+  }
+ },
  "report-2026-12-03-morning-briefing": {
   "ko": {
    "title": "12월 3일 아침 브리핑 — 825조 예산 시한일 통과",
