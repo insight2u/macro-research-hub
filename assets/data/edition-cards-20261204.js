@@ -97,6 +97,13 @@
    "href": "2026-12-04-morning-briefing-ko.html"
   }
  },
+ "report-2026-12-04-tech-claude-agent-skills-explained": {
+  "ko": {
+   "title": "클로드 '스킬'이 뭐길래: 폴더 하나로 일 잘하는 법을 가르치는 방식",
+   "summary": "최근 소셜미디어에서 클로드 '스킬'을 소개하는 짧은 영상이 잇따르고 있다. 업무 자동화부터 주식 분석까지 쓰임새를 내세우지만, 정작 스킬이 무엇이고 어떻게 돌아가는지 설명하는 곳은 드물다. 이 기사는 영상 속 주장을 근거로 쓰지 않고, 앤트로픽이 공개한 공식 문서에서 확인한 내용만 정리했다.",
+   "href": "2026-12-04-tech-claude-agent-skills-explained-ko.html"
+  }
+ },
  "report-2026-12-03-secretariat-01-birth-1959": {
   "ko": {
    "title": "비서실의 역사 ① 1959년, 이병철은 왜 '작은 청와대'를 만들었나",
