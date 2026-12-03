@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-03",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-03T21:25:49+09:00",
+  "updated_at": "2026-12-03T21:56:26+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 17,
@@ -3355,7 +3355,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-03T06:30:00+09:00"
+      "modified_at": "2026-12-03T21:56:26+09:00"
     },
     {
       "id": "2026-12-03-yulsan-03-after-collapse-ko",
@@ -3486,7 +3486,7 @@
     "article_pages": 286,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-03T21:25:49+09:00",
+  "last_content_modified_at": "2026-12-03T21:56:26+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
