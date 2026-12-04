@@ -115,6 +115,13 @@
    "href": "2026-12-04-morning-briefing-ko.html"
   }
  },
+ "report-2026-12-04-tech-windows-mac-optimization": {
+  "ko": {
+   "title": "PC가 느려졌다면 먼저 볼 곳: 윈도우와 맥 최적화, 공식 문서로 확인한 순서",
+   "summary": "최근 소셜미디어에서 '컴퓨터가 느려졌다면 이 설정부터 끄라'는 짧은 영상이 돌고 있다. 업데이트 확인, AI 생성 기능 끄기, 작업 관리자로 무거운 프로그램 찾기가 핵심이다. 이 기사는 영상 속 주장을 그대로 쓰지 않고, 마이크로소프트와 애플의 공식 안내에서 확인한 내용만 윈도우와 맥으로 나눠 정리했다.",
+   "href": "2026-12-04-tech-windows-mac-optimization-ko.html"
+  }
+ },
  "report-2026-12-04-tech-claude-agent-skills-explained": {
   "ko": {
    "title": "클로드 '스킬'이 뭐길래: 폴더 하나로 일 잘하는 법을 가르치는 방식",
