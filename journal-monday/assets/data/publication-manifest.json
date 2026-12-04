@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-04T18:15:30+09:00",
+  "updated_at": "2026-12-04T21:39:25+09:00",
   "targets": {
-    "article_topics": 34,
-    "article_topics_published": 34,
-    "article_pages_published": 10
+    "article_topics": 41,
+    "article_topics_published": 41,
+    "article_pages_published": 17
   },
   "items": [
     {
@@ -399,20 +399,90 @@
       "language": "ko",
       "status": "published",
       "modified_at": "2026-12-04T18:15:30+09:00"
+    },
+    {
+      "id": "2026-12-05-fake-death-thumbnail",
+      "date": "2026-12-05",
+      "url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-05-fake-death-thumbnail.html",
+      "published_at": "2026-12-04T20:35:34+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-04T20:35:34+09:00"
+    },
+    {
+      "id": "2026-12-05-prohibition-repeal",
+      "date": "2026-12-05",
+      "url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-05-prohibition-repeal.html",
+      "published_at": "2026-12-04T20:35:34+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-04T20:35:34+09:00"
+    },
+    {
+      "id": "2026-12-05-lotte-lawsuits",
+      "date": "2026-12-05",
+      "url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-05-lotte-lawsuits.html",
+      "published_at": "2026-12-04T20:35:34+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-04T20:35:34+09:00"
+    },
+    {
+      "id": "2026-12-05-satire-thumbnail",
+      "date": "2026-12-05",
+      "url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-05-satire-thumbnail.html",
+      "published_at": "2026-12-04T20:35:34+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-04T20:35:34+09:00"
+    },
+    {
+      "id": "2026-12-05-budget-825",
+      "date": "2026-12-05",
+      "url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-05-budget-825.html",
+      "published_at": "2026-12-04T20:35:34+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-04T20:35:34+09:00"
+    },
+    {
+      "id": "2026-12-05-marriage-count-sept",
+      "date": "2026-12-05",
+      "url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-05-marriage-count-sept.html",
+      "published_at": "2026-12-04T20:35:34+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-04T20:35:34+09:00"
+    },
+    {
+      "id": "2026-12-05-contract-two-agencies",
+      "date": "2026-12-05",
+      "url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-05-contract-two-agencies.html",
+      "published_at": "2026-12-04T20:35:34+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-04T20:35:34+09:00"
     }
   ],
-  "last_content_modified_at": "2026-12-04T18:15:30+09:00",
+  "last_content_modified_at": "2026-12-04T21:39:25+09:00",
   "cartoon": {
     "date": "2026-11-30",
     "url": "https://insight2u.github.io/macro-research-hub/journal-monday/cartoons.html#toon-20261130",
     "image_host": "Google Drive",
     "status": "published",
-    "modified_at": "2026-12-01T07:44:08+09:00"
+    "modified_at": "2026-12-04T21:39:25+09:00"
   },
   "manifest_policy": "Rebuilt from published HTML and content commit times before every checked push; revisions do not count as new articles.",
   "indexed_totals": {
-    "article_topics": 34,
-    "article_pages": 10,
+    "article_topics": 41,
+    "article_pages": 17,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
   "revision_history": [
