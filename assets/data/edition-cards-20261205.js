@@ -19,5 +19,12 @@
    "summary": "한국갤럽이 12월 1~3일 1,000명에게 물은 조사에서 더불어민주당 37%, 국민의힘 28%, 무당층 26%가 나왔다. 두 당의 격차는 9%포인트다. 숫자와 함께 응답률 10.3%라는 조건을 같이 읽어야 한다(기준일: 2026-12-03 조사, 2026-12-04 공개, 한국갤럽 데일리 오피니언 제685호).",
    "href": "2026-12-05-opinion-gallup-685-party-gap-9p-ko.html"
   }
+ },
+ "report-2026-12-05-morning-briefing": {
+  "ko": {
+   "title": "12월 5일 아침 브리핑 — 미국 AI주 급락, 필라델피아 반도체 6.4% 하락",
+   "summary": "12월 4일 한국 증시 마감 기준. 코스피 5,241.55(-5.01%), 코스닥 711.39(-5.92%). 미국 증시는 한국시간 5일 오전 6시에 4일 장을 마감했다. 다우 50,760.79(-0.77%), S&P500 7,297.07(-1.47%), 나스닥 24,186.78(-2.37%), VIX 21.80(+18.09%), 필라델피아 반도체지수 -6.4%(연합인포맥스·파이낸셜뉴스, 5일 06:52 KST 확인).",
+   "href": "2026-12-05-morning-briefing-ko.html"
+  }
  }
 };function apply(){const l=document.documentElement.dataset.lang||'ko';for(const a of document.querySelectorAll('#nr-article-grid .nr-card[data-article-id]')){const all=D[a.dataset.articleId];if(!all)continue;const z=all[l]||all.en;a.setAttribute('translate','no');const h=a.querySelector('h3'),p=a.querySelector('p');if(a.dataset.articleId==='report-2026-12-05-morning-briefing'){const b=a.querySelector('b');const label=({ko:'아침 브리핑',en:'Morning briefing',ja:'朝のブリーフィング',zh:'晨间简报',es:'Resumen de la mañana'})[l]||'Morning briefing';if(b&&b.textContent!==label+' · 2026.12.05')b.textContent=label+' · 2026.12.05';}if(h&&h.textContent!==z.title)h.textContent=z.title;if(p&&p.textContent!==z.summary)p.textContent=z.summary;}}new MutationObserver(apply).observe(document.documentElement,{attributes:true,attributeFilter:['data-lang']});const grid=document.getElementById('nr-article-grid');if(grid)new MutationObserver(apply).observe(grid,{childList:true,subtree:true});apply();})();
