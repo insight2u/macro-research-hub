@@ -12,5 +12,12 @@
    "summary": "워런 버핏은 2010년 기빙 플레지 서한에서 재산의 99% 이상을 생전 또는 사후에 기부하겠다고 약속했다. 올해 7월에는 남은 버크셔 주식을 2034년 12월 31일까지 가족재단 4곳에 넘기겠다고 밝혔고, 게이츠재단은 명단에서 빠졌다(기준일: 2026-12-02, 기빙플레지 서한·CNBC·연합뉴스·더팩트).",
    "href": "2026-12-05-buffett-series-03-giving-back-ko.html"
   }
+ },
+ "report-2026-12-05-opinion-gallup-685-party-gap-9p": {
+  "ko": {
+   "title": "(여론) 네 생각, 내 생각, 우리 생각: 정당 지지 37%·28%, 숫자 뒤의 응답률 10.3%",
+   "summary": "한국갤럽이 12월 1~3일 1,000명에게 물은 조사에서 더불어민주당 37%, 국민의힘 28%, 무당층 26%가 나왔다. 두 당의 격차는 9%포인트다. 숫자와 함께 응답률 10.3%라는 조건을 같이 읽어야 한다(기준일: 2026-12-03 조사, 2026-12-04 공개, 한국갤럽 데일리 오피니언 제685호).",
+   "href": "2026-12-05-opinion-gallup-685-party-gap-9p-ko.html"
+  }
  }
 };function apply(){const l=document.documentElement.dataset.lang||'ko';for(const a of document.querySelectorAll('#nr-article-grid .nr-card[data-article-id]')){const all=D[a.dataset.articleId];if(!all)continue;const z=all[l]||all.en;a.setAttribute('translate','no');const h=a.querySelector('h3'),p=a.querySelector('p');if(a.dataset.articleId==='report-2026-12-05-morning-briefing'){const b=a.querySelector('b');const label=({ko:'아침 브리핑',en:'Morning briefing',ja:'朝のブリーフィング',zh:'晨间简报',es:'Resumen de la mañana'})[l]||'Morning briefing';if(b&&b.textContent!==label+' · 2026.12.05')b.textContent=label+' · 2026.12.05';}if(h&&h.textContent!==z.title)h.textContent=z.title;if(p&&p.textContent!==z.summary)p.textContent=z.summary;}}new MutationObserver(apply).observe(document.documentElement,{attributes:true,attributeFilter:['data-lang']});const grid=document.getElementById('nr-article-grid');if(grid)new MutationObserver(apply).observe(grid,{childList:true,subtree:true});apply();})();
