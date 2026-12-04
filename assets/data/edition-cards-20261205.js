@@ -61,5 +61,12 @@
    "summary": "12월 4일 국회에서 열린 AI 데이터센터 투자 활성화 토론회에서 전문가들은 전력망 접속 기준인 그리드코드의 예측 가능성과 코로케이션 데이터센터 세액공제 기준을 정비해야 한다고 주장했다. 전력 수요 3.9GW가 1분 간격으로 전력망에서 이탈한 해외 사례가 근거로 제시됐다(기준일: 2026-12-04 토론회, 디지털타임스 보도).",
    "href": "2026-12-05-ai-datacenter-gridcode-colocation-tax-forum-ko.html"
   }
+ },
+ "report-2026-12-05-cpi-nov-2-7pct-fresh-food-down-beef-up": {
+  "ko": {
+   "title": "11월 소비자물가 2.7%: 채소는 내리고 소고기·고등어·갈치는 올랐다",
+   "summary": "국가데이터처가 12월 2일 발표한 11월 소비자물가지수는 120.40으로 1년 전보다 2.7% 올랐고 전월보다는 0.3% 내렸다. 신선식품은 전년 대비 7.4% 내렸지만 공업제품은 4.2% 올랐다(기준일: 2026-11 소비자물가, 2026-12-02 발표, 국가데이터처 브리핑).",
+   "href": "2026-12-05-cpi-nov-2-7pct-fresh-food-down-beef-up-ko.html"
+  }
  }
 };function apply(){const l=document.documentElement.dataset.lang||'ko';for(const a of document.querySelectorAll('#nr-article-grid .nr-card[data-article-id]')){const all=D[a.dataset.articleId];if(!all)continue;const z=all[l]||all.en;a.setAttribute('translate','no');const h=a.querySelector('h3'),p=a.querySelector('p');if(a.dataset.articleId==='report-2026-12-05-morning-briefing'){const b=a.querySelector('b');const label=({ko:'아침 브리핑',en:'Morning briefing',ja:'朝のブリーフィング',zh:'晨间简报',es:'Resumen de la mañana'})[l]||'Morning briefing';if(b&&b.textContent!==label+' · 2026.12.05')b.textContent=label+' · 2026.12.05';}if(h&&h.textContent!==z.title)h.textContent=z.title;if(p&&p.textContent!==z.summary)p.textContent=z.summary;}}new MutationObserver(apply).observe(document.documentElement,{attributes:true,attributeFilter:['data-lang']});const grid=document.getElementById('nr-article-grid');if(grid)new MutationObserver(apply).observe(grid,{childList:true,subtree:true});apply();})();
