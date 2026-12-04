@@ -33,5 +33,33 @@
    "summary": "'어벤져스: 둠스데이'는 국내에서 12월 16일 세계 최초로 개봉한다. 공개된 푸티지 후기와 마블 공식 자료, 지금까지의 MCU, 원작 코믹스 '시크릿 워즈'(2015)를 근거로 확인된 내용과 예측을 나눠 정리했다. 예측은 예측이라고 따로 표시했다.",
    "href": "2026-12-05-culture-doomsday-prediction-ko.html"
   }
+ },
+ "report-2026-12-05-us-nov-payrolls-minus-6000-fed-week": {
+  "ko": {
+   "title": "미국 11월 일자리 6,000개 감소: 실업률은 4.0%로 내려갔는데 왜 \"쇼크\"일까",
+   "summary": "미 노동통계국이 12월 4일 발표한 11월 비농업 일자리는 6,000개 줄었다. 시장 전망은 8만6천 개 증가였다. 실업률은 4.0%로 내려갔지만 경제활동인구가 17만8천 명 줄어든 영향이 컸다(기준일: 2026-12-04 발표, CNBC·뉴스핌 보도).",
+   "href": "2026-12-05-us-nov-payrolls-minus-6000-fed-week-ko.html"
+  }
+ },
+ "report-2026-12-05-opec-plus-defers-2027-quota-capacity-review": {
+  "ko": {
+   "title": "OPEC+는 \"결정하지 않기로 결정\"했다: 2027년 산유량 기준이 6월로 미뤄진 이유",
+   "summary": "OPEC+는 11월 29일 화상회의에서 현재 산유 목표를 유지하고, 2027년 산유 기준과 회원국 생산능력 평가에 대한 결정을 미뤘다. 이라크가 평가 결과에 반발했다(기준일: 2026-11-29 회의, 2026-12-01 보도, 연합뉴스·로이터 계열).",
+   "href": "2026-12-05-opec-plus-defers-2027-quota-capacity-review-ko.html"
+  }
+ },
+ "report-2026-12-05-won-dollar-1322-reversal-kospi-drop": {
+  "ko": {
+   "title": "원·달러 환율 1,314원까지 내렸다 1,322.7원 마감: 3분 만에 5원 뛴 12월 4일 장 마감",
+   "summary": "12월 4일 서울 외환시장에서 원·달러 환율은 장중 1,314.6원까지 내려 올해 최저를 새로 썼지만 코스피가 5.01% 급락하면서 1.4원 오른 1,322.7원에 마감했다. 오후 3시 26분부터 29분 사이 5.1원이 뛰었다(기준일: 2026-12-04 주간 거래 마감, 서울경제·뉴시스).",
+   "href": "2026-12-05-won-dollar-1322-reversal-kospi-drop-ko.html"
+  }
+ },
+ "report-2026-12-05-ai-datacenter-gridcode-colocation-tax-forum": {
+  "ko": {
+   "title": "AI 데이터센터 투자의 걸림돌은 전력망 접속 기준과 세액공제: 국회 토론회에서 나온 주장",
+   "summary": "12월 4일 국회에서 열린 AI 데이터센터 투자 활성화 토론회에서 전문가들은 전력망 접속 기준인 그리드코드의 예측 가능성과 코로케이션 데이터센터 세액공제 기준을 정비해야 한다고 주장했다. 전력 수요 3.9GW가 1분 간격으로 전력망에서 이탈한 해외 사례가 근거로 제시됐다(기준일: 2026-12-04 토론회, 디지털타임스 보도).",
+   "href": "2026-12-05-ai-datacenter-gridcode-colocation-tax-forum-ko.html"
+  }
  }
 };function apply(){const l=document.documentElement.dataset.lang||'ko';for(const a of document.querySelectorAll('#nr-article-grid .nr-card[data-article-id]')){const all=D[a.dataset.articleId];if(!all)continue;const z=all[l]||all.en;a.setAttribute('translate','no');const h=a.querySelector('h3'),p=a.querySelector('p');if(a.dataset.articleId==='report-2026-12-05-morning-briefing'){const b=a.querySelector('b');const label=({ko:'아침 브리핑',en:'Morning briefing',ja:'朝のブリーフィング',zh:'晨间简报',es:'Resumen de la mañana'})[l]||'Morning briefing';if(b&&b.textContent!==label+' · 2026.12.05')b.textContent=label+' · 2026.12.05';}if(h&&h.textContent!==z.title)h.textContent=z.title;if(p&&p.textContent!==z.summary)p.textContent=z.summary;}}new MutationObserver(apply).observe(document.documentElement,{attributes:true,attributeFilter:['data-lang']});const grid=document.getElementById('nr-article-grid');if(grid)new MutationObserver(apply).observe(grid,{childList:true,subtree:true});apply();})();
