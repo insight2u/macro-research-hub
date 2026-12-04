@@ -26,5 +26,12 @@
    "summary": "12월 4일 한국 증시 마감 기준. 코스피 5,241.55(-5.01%), 코스닥 711.39(-5.92%). 미국 증시는 한국시간 5일 오전 6시에 4일 장을 마감했다. 다우 50,760.79(-0.77%), S&P500 7,297.07(-1.47%), 나스닥 24,186.78(-2.37%), VIX 21.80(+18.09%), 필라델피아 반도체지수 -6.4%(연합인포맥스·파이낸셜뉴스, 5일 06:52 KST 확인).",
    "href": "2026-12-05-morning-briefing-ko.html"
   }
+ },
+ "report-2026-12-05-culture-doomsday-prediction": {
+  "ko": {
+   "title": "16일 '어벤져스: 둠스데이' 무엇이 나올까: 푸티지 후기, MCU 이력, 시크릿 워즈 원작으로 읽는 예측",
+   "summary": "'어벤져스: 둠스데이'는 국내에서 12월 16일 세계 최초로 개봉한다. 공개된 푸티지 후기와 마블 공식 자료, 지금까지의 MCU, 원작 코믹스 '시크릿 워즈'(2015)를 근거로 확인된 내용과 예측을 나눠 정리했다. 예측은 예측이라고 따로 표시했다.",
+   "href": "2026-12-05-culture-doomsday-prediction-ko.html"
+  }
  }
 };function apply(){const l=document.documentElement.dataset.lang||'ko';for(const a of document.querySelectorAll('#nr-article-grid .nr-card[data-article-id]')){const all=D[a.dataset.articleId];if(!all)continue;const z=all[l]||all.en;a.setAttribute('translate','no');const h=a.querySelector('h3'),p=a.querySelector('p');if(a.dataset.articleId==='report-2026-12-05-morning-briefing'){const b=a.querySelector('b');const label=({ko:'아침 브리핑',en:'Morning briefing',ja:'朝のブリーフィング',zh:'晨间简报',es:'Resumen de la mañana'})[l]||'Morning briefing';if(b&&b.textContent!==label+' · 2026.12.05')b.textContent=label+' · 2026.12.05';}if(h&&h.textContent!==z.title)h.textContent=z.title;if(p&&p.textContent!==z.summary)p.textContent=z.summary;}}new MutationObserver(apply).observe(document.documentElement,{attributes:true,attributeFilter:['data-lang']});const grid=document.getElementById('nr-article-grid');if(grid)new MutationObserver(apply).observe(grid,{childList:true,subtree:true});apply();})();
