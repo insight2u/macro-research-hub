@@ -70,6 +70,9 @@ if __name__=='__main__':
             if v>1 and (k in('og:title','og:description','og:url','og:type','description') or k.startswith('twitter:')): bad.append((p,'duplicate '+k))
         if c['og:title']==0: bad.append((p,'missing og:title'))
         if c['og:description']==0 and c['description']>0: bad.append((p,'missing og:description'))
+        nonempty=lambda key:any(re.search(r'(?:name|property)="%s"'%key,m) and re.search(r'content="[^"]+"',m) for m in re.findall(r'<meta[^>]*>',h.group(1)))
+        for key in ('description','og:description','twitter:description'):
+            if not nonempty(key): bad.append((p,'empty or missing '+key))
     for p,t in bad[:30]: print('STRAY HEAD TEXT',p,repr(t))
     if bad: print('FAIL: %d pages'%len(bad)); sys.exit(1)
     print('PASS: no stray text inside <head>')
