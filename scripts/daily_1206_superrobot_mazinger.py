@@ -1,6 +1,6 @@
 import sys,json; sys.path.insert(0,'scripts')
 import build_daily as B
-A=dict(slug='2026-12-06-superrobot-mazinger-z-54th-nagai-go-exhibition',desk='superrobot',category='초합금의 변신은 무죄 / 드래곤볼을 삼킨 요술공주 (망가 특촬물)',read='5분',
+A=dict(slug='2026-12-06-superrobot-mazinger-z-54th-nagai-go-exhibition',desk='superrobot',category='초합금의 변신은 무죄 / 드래곤볼을 삼킨 요술공주 (망가/특촬)',read='5분',
 title='마징가 Z 방영 54주년: 불타버린 영웅의 원화, 교토에서 다시 전시 중이다',
 lead='1972년 12월 3일 첫 방송된 마징가 Z가 54주년을 맞았다. 같은 때 교토문화박물관에서는 2024년 노토반도 지진 화재에서 살아남은 나가이 고 원화 108점과 피규어 25점이 전시되고 있다. 전시는 1월 11일까지다.',
 importance='마징가 Z는 사람이 올라타 조종하는 거대 로봇의 출발점으로 꼽힌다. 54주년이 된 올해는 작품이 잿더미에서 살아남은 이야기와 함께 다시 보이고 있다. 기념일, 전시 일정, 신제품 소식을 한자리에 모아 확인 가능한 사실만 정리한다.',

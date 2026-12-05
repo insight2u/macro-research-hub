@@ -808,7 +808,7 @@
       "status": "published_verified",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-kokujo-power-and-mystery-ko.html",
       "verified_at": "2026-11-29T07:03:52+09:00",
-      "section": "Today's Bookz (북리뷰)",
+      "section": "Today's Bookz (책소개)",
       "modified_at": "2026-12-05T20:20:35+09:00"
     },
     {
@@ -821,7 +821,7 @@
       "status": "published_verified",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-kokujo-power-and-mystery-en.html",
       "verified_at": "2026-11-29T07:03:52+09:00",
-      "section": "Today's Bookz (북리뷰)",
+      "section": "Today's Bookz (책소개)",
       "modified_at": "2026-12-05T20:20:35+09:00"
     },
     {
@@ -834,7 +834,7 @@
       "status": "published_verified",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-kokujo-power-and-mystery-ja.html",
       "verified_at": "2026-11-29T07:03:52+09:00",
-      "section": "Today's Bookz (북리뷰)",
+      "section": "Today's Bookz (책소개)",
       "modified_at": "2026-12-05T20:20:35+09:00"
     },
     {
@@ -847,7 +847,7 @@
       "status": "published_verified",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-kokujo-power-and-mystery-zh.html",
       "verified_at": "2026-11-29T07:03:52+09:00",
-      "section": "Today's Bookz (북리뷰)",
+      "section": "Today's Bookz (책소개)",
       "modified_at": "2026-12-05T20:20:35+09:00"
     },
     {
@@ -860,7 +860,7 @@
       "status": "published_verified",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-kokujo-power-and-mystery-es.html",
       "verified_at": "2026-11-29T07:03:52+09:00",
-      "section": "Today's Bookz (북리뷰)",
+      "section": "Today's Bookz (책소개)",
       "modified_at": "2026-12-05T20:20:35+09:00"
     },
     {
@@ -1427,7 +1427,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
-      "section": "Today's Bookz (북리뷰)",
+      "section": "Today's Bookz (책소개)",
       "modified_at": "2026-12-05T20:20:35+09:00"
     },
     {
@@ -1439,7 +1439,7 @@
       "language": "en",
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
-      "section": "Today's Bookz (북리뷰)",
+      "section": "Today's Bookz (책소개)",
       "modified_at": "2026-12-05T20:20:35+09:00"
     },
     {
@@ -1451,7 +1451,7 @@
       "language": "ja",
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
-      "section": "Today's Bookz (북리뷰)",
+      "section": "Today's Bookz (책소개)",
       "modified_at": "2026-12-05T20:20:35+09:00"
     },
     {
@@ -1463,7 +1463,7 @@
       "language": "zh",
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
-      "section": "Today's Bookz (북리뷰)",
+      "section": "Today's Bookz (책소개)",
       "modified_at": "2026-12-05T20:20:35+09:00"
     },
     {
@@ -1475,7 +1475,7 @@
       "language": "es",
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
-      "section": "Today's Bookz (북리뷰)",
+      "section": "Today's Bookz (책소개)",
       "modified_at": "2026-12-05T20:20:35+09:00"
     },
     {
@@ -3153,7 +3153,7 @@
       "language": "ko",
       "status": "published",
       "modified_at": "2026-12-05T20:20:35+09:00",
-      "section": "Bookz 북리뷰"
+      "section": "Bookz 책소개"
     },
     {
       "id": "2026-12-02-boxoffice-boksul-december-hold-ko",
@@ -3569,7 +3569,7 @@
       "language": "ko",
       "status": "published",
       "modified_at": "2026-12-05T20:20:35+09:00",
-      "section": "Bookz 북리뷰"
+      "section": "Bookz 책소개"
     },
     {
       "id": "2026-12-04-daily-cartoon-ko",
