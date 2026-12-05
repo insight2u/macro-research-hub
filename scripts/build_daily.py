@@ -7,9 +7,10 @@ def page(a,tpl_html):
     fn=a['slug']+'-ko.html'
     head=tpl_html[:tpl_html.index('<body')]
     head=re.sub(r'<title>.*?</title>',f"<title>{E(a['title'])} | DailyShot</title>",head,count=1,flags=re.S)
-    for pat in [r'(<meta name="description" content=")[^"]*',r'(<meta property="og:description" content=")[^"]*']:
+    for pat in [r'(<meta name="description" content=")[^"]*',r'(<meta property="og:description" content=")[^"]*',r'(<meta name="twitter:description" content=")[^"]*']:
         head=re.sub(pat,lambda m:m.group(1)+E(a['lead']),head)
     head=re.sub(r'(<meta property="og:title" content=")[^"]*',lambda m:m.group(1)+E(a['title']),head)
+    head=re.sub(r'(<meta name="twitter:title" content=")[^"]*',lambda m:m.group(1)+E(a['title']),head)
     head=re.sub(r'(article:published_time" content=")[^"]*',r'\g<1>'+ISO+'T07:00:00+09:00',head)
     head=re.sub(r'(<meta property="og:url" content=")[^"]*',lambda m:m.group(1)+'https://insight2u.github.io/macro-research-hub/'+fn,head)
     B=[]
