@@ -17,7 +17,7 @@ if __name__=='__main__':
         if t: bad.append((p,t[:80]))
     for p in glob.glob('*morning-briefing*.html'):
         h=re.search(r'<head[^>]*>(.*?)</head>',open(p,encoding='utf-8',errors='replace').read(),re.S|re.I)
-        if h and not re.search(r'<meta[^>]*name="description"[^>]*content="[^"]+"',h.group(1)): bad.append((p,'missing meta description'))
+        if h and not any(re.search(r'name="description"',m) and re.search(r'content="[^"]+"',m) for m in re.findall(r'<meta[^>]*>',h.group(1))): bad.append((p,'missing meta description'))
     for p,t in bad[:30]: print('STRAY HEAD TEXT',p,repr(t))
     if bad: print('FAIL: %d pages'%len(bad)); sys.exit(1)
     print('PASS: no stray text inside <head>')
