@@ -177,8 +177,8 @@
     }
 
     async function copyKakaoIdAndOpen() {
-      try {await navigator.clipboard.writeText('youngsun1976');alert('카카오톡 ID를 복사했습니다. 카카오톡의 친구 추가 > ID로 추가에서 검색할 수 있습니다. ID 검색 허용 여부에 따라 검색되지 않을 수 있으며, 이 버튼은 대화방을 직접 열지 않습니다.');}
-      catch(e){alert('카카오톡 ID: youngsun1976. 직접 복사하여 사용하세요.');}
+      try {await navigator.clipboard.writeText('');alert('카카오톡 ID를 복사했습니다. 카카오톡의 친구 추가 > ID로 추가에서 검색할 수 있습니다. ID 검색 허용 여부에 따라 검색되지 않을 수 있으며, 이 버튼은 대화방을 직접 열지 않습니다.');}
+      catch(e){alert('연락처 안내는 비공개입니다.');}
     }
 
     // =========================================================================
