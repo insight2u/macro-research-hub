@@ -51,6 +51,7 @@ def sync(folder,base,journal=False):
  p=ROOT/folder/'assets/data/publication-manifest.json';m=json.loads(p.read_text());items=m['items'];by={i['url']:i for i in items}
  for f in (ROOT/folder).glob('*.html'):
   rel=f.relative_to(ROOT);s=f.read_text();mta=Meta();mta.feed(s)
+  if 'name="robots" content="noindex' in s:continue
   if journal:
    if not re.match(r'\d{4}-\d{2}-\d{2}-.+\.html',f.name):continue
    date=f.name[:10];url=base+f.name
