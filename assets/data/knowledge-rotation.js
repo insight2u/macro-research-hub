@@ -376,7 +376,7 @@
     // 핵심 특종 실시간 자동 순환 데이터 (2026.11.05 07:30 KST 목요 조간 정기 갱신)
     const leadStories = [
   {
-    "tagMain": "11/29 · Today's Bookz (북리뷰)",
+    "tagMain": "11/29 · Today's Bookz (책소개)",
     "tagSub": "DailyShot · 2026.11.29",
     "headline": "흑뢰성, 성주는 왜 감옥의 적에게 답을 구할까",
     "subheadline": "요네자와 호노부의 역사 미스터리. 사건을 보고하는 사람과 해석하는 사람이 적일 때, 정보와 권력의 관계를 묻는다.",
