@@ -2419,21 +2419,6 @@
   "reportId": "report-2026-11-14-newsfactory-1113-medical-ai"
  },
  {
-  "tagMain": "[11/14 토요판] 방송·문화산업",
-  "tagSub": "공개자료 분석",
-  "headline": "매불쇼 11/13 데스크: 영화의 유통창이 바꾸는 관객의 선택",
-  "subheadline": "최욱의 매불쇼11/13 영화편 공식 팟캐스트 직접 전사.",
-  "body": "영화평은 작품의 가치를 논하고, 유통 자료는 관객이 만나는 경로를 보여준다. 두 자료를 합치되 수상 전망이나 감상을 확정 실적으로 바꾸지 않는다.",
-  "points": [
-   "최욱의 매불쇼11/13 영화편 공식 팟캐스트 직접 전사.",
-   "넷플릭스 공식 안내: 가능한 사랑11/6 글로벌 공개.",
-   "평론가 수상 예상은 확정 후보·수상 결과가 아니다."
-  ],
-  "graphicHtml": "<figure><img src=\"assets/graphics/g16-d963a28a59be.jpg\" alt=\"미국 WWOZ 스튜디오, 2009년 자료사진. 매불쇼·뉴스공장 스튜디오가 아님.\" style=\"width:100%;max-height:340px;object-fit:contain;border-radius:10px\" loading=\"lazy\"><figcaption>미국 WWOZ 스튜디오, 2009년 자료사진. 매불쇼·뉴스공장 스튜디오가 아님. Infrogmation of New Orleans / CC BY-SA 4.0 · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" style=\"color:#67b8ff\">이용허락</a> · <a href=\"https://commons.wikimedia.org/wiki/File:Radio_WWOZ_New_Orleans_studio_October_2009_11.jpg\" style=\"color:#67b8ff\">Commons 원본</a> · 비율 유지·축소·JPEG 재저장, 내용 변경 없음</figcaption></figure>",
-  "meta": "2026.11.14 발행 · 사건·관측일은 본문 표기",
-  "reportId": "report-2026-11-14-maebulshow-1113-film-distribution"
- },
- {
   "tagMain": "🥇 [11/13 금요 특급 1순위] 인구·소비자경제학",
   "tagSub": "RYUYOUNGSUN 글로벌 인구 & 소비자학 인텔리전스 데스크 단독 리포트",
   "headline": "\"30대 결혼이 돌아왔다!\" 2025년 혼인 24만 건 돌파와 인구 구조·주거 비용이 던진 인구경제학적 진실",
@@ -2586,21 +2571,6 @@
   "reportId": "report-2026-11-13-newsfactory-1112-ai-learning"
  },
  {
-  "tagMain": "[11/13 금요판] 방송·금융문해력",
-  "tagSub": "공개자료 분석",
-  "headline": "매불쇼 11/12 데스크: 전망의 하단은 안전망이 아니다",
-  "subheadline": "공식 팟캐스트11/12 경제편 음원을 직접 전사해 분석.",
-  "body": "증시 전망에 상단과 하단이 있으면 투자자는 그 범위를 울타리처럼 느끼기 쉽다. 11월12일 매불쇼 경제 대화를 출발점으로, 가치평가의 가정과 손실 한도의 차이를 짚는다.",
-  "points": [
-   "공식 팟캐스트11/12 경제편 음원을 직접 전사해 분석.",
-   "방송의 전망을 현재 지수나 확정된 미래 가격으로 옮기지 않는다.",
-   "PBR의 낮음이 실제 매각 가능한 현금이나 원금보장은 아니다."
-  ],
-  "graphicHtml": "<figure><img src=\"assets/graphics/g16-d963a28a59be.jpg\" alt=\"미국 WWOZ 스튜디오, 2009년 자료사진. 매불쇼·뉴스공장 스튜디오가 아님.\" style=\"width:100%;max-height:340px;object-fit:contain;border-radius:10px\" loading=\"lazy\"><figcaption>미국 WWOZ 스튜디오, 2009년 자료사진. 매불쇼·뉴스공장 스튜디오가 아님. Infrogmation of New Orleans / CC BY-SA 4.0 · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" style=\"color:#67b8ff;text-underline-offset:3px\">이용허락</a> · <a href=\"https://commons.wikimedia.org/wiki/File:Radio_WWOZ_New_Orleans_studio_October_2009_11.jpg\" style=\"color:#67b8ff;text-underline-offset:3px\">Commons 원본</a> · 비율 유지·축소·JPEG 재저장, 내용 변경 없음</figcaption></figure>",
-  "meta": "2026.11.13 발행 · 사건·관측일은 본문 표기",
-  "reportId": "report-2026-11-13-maebulshow-1112-forecast-floor"
- },
- {
   "tagMain": "[11/12 특별 칼럼] 경제·금융소비자",
   "tagSub": "법규와 사례 검증",
   "headline": "기다릴 돈이 없는 투자자들: 레버리지와 보험을 다시 설계하자",
@@ -2749,21 +2719,6 @@
   "graphicHtml": "<figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Charles_Dickens_by_Herbert_Watkins_29_April_1858_%28alternate%29.jpg/500px-Charles_Dickens_by_Herbert_Watkins_29_April_1858_%28alternate%29.jpg?20191222053355\" alt=\"찰스 디킨스의 1858년 초상. 공연 사진이 아님\" style=\"width:100%;max-height:360px;object-fit:contain;border-radius:10px\" loading=\"lazy\"><figcaption>찰스 디킨스의 1858년 초상. 공연 사진이 아님 | Herbert Watkins · <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\">Public domain</a> · <a href=\"https://commons.wikimedia.org/wiki/File:Charles_Dickens_by_Herbert_Watkins_29_April_1858_(alternate).jpg\">Wikimedia Commons</a> · 원본 비율 유지</figcaption></figure>",
   "meta": "2026.11.12 발행 · 각 관측일은 본문 표기",
   "reportId": "report-2026-11-12-tale-two-cities-musical-return"
- },
- {
-  "tagMain": "[11/12 목요판] 방송·정치사회",
-  "tagSub": "공개자료 분석",
-  "headline": "매불쇼 11/11 데스크: 생활비 정치와 파병 논쟁의 판단 단위",
-  "subheadline": "공식 팟캐스트 음원 직접 전사: 111분21초와 25분56초.",
-  "body": "11월 11일 공식 팟캐스트 두 편을 직접 전사해 검토했다. 생활비와 청해부대 임무 확대 논의를 의견과 확인된 문서로 나눠 읽는다.",
-  "points": [
-   "공식 팟캐스트 음원 직접 전사: 111분21초와 25분56초.",
-   "생활비·종부세·사법·청해부대 논의 구분.",
-   "인물 사생활·정보기관 관련 미확인 주장은 재전파하지 않음."
-  ],
-  "graphicHtml": "<figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/e/e0/Radio_WWOZ_New_Orleans_studio_October_2009_11.jpg\" alt=\"미국 WWOZ 라디오 스튜디오. 해당 방송 현장이 아닌 참고사진\" style=\"width:100%;max-height:360px;object-fit:contain;border-radius:10px\" loading=\"lazy\"><figcaption>미국 WWOZ 라디오 스튜디오. 해당 방송 현장이 아닌 참고사진 | Infrogmation of New Orleans · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a> · <a href=\"https://commons.wikimedia.org/wiki/File:Radio_WWOZ_New_Orleans_studio_October_2009_11.jpg\">Wikimedia Commons</a> · 원본 비율 유지</figcaption></figure>",
-  "meta": "2026.11.12 발행 · 각 관측일은 본문 표기",
-  "reportId": "report-2026-11-12-maebulshow-desk-living-cost-maritime"
  },
  {
   "tagMain": "[11/12 목요판] 방송·정치사회",
@@ -2949,23 +2904,6 @@
   "reportId": "report-2026-11-11-november-cinema-rerelease-wave"
  },
  {
-  "tagMain": "📻 [11/11 방송 데스크] 매불쇼 11/10 — 최욱의 종부세 절규와 폴란드, 시진핑",
-  "tagSub": "방송 전사 분석 데스크 · 매불쇼 공식 음원 전사",
-  "headline": "매불쇼가 본 11월 10일 — 최욱의 종부세 절규, 폴란드 총기 참사, 시진핑 4연임의 인물사",
-  "subheadline": "공식 팟캐스트 3시간 27분 직접 전사 · 1부 박지원·종부세 내부 기류 · 2부 폴란드 참사 · 3부 시진핑 인물사",
-  "body": "11월 10일 방송된 최욱의 매불쇼 공식 팟캐스트 음원(팟빵 채널 16898, 총 3시간 27분)을 직접 전사해 작성한 방송 브리핑입니다. 1부는 박지원 민주당 의원을 메인 게스트로 종부세 완화 요구를 둘러싼 여당 내부 기류와 SNS 짤방의 정보전쟁화를 다뤘고, 2부는 폴란드 총기 난사 참사(6명 사망·16명 부상)와 폴란드 정치 지형을, 3부 '썬킴의 거침없는 세계사'는 내년 당대회에서 4연임을 공식화할 것으로 전망되는 시진핑의 인물사를 다뤘습니다.",
-  "points": [
-   "1부 (1:41:18): '왜 종부세 완화에만 진심인 거죠?' — 박지원·손솔·민동기·황희두·정필승·김정환",
-   "쟁점: 여당 내 종부세 완화 기류 · SNS 짤방의 정보전쟁화 · 특검 자료 이송",
-   "2부 (40:28): 폴란드 총기 난사 6명 사망·16명 부상과 폴란드 정치 지형",
-   "3부 (1:05:28): 썬킴의 세계사 — 토굴에서 4연임까지, 시진핑 인물사",
-   "출처: 팟빵 채널 16898 공식 음원 직접 전사 (2026-11-10 방송분)"
-  ],
-  "graphicHtml": "<div style=\"background: rgba(255,255,255,0.03); border: 1px solid #60A5FA66; border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 12px;\"><div style=\"display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255,255,255,0.08); padding-bottom: 8px;\"><span style=\"font-size: 12px; font-weight: 800; letter-spacing: 0.08em; color: #93C5FD;\">📻 매불쇼 11/10 구성</span><span style=\"font-size: 11px; color: rgba(255,255,255,0.55);\">팟빵 ch.16898 공식 음원</span></div><div style=\"display: flex; justify-content: space-between; font-size: 13px;\"><span>1부 종부세·정국</span><strong style=\"color: #93C5FD;\">1:41:18</strong></div><div style=\"display: flex; justify-content: space-between; font-size: 13px;\"><span>2부 폴란드 참사</span><strong style=\"color: #F87171;\">40:28</strong></div><div style=\"display: flex; justify-content: space-between; font-size: 13px;\"><span>3부 시진핑사</span><strong style=\"color: #FACC15;\">1:05:28</strong></div><div style=\"display: flex; justify-content: space-between; font-size: 13px;\"><span>총 길이</span><strong style=\"color: #34D399;\">3시간 27분</strong></div><div style=\"display: flex; justify-content: space-between; font-size: 12px; color: rgba(255,255,255,0.7); border-top: 1px solid rgba(255,255,255,0.08); padding-top: 8px;\"><span><strong>📊 데이터:</strong> 공식 음원 3시간 27분 직접 전사</span><span><strong>🌐 교차 검증:</strong> 팟빵 16898 · 보도 병기</span><span><strong>🖼️ 사진:</strong> Wikimedia Commons CC BY-SA 4.0 (Infrogmation)</span></div></div>",
-  "meta": "<span><strong>📊 데이터:</strong> 공식 음원 3시간 27분 직접 전사</span><span><strong>🌐 교차 검증:</strong> 팟빵 16898 · 보도 병기</span><span><strong>🖼️ 사진:</strong> Wikimedia Commons CC BY-SA 4.0 (Infrogmation)</span>",
-  "reportId": "report-2026-11-11-maebulshow-desk-jongbuse-poland-xijinping"
- },
- {
   "tagMain": "🎙 [11/11 방송 데스크] 뉴스공장 11/10 — 종부세 14억 논쟁과 데이터센터 정치학",
   "tagSub": "방송 녹취 분석 데스크 · 뉴스공장 공식 녹취록",
   "headline": "뉴스공장이 본 11월 10일 — 종부세 14억 논쟁, 공소취소 공방, 데이터센터의 정치학",
@@ -3082,23 +3020,6 @@
   "graphicHtml": "<div style=\"background: rgba(255,255,255,0.03); border: 1px solid #60A5FA66; border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 12px;\"><div style=\"display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255,255,255,0.08); padding-bottom: 8px;\"><span style=\"font-size: 13px; font-weight: 800; color: #60A5FA; letter-spacing: 0.05em;\">📻 뉴스공장 11/9 방송 4대 좌표</span><span style=\"font-size: 11px; background: #60A5FA66; color: #60A5FA; padding: 2px 8px; border-radius: 4px; font-weight: 700;\">방송 녹취 심층 브리핑</span></div><div style=\"display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px;\"><div style=\"background: rgba(0,0,0,0.3); padding: 10px; border-radius: 8px; border-left: 3px solid #60A5FA;\"><div style=\"font-size: 11px; color: #94A3B8;\">퍼니포</div><div style=\"font-size: 18px; font-weight: 900; color: #F8FAFC; margin-top: 2px;\">'1월 합당' 발언</div><div style=\"font-size: 10px; color: #60A5FA; margin-top: 2px;\">박범계·이용우·홍사훈·주진우</div></div><div style=\"background: rgba(0,0,0,0.3); padding: 10px; border-radius: 8px; border-left: 3px solid #60A5FA;\"><div style=\"font-size: 11px; color: #94A3B8;\">여론조사</div><div style=\"font-size: 18px; font-weight: 900; color: #F8FAFC; margin-top: 2px;\">긍정 35.9%</div><div style=\"font-size: 10px; color: #60A5FA; margin-top: 2px;\">리얼미터 · 1%p 하락</div></div><div style=\"background: rgba(0,0,0,0.3); padding: 10px; border-radius: 8px; border-left: 3px solid #60A5FA;\"><div style=\"font-size: 11px; color: #94A3B8;\">주식아가방</div><div style=\"font-size: 18px; font-weight: 900; color: #F8FAFC; margin-top: 2px;\">67강</div><div style=\"font-size: 10px; color: #60A5FA; margin-top: 2px;\">데이터센터 규제 공포 해부</div></div><div style=\"background: rgba(0,0,0,0.3); padding: 10px; border-radius: 8px; border-left: 3px solid #60A5FA;\"><div style=\"font-size: 11px; color: #94A3B8;\">트렌드</div><div style=\"font-size: 18px; font-weight: 900; color: #F8FAFC; margin-top: 2px;\">스카프리오</div><div style=\"font-size: 10px; color: #60A5FA; margin-top: 2px;\">팝업·온라인 절 열풍</div></div></div><div style=\"background: rgba(255,255,255,0.04); border: 1px dashed #60A5FA66; border-radius: 8px; padding: 10px; font-size: 11px; color: #CBD5E1; line-height: 1.5;\"><strong style=\"color: #60A5FA;\">⚠️ 핵심 함의:</strong> 합당론·지지율·증시 — 세 압력이 같은 월요일에 겹친 여권의 삼중 과제.</div></div>",
   "meta": "<span><strong>📊 데이터:</strong> 녹취록 8건 · 리얼미터 35.9% · 퍼니포 4인 · 주식아가방 67강</span><span><strong>🌐 교차 검증:</strong> humblefactory.co.kr 공식 녹취록(11/9)</span><span><strong>📺 영상:</strong> 겸손은힘들다 공식 유튜브 임베드</span>",
   "reportId": "report-2026-11-10-newsfactory-desk-merger-polls-market-rout"
- },
- {
-  "tagMain": "🎙️ [11/10 방송 데스크] 해그세스 탄핵 압박·호르무즈 패키지·여당 부동산 내분 — 매불쇼 11/9",
-  "tagSub": "RYUYOUNGSUN 방송 브리핑 & 국제 정치 인텔리전스 데스크",
-  "headline": "해그세스 탄핵 압박·호르무즈 패키지·여당 부동산 내분 — 매불쇼가 본 중간선거 이후의 세계",
-  "subheadline": "하원 탄핵 소추 전망과 공화당 이탈표 · 카타르 중재안의 핵-해협 패키지 · 젠슨 황 실적 팩트체크 · 한문도 '표 계산 착오' — 11/9 방송 195분 전사 브리핑",
-  "body": "11월 9일(월) 최욱의 매불쇼 공식 팟캐스트 음원(195분)을 14청크로 전사해 분석했습니다. 1부는 미국 중간선거 참패의 후폭풍을 다뤘습니다 — 해그세스 국방장관에 대한 하원 탄핵 압박과 공화당 이탈표의 함수, 루비오 국무장관의 \"탈출\" 보도, 그리고 카타르가 낸 이란 휴전 중재안(핵 사찰과 호르무즈 해협 재개방을 묶은 패키지)의 설계를 봉영식 교수 등이 해부했습니다. 2부는 젠슨 황 논쟁과 AI 투자 지속 가능성 — 주가 급락 뒤 회복의 사실관계를 하이퍼클라우드 5개사 실적 그래프로 점검했습니다. 3부는 민주당 내 부동산 정책 갈등 — 한문도 교수가 종부세 개편에 반대하는 서울 지역구 의원들의 \"표 계산 착오\"를 직격했습니다.",
-  "points": [
-   "1부: 해그세스 탄핵 — 민주당 하원 소추 예고 · 공화당 이탈표 다수 시 트럼프 '후임 임명' 결단 시나리오",
-   "1부: 카타르 중재안 — 핵 사찰 허용↔호르무즈 봉쇄 해제·동결자산 반환을 한 패키지로 묶은 새 설계",
-   "1부: 특전사 출신 김현태 군복 국회 기자회견에 패널 '충격' · 이광수 재등판",
-   "2부: 젠슨 황 논쟁 — 주가는 관측에 반응, 실적은 확정 숫자 · 5대 하이퍼클라우드 9월 실적 대조",
-   "3부: 한문도 '무주택자는 일터에 있어 만날 새 없다' — 지역구 체감 여론의 대표성 편향 지적"
-  ],
-  "graphicHtml": "<div style=\"background: rgba(255,255,255,0.03); border: 1px solid #60A5FA66; border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 12px;\"><div style=\"display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255,255,255,0.08); padding-bottom: 8px;\"><span style=\"font-size: 13px; font-weight: 800; color: #60A5FA; letter-spacing: 0.05em;\">🎙️ 매불쇼 11/9 방송 4대 좌표</span><span style=\"font-size: 11px; background: #60A5FA66; color: #60A5FA; padding: 2px 8px; border-radius: 4px; font-weight: 700;\">방송 전사 심층 브리핑</span></div><div style=\"display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px;\"><div style=\"background: rgba(0,0,0,0.3); padding: 10px; border-radius: 8px; border-left: 3px solid #60A5FA;\"><div style=\"font-size: 11px; color: #94A3B8;\">1부 국제</div><div style=\"font-size: 18px; font-weight: 900; color: #F8FAFC; margin-top: 2px;\">해그세스 탄핵 압박</div><div style=\"font-size: 10px; color: #60A5FA; margin-top: 2px;\">공화당 이탈표가 관건</div></div><div style=\"background: rgba(0,0,0,0.3); padding: 10px; border-radius: 8px; border-left: 3px solid #60A5FA;\"><div style=\"font-size: 11px; color: #94A3B8;\">중동</div><div style=\"font-size: 18px; font-weight: 900; color: #F8FAFC; margin-top: 2px;\">카타르 패키지</div><div style=\"font-size: 10px; color: #60A5FA; margin-top: 2px;\">핵사찰↔호르무즈 재개방</div></div><div style=\"background: rgba(0,0,0,0.3); padding: 10px; border-radius: 8px; border-left: 3px solid #60A5FA;\"><div style=\"font-size: 11px; color: #94A3B8;\">2부 AI</div><div style=\"font-size: 18px; font-weight: 900; color: #F8FAFC; margin-top: 2px;\">젠슨 황 논쟁</div><div style=\"font-size: 10px; color: #60A5FA; margin-top: 2px;\">5대 하이퍼클라우드 실적 대조</div></div><div style=\"background: rgba(0,0,0,0.3); padding: 10px; border-radius: 8px; border-left: 3px solid #60A5FA;\"><div style=\"font-size: 11px; color: #94A3B8;\">3부 부동산</div><div style=\"font-size: 18px; font-weight: 900; color: #F8FAFC; margin-top: 2px;\">여당 내분</div><div style=\"font-size: 10px; color: #60A5FA; margin-top: 2px;\">한문도 '표 계산 착오' 직격</div></div></div><div style=\"background: rgba(255,255,255,0.04); border: 1px dashed #60A5FA66; border-radius: 8px; padding: 10px; font-size: 11px; color: #CBD5E1; line-height: 1.5;\"><strong style=\"color: #60A5FA;\">⚠️ 핵심 함의:</strong> 중간선거 참패가 백악관 인사·중동 협상·여당 부동산 갈등을 한 방송에 엮었다.</div></div>",
-  "meta": "<span><strong>📊 데이터:</strong> 195분 · 14청크 전사 · 3부작 · 출연 11인</span><span><strong>🌐 교차 검증:</strong> 팟빵 채널 16898 공식 음원(11/9)</span><span><strong>🖼️ 사진:</strong> NASA MODIS 퍼블릭 도메인</span>",
-  "reportId": "report-2026-11-10-maebulshow-desk-hegseth-hormuz-realty"
  },
  {
   "tagMain": "📉 [11/10 경제 심층] '주가 누르기' 세법 보완전 — 대상 하위 25% 확대·할증 40%의 셈법",
@@ -3478,23 +3399,6 @@
   "graphicHtml": "<div style=\"background: rgba(255,255,255,0.03); border: 1px solid #60A5FA66; border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 12px;\"><div style=\"display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255,255,255,0.08); padding-bottom: 8px;\"><span style=\"font-size: 13px; font-weight: 800; color: #60A5FA; letter-spacing: 0.05em;\">🌍 겸손NSC 11/6 방송 4대 포인트</span><span style=\"font-size: 11px; background: #60A5FA66; color: #60A5FA; padding: 2px 8px; border-radius: 4px; font-weight: 700;\">공식 녹취록 전사 심화</span></div><div style=\"display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px;\"><div style=\"background: rgba(0,0,0,0.3); padding: 10px; border-radius: 8px; border-left: 3px solid #60A5FA;\"><div style=\"font-size: 11px; color: #94A3B8;\">한·튀르키예</div><div style=\"font-size: 18px; font-weight: 900; color: #F8FAFC; margin-top: 2px;\">8년 만</div><div style=\"font-size: 10px; color: #60A5FA; margin-top: 2px;\">에르도안 국빈 방문 · 정상회담</div></div><div style=\"background: rgba(0,0,0,0.3); padding: 10px; border-radius: 8px; border-left: 3px solid #60A5FA;\"><div style=\"font-size: 11px; color: #94A3B8;\">시놉 원전</div><div style=\"font-size: 18px; font-weight: 900; color: #F8FAFC; margin-top: 2px;\">약 50조 원</div><div style=\"font-size: 10px; color: #60A5FA; margin-top: 2px;\">튀르키예 신규 원전 협력 의제</div></div><div style=\"background: rgba(0,0,0,0.3); padding: 10px; border-radius: 8px; border-left: 3px solid #60A5FA;\"><div style=\"font-size: 11px; color: #94A3B8;\">美 상원</div><div style=\"font-size: 18px; font-weight: 900; color: #F8FAFC; margin-top: 2px;\">레드 월 붕괴</div><div style=\"font-size: 10px; color: #60A5FA; margin-top: 2px;\">텍사스·캔자스 \"200년의 벽\"</div></div><div style=\"background: rgba(0,0,0,0.3); padding: 10px; border-radius: 8px; border-left: 3px solid #60A5FA;\"><div style=\"font-size: 11px; color: #94A3B8;\">엘사예드</div><div style=\"font-size: 18px; font-weight: 900; color: #F8FAFC; margin-top: 2px;\">최초 무슬림 상원의원</div><div style=\"font-size: 10px; color: #60A5FA; margin-top: 2px;\">미시간 — 로비 자금의 1/10로 승리</div></div></div><div style=\"background: rgba(255,255,255,0.04); border: 1px dashed #60A5FA66; border-radius: 8px; padding: 10px; font-size: 11px; color: #CBD5E1; line-height: 1.5;\"><strong style=\"color: #60A5FA;\">⚠️ 핵심 함의:</strong> 방송 녹취 전사 기반 심화 분석. 패널 발언은 독립적 사실 확인과 구분되며, 선거 결과·정상회담 사실관계는 AP·BBC·청와대·연합뉴스로 교차 확인.</div></div>",
   "meta": "<span><strong>📻 출처:</strong> 뉴스공장 공식 녹취록 12588 (2026-11-06 방송분)</span><span><strong>🌐 교차 검증:</strong> AP·BBC(엘사예드), 청와대 브리핑·연합뉴스(한·튀르키예 정상회담)</span><span><strong>🏛️ 정책 함의:</strong> 시놉 원전 수주 구조와 원전 재원 조달 방식 추적</span>",
   "reportId": "report-2026-11-08-nsc-erdogan-summit"
- },
- {
-  "tagMain": "📻 [11/08 방송 데스크] 매불쇼가 본 블랙 프라이데이: 5천피 붕괴의 날의 정치·증시·영화 전사 브리핑",
-  "tagSub": "RYUYOUNGSUN 방송 브리핑 & 시사 분석 인텔리전스 데스크",
-  "headline": "매불쇼가 본 블랙 프라이데이의 하루: 코스피 5,000 붕괴와 반등, 특검 공방, 신천지 정리, 그리고 주말의 영화",
-  "subheadline": "11/6 방송 공식 음원 전사 — 신용융자 140% 유예 방침 · 텍사스發 반등의 방아쇠 · 한민수 \"열람해 보니 근거 없다\" · 와일드 호스 나인",
-  "body": "최욱의 매불쇼 11월 6일 방송(팟빵 채널 16898)을 공식 음원 전사로 분석했습니다. 장중 4,911까지 밀린 코스피와 정부의 신용융자 담보비율 140% 유지의무 3개월 면제 방침, 텍사스 주지사 당선인의 데이터센터 입장 선회가 만든 오전 10시 50분의 반등, 조작기소 특검법에 대한 법원의 3쟁점과 박주민 의원의 반박, 그리고 한민수 최고위원이 TF 자료 열람 후 단언한 \"3자 비밀연합 근거 없다\"의 전말까지. 2부 시네마 코너의 마틴 맥도나 신작과 송일곤 감독 인터뷰도 함께 정리했습니다.",
-  "points": [
-   "증시: 장중 4,911 → 종가 5,055, -6%. \"펀더멘털이 아니라 무너진 심리와 수급의 문제\"",
-   "정부 대책: 신용융자 담보비율 140% 유지의무 3개월 면제 방침 — \"단기적 조치, 대만은 공매도 금지 검토\"",
-   "반등의 방아쇠: 10:50 개빈 베이커 X 포스트 — 텍사스 당선인 \"허가분 데이터센터 완공 허용\"",
-   "특검 공방: 법원의 3쟁점(대상 모호성·이해충돌·부칙 6조) vs 박주민 \"조항 그대로 가도 문제없다\"",
-   "신천지 정리: 한민수 \"열람 결과 근거 없다, 증언은 일방적 주장\" — 명부 대조 원부 출처의 역설"
-  ],
-  "graphicHtml": "<div style=\"background: rgba(255,255,255,0.03); border: 1px solid #60A5FA66; border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 12px;\"><div style=\"display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255,255,255,0.08); padding-bottom: 8px;\"><span style=\"font-size: 13px; font-weight: 800; color: #60A5FA; letter-spacing: 0.05em;\">📻 매불쇼 11/6 방송 4대 포인트</span><span style=\"font-size: 11px; background: #60A5FA66; color: #60A5FA; padding: 2px 8px; border-radius: 4px; font-weight: 700;\">공식 음원 전사 브리핑</span></div><div style=\"display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px;\"><div style=\"background: rgba(0,0,0,0.3); padding: 10px; border-radius: 8px; border-left: 3px solid #60A5FA;\"><div style=\"font-size: 11px; color: #94A3B8;\">코스피</div><div style=\"font-size: 18px; font-weight: 900; color: #F8FAFC; margin-top: 2px;\">4,911→5,055</div><div style=\"font-size: 10px; color: #60A5FA; margin-top: 2px;\">장중 -6% 후 반등 · 코스닥 644</div></div><div style=\"background: rgba(0,0,0,0.3); padding: 10px; border-radius: 8px; border-left: 3px solid #60A5FA;\"><div style=\"font-size: 11px; color: #94A3B8;\">정책 대응</div><div style=\"font-size: 18px; font-weight: 900; color: #F8FAFC; margin-top: 2px;\">140% 유예</div><div style=\"font-size: 10px; color: #60A5FA; margin-top: 2px;\">신용융자 담보비율 3개월 면제 방침</div></div><div style=\"background: rgba(0,0,0,0.3); padding: 10px; border-radius: 8px; border-left: 3px solid #60A5FA;\"><div style=\"font-size: 11px; color: #94A3B8;\">특검 쟁점</div><div style=\"font-size: 18px; font-weight: 900; color: #F8FAFC; margin-top: 2px;\">3가지</div><div style=\"font-size: 10px; color: #60A5FA; margin-top: 2px;\">수사대상·이해충돌·부칙 6조</div></div><div style=\"background: rgba(0,0,0,0.3); padding: 10px; border-radius: 8px; border-left: 3px solid #60A5FA;\"><div style=\"font-size: 11px; color: #94A3B8;\">신천지 열람</div><div style=\"font-size: 18px; font-weight: 900; color: #F8FAFC; margin-top: 2px;\">\"근거 없다\"</div><div style=\"font-size: 10px; color: #60A5FA; margin-top: 2px;\">한민수 최고위원 열람 후 단언</div></div></div><div style=\"background: rgba(255,255,255,0.04); border: 1px dashed #60A5FA66; border-radius: 8px; padding: 10px; font-size: 11px; color: #CBD5E1; line-height: 1.5;\"><strong style=\"color: #60A5FA;\">⚠️ 핵심 함의:</strong> 방송 전사 기반 브리핑으로 인명·수치의 오역 가능성이 있으며, 패널 발언은 독립적 사실 확인과 구분됨.</div></div>",
-  "meta": "<span><strong>📻 출처:</strong> 매불쇼 공식 팟캐스트 2026-11-06 방송분 자체 전사 (팟빵 채널 16898)</span><span><strong>🌐 교차 검증:</strong> 연합뉴스·이데일리 11/6~8, 뉴스공장 녹취록 12590</span><span><strong>🏛️ 정책 함의:</strong> 신용융자 유예 확정 여부와 특검 임명 일정 추적</span>",
-  "reportId": "report-2026-11-08-maebulshow-black-friday"
  },
  {
   "tagMain": "🔥 [11/08 주말 특급 1순위] 2026 자사주 소각 비율 TOP10 & 밸류업 회계학 진단",
