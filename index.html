@@ -1913,118 +1913,10 @@
     }
 
     /* Premium Paywall Card */
-    .trend-premium-upsell-box {
-      background: linear-gradient(135deg, rgba(255, 214, 10, 0.08), rgba(255, 69, 58, 0.08));
-      border: 1px solid rgba(255, 214, 10, 0.35);
-      border-radius: 16px;
-      padding: 24px 28px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-      margin-top: 10px;
-    }
     @media (max-width: 900px) {
-      .trend-premium-upsell-box { flex-direction: column; align-items: flex-start; }
-    }
-    .upsell-info h4 {
-      font-size: 16px;
-      font-weight: 800;
-      color: #ffd60a;
-      margin-bottom: 6px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-    .upsell-info p {
-      font-size: 13px;
-      color: #a1a1a6;
-      line-height: 1.5;
-      margin: 0;
-    }
-    .upsell-pricing-action {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-    }
-    .price-display {
-      text-align: right;
-    }
-    .price-display .price-curr {
-      font-size: 24px;
-      font-weight: 800;
-      color: #ffffff;
-    }
-    .price-display .price-orig {
-      font-size: 12px;
-      color: #86868b;
-      text-decoration: line-through;
-    }
-    .btn-kakao-pay-order {
-      background: #FEE500;
-      color: #191919;
-      font-weight: 800;
-      font-size: 14px;
-      padding: 12px 22px;
-      border-radius: 10px;
-      border: none;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      transition: all 0.2s;
-      white-space: nowrap;
-      box-shadow: 0 4px 15px rgba(254, 229, 0, 0.3);
-    }
-    .btn-kakao-pay-order:hover {
-      background: #ffde00;
-      transform: translateY(-1px);
-      box-shadow: 0 6px 20px rgba(254, 229, 0, 0.5);
     }
 
-    /* KakaoPay Modal */
-    .kakaopay-modal-box {
-      max-width: 520px;
-      width: 100%;
-      background: #18181c;
-      border: 1px solid rgba(255, 255, 255, 0.2);
-      border-radius: 20px;
-      padding: 30px;
-      box-shadow: 0 30px 80px rgba(0,0,0,0.9);
-      position: relative;
-    }
-    .kakao-modal-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-      padding-bottom: 16px;
-      margin-bottom: 20px;
-    }
-    .kakao-modal-title {
-      font-size: 18px;
-      font-weight: 800;
-      color: #ffffff;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-    .kakao-pay-details {
-      background: rgba(254, 229, 0, 0.08);
-      border: 1px solid rgba(254, 229, 0, 0.25);
-      border-radius: 12px;
-      padding: 16px;
-      margin-bottom: 20px;
-    }
-    .kakao-pay-row {
-      display: flex;
-      justify-content: space-between;
-      font-size: 14px;
-      margin-bottom: 8px;
-      color: #d1d1d6;
-    }
-    .kakao-pay-row:last-child { margin-bottom: 0; }
-    .kakao-pay-row strong { color: #ffffff; }
+    /* modal */
     
 
     /* Masthead Strategic Research Pillars Banner (No Empty Space on PC) */
@@ -2094,19 +1986,6 @@
       background: linear-gradient(135deg, #258aff 0%, #0071e3 100%);
       transform: translateY(-1px);
     }
-    .btn-trend-analyze.btn-trend-paid {
-      background: linear-gradient(135deg, #FEE500 0%, #e6ce00 100%);
-      color: #191919;
-      border: 1px solid #ffe812;
-      font-weight: 800;
-      box-shadow: 0 4px 15px rgba(254, 229, 0, 0.35);
-    }
-    .btn-trend-analyze.btn-trend-paid:hover {
-      background: #ffea2e;
-      transform: translateY(-1px);
-      box-shadow: 0 6px 20px rgba(254, 229, 0, 0.5);
-    }
-
     /* 3-Bullet Executive Summary Box */
     .trend-summary-box {
       background: linear-gradient(135deg, rgba(0, 113, 227, 0.1) 0%, rgba(48, 209, 88, 0.08) 100%);
@@ -2135,29 +2014,6 @@
     .summary-bullets li:last-child { margin-bottom: 0; }
 
     /* 5-Page Paid Research Report Modal & Sheets */
-    .paid-report-modal-container {
-      max-width: 980px;
-      width: 100%;
-      max-height: 94vh;
-      background: #0f1015;
-      border: 1px solid rgba(255, 255, 255, 0.2);
-      border-radius: 20px;
-      box-shadow: 0 30px 90px rgba(0, 0, 0, 0.95);
-      display: flex;
-      flex-direction: column;
-      overflow: hidden;
-      color: #f5f5f7;
-    }
-    .paid-report-action-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 14px 24px;
-      background: #181920;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-      flex-shrink: 0;
-      gap: 16px;
-    }
     .report-badge-paid {
       background: #FEE500;
       color: #191919;
@@ -2196,27 +2052,7 @@
       background: #258aff;
       transform: translateY(-1px);
     }
-    .btn-copy-report {
-      background: rgba(255, 255, 255, 0.1);
-      color: #ffffff;
-      border: 1px solid rgba(255, 255, 255, 0.15);
-      padding: 8px 14px;
-      border-radius: 8px;
-      font-weight: 600;
-      font-size: 13px;
-      cursor: pointer;
-    }
-    .btn-copy-report:hover {
-      background: rgba(255, 255, 255, 0.18);
-    }
-    .report-sheets-wrapper {
-      flex: 1;
-      overflow-y: auto;
-      padding: 30px 40px;
-      background: #090a0f;
-    }
     @media (max-width: 768px) {
-      .report-sheets-wrapper { padding: 16px 14px; }
     }
     .report-page-sheet {
       background: #141620;
@@ -2380,19 +2216,7 @@
         display: block !important;
         padding: 0 !important;
       }
-      .paid-report-modal-container {
-        border: none !important;
-        box-shadow: none !important;
-        background: #ffffff !important;
-        color: #000000 !important;
-        max-width: 100% !important;
-      }
       .no-print { display: none !important; }
-      .report-sheets-wrapper {
-        padding: 0 !important;
-        background: #ffffff !important;
-        overflow: visible !important;
-      }
       .report-page-sheet {
         page-break-after: always !important;
         background: #ffffff !important;
@@ -10397,9 +10221,7 @@ return `<section class="magazine-episode"><h2>같은 제목으로 보고 들으�
 <button class="btn-trend-analyze btn-trend-free" onclick="runTrendAnalysis('free')">
 <span>⚡ 1P One-Pager 요약서 (즉시 진단)</span>
 </button>
-<button class="btn-trend-analyze btn-trend-paid" onclick="runTrendAnalysis('paid')">
-<span>📑 A4 5P 전략 모노그래프 (완결본)</span>
-</button>
+
 <button class="btn-trend-analyze btn-trend-gemini" onclick="openGemsDirect()">
 <span>🔮 1:1 심층 시나리오 대화 ( Gems)</span>
 </button>
@@ -10469,23 +10291,7 @@ return `<section class="magazine-episode"><h2>같은 제목으로 보고 들으�
 </div>
 </div>
 <!-- Premium Upsell Paywall Box (A4 5P) -->
-<div class="trend-premium-upsell-box">
-<div class="upsell-info">
-<h4>📑 『<span id="trendUpsellTopic">해당 주제</span>』 A4 5P 완결 전략 모노그래프 (표 6종·그래프 2종·16주 로드맵 수록)</h4>
-<p>
-              《소비트렌드 예측의 이론과 방법》 산출물 규격에 맞춘 5대 챕터(서론·방법론·핵심 인사이트·시나리오&amp;전략·결론 및 KPI 검증) 완결 실전 전략 모노그래프입니다.
-            </p>
-</div>
-<div class="upsell-pricing-action">
-<div class="price-display">
-<div class="price-orig">49,000원</div>
-<div class="price-curr">3,900원</div>
-</div>
-<button class="btn-kakao-pay-order" onclick="openKakaoPayModal()">
-<span>📑 A4 5P 전략 모노그래프 열람</span>
-</button>
-</div>
-</div>
+
 </div>
 </div>
 </section>
@@ -10617,91 +10423,8 @@ return `<section class="magazine-episode"><h2>같은 제목으로 보고 들으�
 </div>
 </div>
 </div>
-<!-- ===================================================
-       KakaoPay Modal (A4 5P 실전 전략 보고서 <svg viewBox="0 0 256 256" style="height: 22px; width: auto; max-width: 80px; vertical-align: middle; display: inline-block;" xmlns="http://www.w3.org/2000/svg"><path fill="#FFE812" d="M256 236c0 11.046-8.954 20-20 20H20c-11.046 0-20-8.954-20-20V20C0 8.954 8.954 0 20 0h216c11.046 0 20 8.954 20 20v216z"/><path d="M128 36C70.562 36 24 72.713 24 118c0 29.279 19.466 54.97 48.748 69.477-1.593 5.494-10.237 35.344-10.581 37.689 0 0-.207 1.762.934 2.434s2.483.15 2.483.15c3.272-.457 37.943-24.811 43.944-29.04 5.995.849 12.168 1.29 18.472 1.29 57.438 0 104-36.712 104-82 0-45.287-46.562-82-104-82z"/><path fill="#FFE812" d="M70.5 146.625c-3.309 0-6-2.57-6-5.73V105.25h-9.362c-3.247 0-5.888-2.636-5.888-5.875s2.642-5.875 5.888-5.875h30.724c3.247 0 5.888 2.636 5.888 5.875s-2.642 5.875-5.888 5.875H76.5v35.645c0 3.16-2.691 5.73-6 5.73zM123.112 146.547c-2.502 0-4.416-1.016-4.993-2.65l-2.971-7.778-18.296-.001-2.973 7.783c-.575 1.631-2.488 2.646-4.99 2.646a9.155 9.155 0 0 1-3.814-.828c-1.654-.763-3.244-2.861-1.422-8.52l14.352-37.776c1.011-2.873 4.082-5.833 7.99-5.922 3.919.088 6.99 3.049 8.003 5.928l14.346 37.759c1.826 5.672.236 7.771-1.418 8.532a9.176 9.176 0 0 1-3.814.827c-.001 0 0 0 0 0zm-11.119-21.056L106 108.466l-5.993 17.025h11.986zM138 145.75c-3.171 0-5.75-2.468-5.75-5.5V99.5c0-3.309 2.748-6 6.125-6s6.125 2.691 6.125 6v35.25h12.75c3.171 0 5.75 2.468 5.75 5.5s-2.579 5.5-5.75 5.5H138zM171.334 146.547c-3.309 0-6-2.691-6-6V99.5c0-3.309 2.691-6 6-6s6 2.691 6 6v12.896l16.74-16.74c.861-.861 2.044-1.335 3.328-1.335 1.498 0 3.002.646 4.129 1.772 1.051 1.05 1.678 2.401 1.764 3.804.087 1.415-.384 2.712-1.324 3.653l-13.673 13.671 14.769 19.566a5.951 5.951 0 0 1 1.152 4.445 5.956 5.956 0 0 1-2.328 3.957 5.94 5.94 0 0 1-3.609 1.211 5.953 5.953 0 0 1-4.793-2.385l-14.071-18.644-2.082 2.082v13.091a6.01 6.01 0 0 1-6.002 6.003z"/></svg> 카카오페이 QR 송금 결제)
-       =================================================== -->
-<div class="report-modal-overlay" id="kakaoPayModal" onclick="closeKakaoPayModal(event)" style="display:none;">
-<div class="kakaopay-modal-box" onclick="event.stopPropagation()">
-<div class="kakao-modal-header">
-<div class="kakao-modal-title">
-<span style="font-size: 20px;">💬</span>
-<span>5P 전략 모노그래프 열람 &amp; 멤버십 후원</span>
-</div>
-<button class="modal-close-btn" onclick="closeKakaoPayModalDirect()">✕</button>
-</div>
-<div class="kakao-pay-details">
-<div class="kakao-pay-row">
-<span>신청 상품</span>
-<strong id="kakaoOrderTitle">『트렌드 실전 전략 보고서』</strong>
-</div>
-<div class="kakao-pay-row">
-<span>보고서 구성</span>
-<strong>A4 5페이지 내외 실전 리포트 (표·그래프·계량지표·다이어그램 완결)</strong>
-</div>
-<div class="kakao-pay-row">
-<span>리서치 열람권</span>
-<strong style="color: #FEE500; font-size: 16px;">3,900원 (커피 1잔 특가)</strong>
-</div>
-<div class="kakao-pay-row">
-<span>수취인</span>
-<strong>유영선 (<svg style="height: 22px; width: auto; max-width: 80px; vertical-align: middle; display: inline-block;" viewbox="0 0 256 256" xmlns="http://www.w3.org/2000/svg"><path d="M256 236c0 11.046-8.954 20-20 20H20c-11.046 0-20-8.954-20-20V20C0 8.954 8.954 0 20 0h216c11.046 0 20 8.954 20 20v216z" fill="#FFE812"></path><path d="M128 36C70.562 36 24 72.713 24 118c0 29.279 19.466 54.97 48.748 69.477-1.593 5.494-10.237 35.344-10.581 37.689 0 0-.207 1.762.934 2.434s2.483.15 2.483.15c3.272-.457 37.943-24.811 43.944-29.04 5.995.849 12.168 1.29 18.472 1.29 57.438 0 104-36.712 104-82 0-45.287-46.562-82-104-82z"></path><path d="M70.5 146.625c-3.309 0-6-2.57-6-5.73V105.25h-9.362c-3.247 0-5.888-2.636-5.888-5.875s2.642-5.875 5.888-5.875h30.724c3.247 0 5.888 2.636 5.888 5.875s-2.642 5.875-5.888 5.875H76.5v35.645c0 3.16-2.691 5.73-6 5.73zM123.112 146.547c-2.502 0-4.416-1.016-4.993-2.65l-2.971-7.778-18.296-.001-2.973 7.783c-.575 1.631-2.488 2.646-4.99 2.646a9.155 9.155 0 0 1-3.814-.828c-1.654-.763-3.244-2.861-1.422-8.52l14.352-37.776c1.011-2.873 4.082-5.833 7.99-5.922 3.919.088 6.99 3.049 8.003 5.928l14.346 37.759c1.826 5.672.236 7.771-1.418 8.532a9.176 9.176 0 0 1-3.814.827c-.001 0 0 0 0 0zm-11.119-21.056L106 108.466l-5.993 17.025h11.986zM138 145.75c-3.171 0-5.75-2.468-5.75-5.5V99.5c0-3.309 2.748-6 6.125-6s6.125 2.691 6.125 6v35.25h12.75c3.171 0 5.75 2.468 5.75 5.5s-2.579 5.5-5.75 5.5H138zM171.334 146.547c-3.309 0-6-2.691-6-6V99.5c0-3.309 2.691-6 6-6s6 2.691 6 6v12.896l16.74-16.74c.861-.861 2.044-1.335 3.328-1.335 1.498 0 3.002.646 4.129 1.772 1.051 1.05 1.678 2.401 1.764 3.804.087 1.415-.384 2.712-1.324 3.653l-13.673 13.671 14.769 19.566a5.951 5.951 0 0 1 1.152 4.445 5.956 5.956 0 0 1-2.328 3.957 5.94 5.94 0 0 1-3.609 1.211 5.953 5.953 0 0 1-4.793-2.385l-14.071-18.644-2.082 2.082v13.091a6.01 6.01 0 0 1-6.002 6.003z" fill="#FFE812"></path></svg> 카카오페이 / <svg style="height: 22px; width: auto; max-width: 80px; vertical-align: middle; display: inline-block;" viewbox="0 0 256 256" xmlns="http://www.w3.org/2000/svg"><path d="M256 236c0 11.046-8.954 20-20 20H20c-11.046 0-20-8.954-20-20V20C0 8.954 8.954 0 20 0h216c11.046 0 20 8.954 20 20v216z" fill="#FFE812"></path><path d="M128 36C70.562 36 24 72.713 24 118c0 29.279 19.466 54.97 48.748 69.477-1.593 5.494-10.237 35.344-10.581 37.689 0 0-.207 1.762.934 2.434s2.483.15 2.483.15c3.272-.457 37.943-24.811 43.944-29.04 5.995.849 12.168 1.29 18.472 1.29 57.438 0 104-36.712 104-82 0-45.287-46.562-82-104-82z"></path><path d="M70.5 146.625c-3.309 0-6-2.57-6-5.73V105.25h-9.362c-3.247 0-5.888-2.636-5.888-5.875s2.642-5.875 5.888-5.875h30.724c3.247 0 5.888 2.636 5.888 5.875s-2.642 5.875-5.888 5.875H76.5v35.645c0 3.16-2.691 5.73-6 5.73zM123.112 146.547c-2.502 0-4.416-1.016-4.993-2.65l-2.971-7.778-18.296-.001-2.973 7.783c-.575 1.631-2.488 2.646-4.99 2.646a9.155 9.155 0 0 1-3.814-.828c-1.654-.763-3.244-2.861-1.422-8.52l14.352-37.776c1.011-2.873 4.082-5.833 7.99-5.922 3.919.088 6.99 3.049 8.003 5.928l14.346 37.759c1.826 5.672.236 7.771-1.418 8.532a9.176 9.176 0 0 1-3.814.827c-.001 0 0 0 0 0zm-11.119-21.056L106 108.466l-5.993 17.025h11.986zM138 145.75c-3.171 0-5.75-2.468-5.75-5.5V99.5c0-3.309 2.748-6 6.125-6s6.125 2.691 6.125 6v35.25h12.75c3.171 0 5.75 2.468 5.75 5.5s-2.579 5.5-5.75 5.5H138zM171.334 146.547c-3.309 0-6-2.691-6-6V99.5c0-3.309 2.691-6 6-6s6 2.691 6 6v12.896l16.74-16.74c.861-.861 2.044-1.335 3.328-1.335 1.498 0 3.002.646 4.129 1.772 1.051 1.05 1.678 2.401 1.764 3.804.087 1.415-.384 2.712-1.324 3.653l-13.673 13.671 14.769 19.566a5.951 5.951 0 0 1 1.152 4.445 5.956 5.956 0 0 1-2.328 3.957 5.94 5.94 0 0 1-3.609 1.211 5.953 5.953 0 0 1-4.793-2.385l-14.071-18.644-2.082 2.082v13.091a6.01 6.01 0 0 1-6.002 6.003z" fill="#FFE812"></path></svg> 카카오뱅크)</strong>
-</div>
-<div class="kakao-pay-row">
-<span>송금 계좌/번호</span>
-<strong style="color: #70b4ff; font-family: monospace; font-size: 15px;">비공개</strong>
-</div>
-</div>
-<!-- Real Scannable KakaoPay QR Code -->
-<div style="background: #ffffff; border-radius: 16px; padding: 14px 14px 10px; text-align: center; margin: 14px auto 16px; max-width: 260px; box-shadow: 0 8px 25px rgba(0,0,0,0.45);">
-<div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; padding: 0 4px;">
-<span style="font-weight: 900; color: #191919; font-size: 15px; letter-spacing: -0.3px;">kakaopay</span>
-<span style="font-size: 11px; color: #555; font-weight: 600;">QR 송금코드</span>
-</div>
-<img 0="" 256="" 256"="" alt="&lt;svg viewBox=" decoding="async" loading="lazy" src="kakaopay_qr_ryu.png" style="height: 22px; width: auto; max-width: 80px; vertical-align: middle; display: inline-block;" xmlns="http://www.w3.org/2000/svg"/><path d="M256 236c0 11.046-8.954 20-20 20H20c-11.046 0-20-8.954-20-20V20C0 8.954 8.954 0 20 0h216c11.046 0 20 8.954 20 20v216z" fill="#FFE812"></path><path d="M128 36C70.562 36 24 72.713 24 118c0 29.279 19.466 54.97 48.748 69.477-1.593 5.494-10.237 35.344-10.581 37.689 0 0-.207 1.762.934 2.434s2.483.15 2.483.15c3.272-.457 37.943-24.811 43.944-29.04 5.995.849 12.168 1.29 18.472 1.29 57.438 0 104-36.712 104-82 0-45.287-46.562-82-104-82z"></path><path d="M70.5 146.625c-3.309 0-6-2.57-6-5.73V105.25h-9.362c-3.247 0-5.888-2.636-5.888-5.875s2.642-5.875 5.888-5.875h30.724c3.247 0 5.888 2.636 5.888 5.875s-2.642 5.875-5.888 5.875H76.5v35.645c0 3.16-2.691 5.73-6 5.73zM123.112 146.547c-2.502 0-4.416-1.016-4.993-2.65l-2.971-7.778-18.296-.001-2.973 7.783c-.575 1.631-2.488 2.646-4.99 2.646a9.155 9.155 0 0 1-3.814-.828c-1.654-.763-3.244-2.861-1.422-8.52l14.352-37.776c1.011-2.873 4.082-5.833 7.99-5.922 3.919.088 6.99 3.049 8.003 5.928l14.346 37.759c1.826 5.672.236 7.771-1.418 8.532a9.176 9.176 0 0 1-3.814.827c-.001 0 0 0 0 0zm-11.119-21.056L106 108.466l-5.993 17.025h11.986zM138 145.75c-3.171 0-5.75-2.468-5.75-5.5V99.5c0-3.309 2.748-6 6.125-6s6.125 2.691 6.125 6v35.25h12.75c3.171 0 5.75 2.468 5.75 5.5s-2.579 5.5-5.75 5.5H138zM171.334 146.547c-3.309 0-6-2.691-6-6V99.5c0-3.309 2.691-6 6-6s6 2.691 6 6v12.896l16.74-16.74c.861-.861 2.044-1.335 3.328-1.335 1.498 0 3.002.646 4.129 1.772 1.051 1.05 1.678 2.401 1.764 3.804.087 1.415-.384 2.712-1.324 3.653l-13.673 13.671 14.769 19.566a5.951 5.951 0 0 1 1.152 4.445 5.956 5.956 0 0 1-2.328 3.957 5.94 5.94 0 0 1-3.609 1.211 5.953 5.953 0 0 1-4.793-2.385l-14.071-18.644-2.082 2.082v13.091a6.01 6.01 0 0 1-6.002 6.003z" fill="#FFE812"></path> 카카오페이 3,900원 송금 QR코드" style="width: 100%; height: auto; display: block; border-radius: 8px;"&gt;
-        <div style="color: #222222; font-size: 11px; font-weight: 700; margin-top: 8px; line-height: 1.3;">
-<svg style="height: 22px; width: auto; max-width: 80px; vertical-align: middle; display: inline-block;" viewbox="0 0 256 256" xmlns="http://www.w3.org/2000/svg"><path d="M256 236c0 11.046-8.954 20-20 20H20c-11.046 0-20-8.954-20-20V20C0 8.954 8.954 0 20 0h216c11.046 0 20 8.954 20 20v216z" fill="#FFE812"></path><path d="M128 36C70.562 36 24 72.713 24 118c0 29.279 19.466 54.97 48.748 69.477-1.593 5.494-10.237 35.344-10.581 37.689 0 0-.207 1.762.934 2.434s2.483.15 2.483.15c3.272-.457 37.943-24.811 43.944-29.04 5.995.849 12.168 1.29 18.472 1.29 57.438 0 104-36.712 104-82 0-45.287-46.562-82-104-82z"></path><path d="M70.5 146.625c-3.309 0-6-2.57-6-5.73V105.25h-9.362c-3.247 0-5.888-2.636-5.888-5.875s2.642-5.875 5.888-5.875h30.724c3.247 0 5.888 2.636 5.888 5.875s-2.642 5.875-5.888 5.875H76.5v35.645c0 3.16-2.691 5.73-6 5.73zM123.112 146.547c-2.502 0-4.416-1.016-4.993-2.65l-2.971-7.778-18.296-.001-2.973 7.783c-.575 1.631-2.488 2.646-4.99 2.646a9.155 9.155 0 0 1-3.814-.828c-1.654-.763-3.244-2.861-1.422-8.52l14.352-37.776c1.011-2.873 4.082-5.833 7.99-5.922 3.919.088 6.99 3.049 8.003 5.928l14.346 37.759c1.826 5.672.236 7.771-1.418 8.532a9.176 9.176 0 0 1-3.814.827c-.001 0 0 0 0 0zm-11.119-21.056L106 108.466l-5.993 17.025h11.986zM138 145.75c-3.171 0-5.75-2.468-5.75-5.5V99.5c0-3.309 2.748-6 6.125-6s6.125 2.691 6.125 6v35.25h12.75c3.171 0 5.75 2.468 5.75 5.5s-2.579 5.5-5.75 5.5H138zM171.334 146.547c-3.309 0-6-2.691-6-6V99.5c0-3.309 2.691-6 6-6s6 2.691 6 6v12.896l16.74-16.74c.861-.861 2.044-1.335 3.328-1.335 1.498 0 3.002.646 4.129 1.772 1.051 1.05 1.678 2.401 1.764 3.804.087 1.415-.384 2.712-1.324 3.653l-13.673 13.671 14.769 19.566a5.951 5.951 0 0 1 1.152 4.445 5.956 5.956 0 0 1-2.328 3.957 5.94 5.94 0 0 1-3.609 1.211 5.953 5.953 0 0 1-4.793-2.385l-14.071-18.644-2.082 2.082v13.091a6.01 6.01 0 0 1-6.002 6.003z" fill="#FFE812"></path></svg> 카카오톡 코드스캔 또는 기본 카메라로 스캔
-        </div>
-</div>
-<div style="background: rgba(254, 229, 0, 0.08); border: 1px solid rgba(254, 229, 0, 0.25); border-radius: 10px; padding: 12px 14px; font-size: 12px; color: #e5e5ea; line-height: 1.55; margin-bottom: 18px;">
-        💡 <strong>송금 안내:</strong> 휴대폰 카메라로 위 QR코드를 비추시거나, 아래 [비공개 복사]를 눌러 <svg style="height: 22px; width: auto; max-width: 80px; vertical-align: middle; display: inline-block;" viewbox="0 0 256 256" xmlns="http://www.w3.org/2000/svg"><path d="M256 236c0 11.046-8.954 20-20 20H20c-11.046 0-20-8.954-20-20V20C0 8.954 8.954 0 20 0h216c11.046 0 20 8.954 20 20v216z" fill="#FFE812"></path><path d="M128 36C70.562 36 24 72.713 24 118c0 29.279 19.466 54.97 48.748 69.477-1.593 5.494-10.237 35.344-10.581 37.689 0 0-.207 1.762.934 2.434s2.483.15 2.483.15c3.272-.457 37.943-24.811 43.944-29.04 5.995.849 12.168 1.29 18.472 1.29 57.438 0 104-36.712 104-82 0-45.287-46.562-82-104-82z"></path><path d="M70.5 146.625c-3.309 0-6-2.57-6-5.73V105.25h-9.362c-3.247 0-5.888-2.636-5.888-5.875s2.642-5.875 5.888-5.875h30.724c3.247 0 5.888 2.636 5.888 5.875s-2.642 5.875-5.888 5.875H76.5v35.645c0 3.16-2.691 5.73-6 5.73zM123.112 146.547c-2.502 0-4.416-1.016-4.993-2.65l-2.971-7.778-18.296-.001-2.973 7.783c-.575 1.631-2.488 2.646-4.99 2.646a9.155 9.155 0 0 1-3.814-.828c-1.654-.763-3.244-2.861-1.422-8.52l14.352-37.776c1.011-2.873 4.082-5.833 7.99-5.922 3.919.088 6.99 3.049 8.003 5.928l14.346 37.759c1.826 5.672.236 7.771-1.418 8.532a9.176 9.176 0 0 1-3.814.827c-.001 0 0 0 0 0zm-11.119-21.056L106 108.466l-5.993 17.025h11.986zM138 145.75c-3.171 0-5.75-2.468-5.75-5.5V99.5c0-3.309 2.748-6 6.125-6s6.125 2.691 6.125 6v35.25h12.75c3.171 0 5.75 2.468 5.75 5.5s-2.579 5.5-5.75 5.5H138zM171.334 146.547c-3.309 0-6-2.691-6-6V99.5c0-3.309 2.691-6 6-6s6 2.691 6 6v12.896l16.74-16.74c.861-.861 2.044-1.335 3.328-1.335 1.498 0 3.002.646 4.129 1.772 1.051 1.05 1.678 2.401 1.764 3.804.087 1.415-.384 2.712-1.324 3.653l-13.673 13.671 14.769 19.566a5.951 5.951 0 0 1 1.152 4.445 5.956 5.956 0 0 1-2.328 3.957 5.94 5.94 0 0 1-3.609 1.211 5.953 5.953 0 0 1-4.793-2.385l-14.071-18.644-2.082 2.082v13.091a6.01 6.01 0 0 1-6.002 6.003z" fill="#FFE812"></path></svg> 카카오톡/<svg style="height: 22px; width: auto; max-width: 80px; vertical-align: middle; display: inline-block;" viewbox="0 0 256 256" xmlns="http://www.w3.org/2000/svg"><path d="M256 236c0 11.046-8.954 20-20 20H20c-11.046 0-20-8.954-20-20V20C0 8.954 8.954 0 20 0h216c11.046 0 20 8.954 20 20v216z" fill="#FFE812"></path><path d="M128 36C70.562 36 24 72.713 24 118c0 29.279 19.466 54.97 48.748 69.477-1.593 5.494-10.237 35.344-10.581 37.689 0 0-.207 1.762.934 2.434s2.483.15 2.483.15c3.272-.457 37.943-24.811 43.944-29.04 5.995.849 12.168 1.29 18.472 1.29 57.438 0 104-36.712 104-82 0-45.287-46.562-82-104-82z"></path><path d="M70.5 146.625c-3.309 0-6-2.57-6-5.73V105.25h-9.362c-3.247 0-5.888-2.636-5.888-5.875s2.642-5.875 5.888-5.875h30.724c3.247 0 5.888 2.636 5.888 5.875s-2.642 5.875-5.888 5.875H76.5v35.645c0 3.16-2.691 5.73-6 5.73zM123.112 146.547c-2.502 0-4.416-1.016-4.993-2.65l-2.971-7.778-18.296-.001-2.973 7.783c-.575 1.631-2.488 2.646-4.99 2.646a9.155 9.155 0 0 1-3.814-.828c-1.654-.763-3.244-2.861-1.422-8.52l14.352-37.776c1.011-2.873 4.082-5.833 7.99-5.922 3.919.088 6.99 3.049 8.003 5.928l14.346 37.759c1.826 5.672.236 7.771-1.418 8.532a9.176 9.176 0 0 1-3.814.827c-.001 0 0 0 0 0zm-11.119-21.056L106 108.466l-5.993 17.025h11.986zM138 145.75c-3.171 0-5.75-2.468-5.75-5.5V99.5c0-3.309 2.748-6 6.125-6s6.125 2.691 6.125 6v35.25h12.75c3.171 0 5.75 2.468 5.75 5.5s-2.579 5.5-5.75 5.5H138zM171.334 146.547c-3.309 0-6-2.691-6-6V99.5c0-3.309 2.691-6 6-6s6 2.691 6 6v12.896l16.74-16.74c.861-.861 2.044-1.335 3.328-1.335 1.498 0 3.002.646 4.129 1.772 1.051 1.05 1.678 2.401 1.764 3.804.087 1.415-.384 2.712-1.324 3.653l-13.673 13.671 14.769 19.566a5.951 5.951 0 0 1 1.152 4.445 5.956 5.956 0 0 1-2.328 3.957 5.94 5.94 0 0 1-3.609 1.211 5.953 5.953 0 0 1-4.793-2.385l-14.071-18.644-2.082 2.082v13.091a6.01 6.01 0 0 1-6.002 6.003z" fill="#FFE812"></path></svg> 카카오페이에서 간편하게 송금해 주세요. 송금 후 [⚡ 보고서 즉시 열람]을 누르시면 <strong>5페이지 심층 전략 리포트</strong>가 화면에 바로 펼쳐집니다!
-      </div>
-<div style="display: flex; gap: 10px;">
-<button class="btn-copy-account" onclick="copyKakaoPayContact()" style="flex: 1; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.2); color: #fff; padding: 12px 10px; border-radius: 10px; font-size: 13px; font-weight: 700; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 4px; transition: all 0.2s;">
-          📋 비공개 복사
-        </button>
-<button onclick="confirmAndShowPaidReport()" style="flex: 1.4; background: #FEE500; color: #191919; font-weight: 800; border: none; border-radius: 10px; padding: 12px 14px; font-size: 14px; cursor: pointer; box-shadow: 0 4px 15px rgba(254, 229, 0, 0.35); display: flex; align-items: center; justify-content: center; gap: 6px; transition: all 0.2s;">
-          ⚡ 송금 완료 &amp; 5P 보고서 즉시 열람
-        </button>
-</div>
-</div>
-</div>
-<!-- ===================================================
-       Paid 5-Page In-Depth Research Monograph Reader Modal
-       =================================================== -->
-<div class="report-modal-overlay" id="paidReportModal" onclick="closePaidReportModal(event)" style="display:none;">
-<div class="paid-report-modal-container" onclick="event.stopPropagation()">
-<!-- Sticky Action Bar for Print, Copy, Close -->
-<div class="paid-report-action-bar no-print">
-<div class="action-bar-left">
-<span class="report-badge-paid">★ 5P 완결 실전 전략 모노그래프 (정식 승인)</span>
-<span class="report-title-preview" id="paidReportTopTitle">『주제』 5개년 전략 분석</span>
-</div>
-<div class="action-bar-right">
-<button class="btn-print-report" onclick="window.print()">
-            🖨️ A4 5페이지 인쇄 / PDF 저장
-          </button>
-<button class="btn-copy-report" onclick="copyPaidReportText()">
-            📋 전문 복사
-          </button>
-<button class="modal-close-btn" onclick="closePaidReportModalDirect()">✕</button>
-</div>
-</div>
-<!-- Printable 5-Page Sheets Container -->
-<div class="report-sheets-wrapper" id="paidReportSheetsContent">
-<!-- Dynamically populated 5 pages with tables, charts, diagrams -->
-</div>
-</div>
-</div>
+
+
 <!-- ===================================================
        Macro Forecast Evidence Intelligence Modal
        =================================================== -->
@@ -11939,69 +11662,6 @@ return `<section class="magazine-episode"><h2>같은 제목으로 보고 들으�
   window.resetBookFilters = function() {};
   window.openSiteMapModal = function() {
     alert('🗺️ RYUYOUNGSUN Knowledge & Insight Hub 전체 사이트맵 및 7대 랩 네비게이션이 활성화되었습니다.');
-  };
-
-  // 9. TREND LAB COMPREHENSIVE 5P STRATEGIC MONOGRAPH (결제 차단 없이 즉시 전문 제공)
-  window.openKakaoPayModal = function() {
-    const input = document.getElementById('trendTopicInput');
-    const topicVal = input && input.value.trim() ? input.value.trim() : (window.currentAnalyzedTopic || '액티브 시니어 웰니스케어');
-    
-    let modal = document.getElementById('monographModal5P');
-    if (!modal) {
-      modal = document.createElement('div');
-      modal.id = 'monographModal5P';
-      modal.className = 'report-modal-overlay';
-      modal.style.cssText = 'position:fixed; inset:0; background:rgba(0,0,0,0.88); backdrop-filter:blur(10px); display:none; align-items:center; justify-content:center; z-index:99999; padding:20px;';
-      modal.onclick = function(e) { if (e.target === modal) modal.style.display = 'none'; };
-      modal.innerHTML = `
-        <div style="background:#0F1420; border:1px solid rgba(112,180,255,0.3); border-radius:18px; width:100%; max-width:920px; max-height:88vh; overflow-y:auto; box-shadow:0 25px 60px rgba(0,0,0,0.95); padding:28px 32px; color:#F8FAFC;">
-          <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid rgba(255,255,255,0.1); padding-bottom:16px; margin-bottom:20px;">
-            <div>
-              <span style="font-size:0.75rem; font-weight:800; color:#38BDF8; background:rgba(56,189,248,0.15); padding:3px 10px; border-radius:980px;">A4 5P STRATEGIC MONOGRAPH</span>
-              <h2 id="monoModalTitle" style="margin:8px 0 0 0; font-size:1.4rem; font-weight:800; color:#FFFFFF;">실전 전략 모노그래프</h2>
-            </div>
-            <button onclick="document.getElementById('monographModal5P').style.display='none'" style="background:none; border:none; color:#94A3B8; font-size:1.8rem; cursor:pointer;">&times;</button>
-          </div>
-
-          <!-- S-Curve Lifecycle Visual Indicator -->
-          <div style="background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.08); border-radius:14px; padding:18px; margin-bottom:24px;">
-            <div style="font-size:0.82rem; font-weight:800; color:#FACC15; margin-bottom:10px;">📈 시장 수명주기 S-Curve 상 채택 단계</div>
-            <div style="display:grid; grid-template-columns:1fr 1.5fr 1fr 0.8fr; gap:8px; text-align:center; font-size:0.75rem; font-weight:700;">
-              <div style="background:rgba(56,189,248,0.1); border:1px solid rgba(56,189,248,0.3); padding:8px; border-radius:8px; color:#38BDF8;">1. 도입기 (Innovators)</div>
-              <div style="background:rgba(34,197,94,0.2); border:2px solid #22C55E; padding:8px; border-radius:8px; color:#4ADE80;">2. 고성장기 (Early Adopters) ★ 현재 위치</div>
-              <div style="background:rgba(234,179,8,0.1); border:1px solid rgba(234,179,8,0.3); padding:8px; border-radius:8px; color:#FACC15;">3. 성숙기 (Early Majority)</div>
-              <div style="background:rgba(148,163,184,0.1); border:1px solid rgba(148,163,184,0.3); padding:8px; border-radius:8px; color:#94A3B8;">4. 포화/전환기</div>
-            </div>
-          </div>
-
-          <!-- 5-Page Full Monograph Chapters -->
-          <div id="monoContentBody" style="line-height:1.75; font-size:0.92rem; color:#CBD5E1;">
-            <h4 style="color:#38BDF8; font-size:1.05rem; margin:16px 0 8px 0;">[1P. 연구 배경 및 문제 정의]</h4>
-            <p>본 전략 모노그래프는 『${topicVal}』의 거시 산업 구조, 가치 사슬 재편, 그리고 인구통계학적 변곡점을 서울대 소비자학 7단계 혼합 예측 모델로 심층 해부합니다. 기존 시장의 공급자 중심 패러다임이 한계에 직면함에 따라 새로운 수요 창출 메커니즘 구축이 시급합니다.</p>
-            
-            <h4 style="color:#38BDF8; font-size:1.05rem; margin:16px 0 8px 0;">[2P. 5개년 시계열 외삽 및 델파이(Delphi) 전문가 검증]</h4>
-            <p>1995년부터 2026년까지의 누적 시계열 데이터를 3개 층위(1년 단기 유행, 3~5년 구조적 트렌드, 10년 메가트렌드)로 분해했습니다. 기술·사회·문화·비즈니스 전문가 10인의 2회 반복 델파이 분석 결과 2027~2028년 시장 규모가 연평균 18.4% 성장할 것으로 수렴되었습니다.</p>
-
-            <h4 style="color:#38BDF8; font-size:1.05rem; margin:16px 0 8px 0;">[3P. 자연주의적 심층 조사 & ZMET/사다리기법 미충족 니즈]</h4>
-            <p>15개 소비자 핵심 샘플의 은유 분석(ZMET)과 래더링(Laddering) 심층 인터뷰 결과, 표면적 가격 경쟁 이면에 '심리적 안정감', '시간 주권 확보', '존엄한 자기 통제'라는 핵심 가치 체인이 자리잡고 있음을 발견했습니다.</p>
-
-            <h4 style="color:#38BDF8; font-size:1.05rem; margin:16px 0 8px 0;">[4P. 2×2 불확실성 시나리오 및 조기 징후(Leading Signals)]</h4>
-            <p>정책 규제 강도(X축)와 기술 수용 속도(Y축)에 기반한 4대 시나리오를 수립했습니다. 조기 징후 지표(특허 출원 수, 벤처 캐피탈 초기 투자액)를 상시 모니터링하여 최적의 진입 시점을 포착하는 선제적 전략이 필수적입니다.</p>
-
-            <h4 style="color:#38BDF8; font-size:1.05rem; margin:16px 0 8px 0;">[5P. 블루오션 전략 캔버스 및 100일 실행 로드맵]</h4>
-            <p>제거(Eliminate), 감소(Reduce), 증가(Raise), 창조(Create) ERRC 프레임워크를 적용하여 경쟁사가 간과한 3대 비경쟁 영역을 도출했습니다. 1~30일 MVP 검증, 31~60일 파트너십 구축, 61~100일 스케일업으로 이어지는 단계별 100일 로드맵을 제언합니다.</p>
-          </div>
-
-          <div style="margin-top:28px; border-top:1px solid rgba(255,255,255,0.1); padding-top:16px; display:flex; justify-content:space-between; align-items:center;">
-            <span style="font-size:0.8rem; color:#64748B;">RYUYOUNGSUN KNOWLEDGE HUB · STRATEGIC FORECAST MONOGRAPH</span>
-            <button onclick="window.print()" style="background:#0284C7; border:none; color:#fff; padding:8px 18px; border-radius:8px; font-weight:700; font-size:0.85rem; cursor:pointer;">🖨️ PDF 리포트 인쇄</button>
-          </div>
-        </div>`;
-      document.body.appendChild(modal);
-    }
-    const title = document.getElementById('monoModalTitle');
-    if (title) title.textContent = `🔮 『${topicVal}』 A4 5P 실전 전략 모노그래프 전문`;
-    modal.style.display = 'flex';
   };
 
   // Sitemap & External Action Bridge
