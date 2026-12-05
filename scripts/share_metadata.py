@@ -23,7 +23,7 @@ failed=[]
 for p in ROOT.rglob('*.html'):
  if any(x.startswith('.') for x in p.relative_to(ROOT).parts) or 'preview' in p.name:continue
  s=p.read_text();d=Page();d.feed(s);rel=p.relative_to(ROOT).as_posix()
- defaults={'og:type':'website' if rel in ['index.html','pay.html'] else 'article','og:site_name':'데일리샷 매크로 리서치','og:locale':'ko_KR','og:title':d.title.split(' | 데일리샷')[0] or '데일리샷 매크로 리서치','og:description':d.meta.get('description') or '데일리샷 매크로 리서치의 기사와 보고서를 읽고 관련 방송으로 들어 보세요.','og:url':BASE+('' if rel=='index.html' else rel),'og:image':'https://lh3.googleusercontent.com/d/1shysoUyFGMLxXgbL416TNzzn9D-GIxwF','og:image:type':'image/png','og:image:width':'1200','og:image:height':'630'}
+ defaults={'og:type':'website' if rel in ['index.html'] else 'article','og:site_name':'데일리샷 매크로 리서치','og:locale':'ko_KR','og:title':d.title.split(' | 데일리샷')[0] or '데일리샷 매크로 리서치','og:description':d.meta.get('description') or '데일리샷 매크로 리서치의 기사와 보고서를 읽고 관련 방송으로 들어 보세요.','og:url':BASE+('' if rel=='index.html' else rel),'og:image':'https://lh3.googleusercontent.com/d/1shysoUyFGMLxXgbL416TNzzn9D-GIxwF','og:image:type':'image/png','og:image:width':'1200','og:image:height':'630'}
  defaults.update({'twitter:card':'summary_large_image','twitter:title':d.meta.get('og:title') or defaults['og:title'],'twitter:description':d.meta.get('og:description') or defaults['og:description'],'twitter:image':d.meta.get('og:image') or defaults['og:image']})
  missing={k:v for k,v in defaults.items() if not d.meta.get(k)}
  if args.apply and missing:
