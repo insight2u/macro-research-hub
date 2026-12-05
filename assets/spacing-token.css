@@ -1,0 +1,13 @@
+/* Shared vertical spacing token for article and report pages. Edit values here only. */
+:root{--ds-line-height:2.05;--ds-para-gap:1.35em;--ds-h2-top:2.4em;--ds-h2-bottom:0.9em;--ds-h3-top:1.9em;--ds-list-gap:0.7em;--ds-cell-pad:14px 16px;--ds-block-gap:1.8em}
+body.compact-reading,body:has(main){line-height:var(--ds-line-height)}
+main p,main li,main blockquote,main dd{line-height:var(--ds-line-height)}
+main p{margin-top:0;margin-bottom:var(--ds-para-gap)}
+main h1{line-height:1.45;margin-bottom:0.9em}
+main h2{margin-top:var(--ds-h2-top);margin-bottom:var(--ds-h2-bottom);line-height:1.5}
+main h3{margin-top:var(--ds-h3-top);margin-bottom:0.7em;line-height:1.5}
+main ul,main ol{margin-top:0;margin-bottom:var(--ds-block-gap)}
+main li{margin-bottom:var(--ds-list-gap)}
+main table{margin-top:var(--ds-block-gap);margin-bottom:var(--ds-block-gap);border-spacing:0}
+main th,main td{padding:var(--ds-cell-pad);line-height:1.8}
+main aside,main figure,main .notice,main .scope,main .facts{margin-top:var(--ds-block-gap);margin-bottom:var(--ds-block-gap)}
