@@ -1,6 +1,8 @@
 import re,html,json,sys
 E=lambda s:html.escape(s,quote=True)
-DATE='2026.12.05'
+import os
+DATE=os.environ.get('DAILY_DATE','2026.12.06')
+ISO=DATE.replace('.','-')
 def page(a,tpl_html):
     fn=a['slug']+'-ko.html'
     head=tpl_html[:tpl_html.index('<body')]
@@ -8,7 +10,7 @@ def page(a,tpl_html):
     for pat in [r'(<meta name="description" content=")[^"]*',r'(<meta property="og:description" content=")[^"]*']:
         head=re.sub(pat,lambda m:m.group(1)+E(a['lead']),head)
     head=re.sub(r'(<meta property="og:title" content=")[^"]*',lambda m:m.group(1)+E(a['title']),head)
-    head=re.sub(r'(article:published_time" content=")[^"]*',r'\g<1>2026-12-05T07:00:00+09:00',head)
+    head=re.sub(r'(article:published_time" content=")[^"]*',r'\g<1>'+ISO+'T07:00:00+09:00',head)
     head=re.sub(r'(<meta property="og:url" content=")[^"]*',lambda m:m.group(1)+'https://insight2u.github.io/macro-research-hub/'+fn,head)
     B=[]
     for kind,val in a['body']:
@@ -32,7 +34,7 @@ def clone_entry(text,tpl_id,new):
         i+=1
     o=json.loads(text[a:i+1]); return a,o
 def entry(o,a,fn):
-    o.update(id='report-'+a['slug'],title=a['title'],subtitle=a['lead'],summary=a['lead'],date=DATE,tag='2026.12.05 발행',filename=fn,read_time=a.get('read','5분'),full_markdown='# '+a['title']+'\n\n'+a['lead'],publication_urls={'ko':fn},category=a['category'],field=a['category'])
+    o.update(id='report-'+a['slug'],title=a['title'],subtitle=a['lead'],summary=a['lead'],date=DATE,tag=DATE+' 발행',filename=fn,read_time=a.get('read','5분'),full_markdown='# '+a['title']+'\n\n'+a['lead'],publication_urls={'ko':fn},category=a['category'],field=a['category'])
     return o
 def run(arts):
     for a in arts:
