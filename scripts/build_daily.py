@@ -47,5 +47,5 @@ def run(arts):
         raw=open('assets/data/section-catalog.json',encoding='utf-8').read(); c=json.loads(raw)
         if not any(r['id']==rid for r in c['rows']):
             t=[r for r in c['rows'] if r['id']==tid][0]; o=entry(dict(t),a,fn); c['rows'].append(o)
-            open('assets/data/section-catalog.json','w',encoding='utf-8').write(json.dumps(c,ensure_ascii=False,indent=2)+('\n' if raw.endswith('\n') else ''))
+            open('assets/data/section-catalog.json','w',encoding='utf-8').write(json.dumps(c,ensure_ascii=False,indent=None)+('\n' if raw.endswith('\n') else ''))
         print('built',fn)

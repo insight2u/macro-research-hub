@@ -62,6 +62,13 @@
    "href": "2026-12-05-ai-datacenter-gridcode-colocation-tax-forum-ko.html"
   }
  },
+ "report-2026-12-05-industry-supercar-market-end-claim-check": {
+  "ko": {
+   "title": "'슈퍼카 시장 끝물, 길어야 5년'이라는 말을 숫자로 확인했다: 국내 등록은 브랜드별로 갈렸다",
+   "summary": "국내 초고가 4개 브랜드(롤스로이스·벤틀리·람보르기니·페라리)의 2026년 1~11월 신규 등록은 1,266대로 1년 전보다 5.7% 늘었다. 같은 기간 수입 승용차 전체는 23.4% 늘었다. 람보르기니는 490대(+25.3%), 페라리는 235대(-27.0%)로 방향이 갈렸다.",
+   "href": "2026-12-05-industry-supercar-market-end-claim-check-ko.html"
+  }
+ },
  "report-2026-12-05-cpi-nov-2-7pct-fresh-food-down-beef-up": {
   "ko": {
    "title": "11월 소비자물가 2.7%: 채소는 내리고 소고기·고등어·갈치는 올랐다",
