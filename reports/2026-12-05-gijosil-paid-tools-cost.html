@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>[기조실] 유료 도구 비용 정리 (2026-12-05)</title>
+<style>
+  :root { --ink:#1a1a1a; --line:#d8d8d8; --accent:#8a1c1c; --bg:#fbfaf7; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font-family:"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+         line-height:1.6; }
+  .page { max-width:860px; margin:0 auto; padding:32px 18px 56px; }
+  header { border-bottom:3px double var(--ink); padding-bottom:14px; margin-bottom:22px; }
+  .kicker { font-size:13px; letter-spacing:2px; color:var(--accent); font-weight:700; }
+  h1 { font-size:24px; margin:6px 0 4px; }
+  .meta { font-size:13px; color:#666; }
+  table { width:100%; border-collapse:collapse; font-size:14.5px; background:#fff; }
+  th, td { border:1px solid var(--line); padding:10px 12px; vertical-align:top; text-align:left; }
+  th { background:#f1efe9; font-size:13.5px; }
+  td.cat { width:130px; font-weight:700; background:#faf9f5; }
+  td.link { width:120px; word-break:break-all; font-size:13px; }
+  a { color:#1a4f8a; text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  ul { margin:0; padding-left:18px; }
+  li { margin:2px 0; }
+  .section-row td { background:#f6f4ee; font-weight:700; font-size:13.5px; color:var(--accent); }
+  .note { margin-top:18px; font-size:12.5px; color:#777; }
+  footer { margin-top:26px; font-size:12.5px; color:#777; border-top:1px solid var(--line); padding-top:12px; }
+  @media (max-width:600px){ td.cat{white-space:normal;} h1{font-size:20px;} }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <div class="kicker">비용 검토</div>
+    <h1>[기조실] 유료 도구 비용 정리</h1>
+    <div class="meta">검토일: 2026-12-05 · 가격은 각사 공식 페이지 확인 기준</div>
+  </header>
+
+  <table>
+    <thead>
+      <tr><th style="width:130px">구분</th><th>내용</th><th style="width:120px">링크</th></tr>
+    </thead>
+    <tbody>
+      <tr class="section-row"><td colspan="3">1. 문자·카카오톡 발송 API — 다이렉트센드</td></tr>
+      <tr>
+        <td class="cat">비용</td>
+        <td>건당 과금(단일 요금제, 선불 충전)
+          <ul>
+            <li>SMS 단문 <strong>9.5원</strong> / 장문 <strong>27원</strong> / 포토 <strong>85원</strong></li>
+            <li>카카오 알림톡 <strong>7.5원</strong> / 브랜드메시지 <strong>22원</strong></li>
+            <li>메일 <strong>0.5원</strong> · API 연동 무료 · 가입 적립금 1,000원</li>
+          </ul>
+        </td>
+        <td class="link"><a href="https://directsend.co.kr">공식 사이트</a></td>
+      </tr>
+      <tr>
+        <td class="cat">열리는 것</td>
+        <td>지정한 사람에게 문자·카카오 알림톡을 바로 발송 — 보고서 링크 전달, 일정 알림, 발행 완료 통지 자동화</td>
+        <td class="link">—</td>
+      </tr>
+      <tr>
+        <td class="cat">연결에 필요한 것</td>
+        <td>보유 중인 다이렉트센드 계정(elimnet01)에 선불 충전 + 발신번호 사전등록(번호 인증) + 알림톡은 카카오 비즈채널 개설 필요</td>
+        <td class="link">—</td>
+      </tr>
+
+      <tr class="section-row"><td colspan="3">2. 성우급 음성 — ElevenLabs (방송 내레이션)</td></tr>
+      <tr>
+        <td class="cat">비용</td>
+        <td>월 구독(달러, 원화는 환율 US$1=1,320원 기준 근사치)
+          <ul>
+            <li>Free <strong>$0</strong> — 월 1만 크레딧 (시험용)</li>
+            <li>Starter <strong>$6/월</strong> (첫 달 $1) ≈ 8천원</li>
+            <li>Creator <strong>$22/월</strong> (첫 달 $11, 연간 결제 시 $18.33/월) ≈ 2.9만원 — 방송 11편 규모에 적합</li>
+            <li>Pro <strong>$99/월</strong> ≈ 13만원 · Scale <strong>$299/월</strong> ≈ 39만원</li>
+          </ul>
+        </td>
+        <td class="link"><a href="https://elevenlabs.io/pricing">공식 가격</a></td>
+      </tr>
+      <tr>
+        <td class="cat">열리는 것</td>
+        <td>방송 11편과 트레일러 내레이션을 성우급 한국어·다국어 음성으로 제작 — 청취 품질 상승</td>
+        <td class="link">—</td>
+      </tr>
+      <tr>
+        <td class="cat">연결에 필요한 것</td>
+        <td>해외결제 카드 등록 + API 키 발급 (Free로 먼저 시험 가능)</td>
+        <td class="link">—</td>
+      </tr>
+
+      <tr class="section-row"><td colspan="3">3. 교차 검증 — ChatGPT</td></tr>
+      <tr>
+        <td class="cat">비용</td>
+        <td>월 구독(달러, 원화 근사치)
+          <ul>
+            <li>Plus <strong>$20/월</strong> ≈ 2.6만원 — 교차 검증 용도에 적합</li>
+            <li>Pro <strong>$200/월</strong> ≈ 26만원 · Business <strong>$25/인·월</strong></li>
+            <li>API는 사용량 별도 과금</li>
+          </ul>
+        </td>
+        <td class="link"><a href="https://openai.com/chatgpt/pricing/">공식 가격</a></td>
+      </tr>
+      <tr>
+        <td class="cat">열리는 것</td>
+        <td>기사·보고서를 제2의 모델이 교차 검증 — 오류·누락 검출, 팩트체크 보강</td>
+        <td class="link">—</td>
+      </tr>
+      <tr>
+        <td class="cat">연결에 필요한 것</td>
+        <td>해외결제 카드 등록 (API 사용 시 크레딧 충전)</td>
+        <td class="link">—</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="note">
+    확인 기준: 다이렉트센드·ElevenLabs는 2026-12-05 공식 사이트에서 직접 확인. ChatGPT 금액은 OpenAI 공식 가격·도움말 페이지 인용 기준(달러 표시, 지역·세금에 따라 다를 수 있음). 원화 환산은 US$1=1,320원(2026-12-05) 기준 근사치로 환율에 따라 변동됩니다.
+  </div>
+
+  <footer>
+    Macro Research Hub · 기조실 비용 검토 · 2026-12-05
+  </footer>
+</div>
+</body>
+</html>
