@@ -62,7 +62,7 @@ add("오늘의 경제 체온계","Today's Economy Thermometer","今日经济体�
 add("오늘의 멀미 지수","Today's Economy Thermometer","今日经济体温计","今日の経済体温計","Termómetro económico de hoy","Экономический термометр дня","مقياس حرارة الاقتصاد اليوم","Kipima joto cha uchumi cha leo")
 add("공장장 보고 드립니다","Factory Manager's Report","厂长报告","工場長の報告","Informe del jefe de fábrica","Доклад директора завода","تقرير مدير المصنع","Ripoti ya meneja wa kiwanda")
 add("불 안 꺼지는 공장","Factory Manager's Report","厂长报告","工場長の報告","Informe del jefe de fábrica","Доклад директора завода","تقرير مدير المصنع","Ripoti ya meneja wa kiwanda")
-add("회장님의 도박판","The Chairman's Gambling Table","会长的赌桌","会長の賭け場","La mesa de apuestas del presidente","Игорный стол председателя","طاولة قمار الرئيس","Meza ya kamari ya mwenyekiti")
+add("재벌집의 도박판","The Chaebol's Gambling Table","财阀之家的赌局","財閥一家の賭け場","La apuesta del chaebol","Ставка семьи чеболь","رهان عائلة التشيبول","Dau la familia ya chaebol")
 add("트렌드人CheckCard","Trend人CheckCard","趋势人CheckCard","トレンド人CheckCard","Tendencia人CheckCard","Тренд人CheckCard","اتجاه人CheckCard","Trendi人CheckCard")
 add("글로벌이코노믹뉴스(국제경제)","Global Economic News (International Economy)","全球经济新闻(国际经济)","グローバル経済ニュース(国際経済)","Noticias económicas globales (Economía internacional)","Глобальные экономические новости (Международная экономика)","أخبار الاقتصاد العالمي (الاقتصاد الدولي)","Habari za uchumi wa dunia (Uchumi wa kimataifa)")
 add("라이프人정글(사회)","Life人Jungle (Society)","生活人丛林(社会)","ライフ人ジャングル(社会)","Vida人Jungla (Sociedad)","Жизнь人Джунгли (Общество)","حياة人الغابة (المجتمع)","Maisha人Msitu (Jamii)")

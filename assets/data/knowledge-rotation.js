@@ -424,7 +424,7 @@
     "graphicHtml": "<img referrerpolicy=\"no-referrer\" src=\"https://lh3.googleusercontent.com/d/13IUEp99DZFs0Ftp0NsiLcY9QDBLgSp3m\" alt=\"기사 관련 이미지\" style=\"width:100%;max-height:260px;object-fit:contain\">"
   },
   {
-    "tagMain": "11/29 · 회장님의 도박판",
+    "tagMain": "11/29 · 재벌집의 도박판",
     "tagSub": "DailyShot · 2026.11.29",
     "headline": "127억 과징금에 제동, 하도급 위반이 없었다는 뜻은 아니다",
     "subheadline": "HD 현대중공업 사건에서 대법원이 다시 물은 것은 감경률이 아니라 제재의 균형이었다.",
@@ -603,7 +603,7 @@
   "graphicHtml": ""
  },
  {
-  "tagMain": "11/24 · 회장님의 도박판",
+  "tagMain": "11/24 · 재벌집의 도박판",
   "tagSub": "데일리샷 매크로 리서치 · 사건·자료 기준일은 본문 표기",
   "headline": "발표된 투자와 집행된 현금 사이, KAI 1.5조원의 시간표",
   "subheadline": "",
@@ -807,7 +807,7 @@
   "graphicHtml": ""
  },
  {
-  "tagMain": "11/23 · 회장님의 도박판",
+  "tagMain": "11/23 · 재벌집의 도박판",
   "tagSub": "데일리샷 매크로 리서치 · 사건·자료 기준일은 본문 표기",
   "headline": "볼트업 지분 510억원, 충전 사업의 소유와 성과는 다른 질문이다",
   "subheadline": "기업·인수계약",
@@ -1011,7 +1011,7 @@
   "graphicHtml": "<figure><img loading=\"lazy\" decoding=\"async\" src=\"images/nov22-02-3d.jpg\" alt=\"자체 제작 편집 도식. 본문에서 조건과 출처를 확인하세요.\" style=\"width:100%;max-height:420px;object-fit:contain\"><figcaption>편집 도식 · 실제 현장 사진 아님</figcaption></figure>"
  },
  {
-  "tagMain": "11/22 · 회장님의 도박판",
+  "tagMain": "11/22 · 재벌집의 도박판",
   "tagSub": "데일리샷 매크로 리서치 · 사건·자료 기준일은 본문 표기",
   "headline": "보고서는 빨라졌는데 결정은 왜 느려졌나",
   "subheadline": "기업",
@@ -1181,7 +1181,7 @@
   "graphicHtml": "<figure><img loading=\"lazy\" decoding=\"async\" src=\"images/nov21-02-3d.jpg\" alt=\"기사의 내용을 표현한 3D 삽화. 조건과 출처는 본문 참조.\" style=\"width:100%;max-height:420px;object-fit:contain\"><figcaption>기사의 내용을 표현한 3D 삽화 · 실제 현장 사진 아님</figcaption></figure>"
  },
  {
-  "tagMain": "11/21 · 회장님의 도박판",
+  "tagMain": "11/21 · 재벌집의 도박판",
   "tagSub": "사건·자료 기준일은 본문 표기",
   "headline": "토스의 일본 증권사 인수, 발표와 영업 성공 사이의 긴 거리",
   "subheadline": "기업",
@@ -1351,7 +1351,7 @@
   "graphicHtml": "<figure><img loading=\"lazy\" decoding=\"async\" src=\"images/nov20-02-3d.jpg\" alt=\"기사의 내용을 표현한 3D 삽화. 실제 사건·제품·인물 사진이 아닙니다.\" style=\"width:100%;max-height:420px;object-fit:contain\"><figcaption>기사의 내용을 표현한 3D 삽화 · 실제 현장 사진 아님</figcaption></figure>"
  },
  {
-  "tagMain": "11/20 · 회장님의 도박판",
+  "tagMain": "11/20 · 재벌집의 도박판",
   "tagSub": "사건·자료 기준일은 본문 표기",
   "headline": "가격을 안 올렸는데 왜 묻나, 시장지배력 규율의 새 질문",
   "subheadline": "기업",
@@ -1521,7 +1521,7 @@
   "graphicHtml": "<figure><img loading=\"lazy\" decoding=\"async\" src=\"images/2026-11-19-industry-reference.jpg\" alt=\"[1] BIS 보도자료,2026-11-16.본문 직접 재확인.\" style=\"width:100%;max-height:420px;object-fit:contain\"><figcaption>[1] BIS 보도자료,2026-11-16.본문 직접 재확인. · 사진 출처·이용조건은 기사 전문에 표기</figcaption></figure>"
  },
  {
-  "tagMain": "11/19 · 회장님의 도박판",
+  "tagMain": "11/19 · 재벌집의 도박판",
   "tagSub": "사건·자료 기준일은 본문 표기",
   "headline": "의무공개매수, 50과 75 사이에 가려진 주주의 출구",
   "subheadline": "기업",
@@ -1739,7 +1739,7 @@
   "reportId": "report-2026-11-18-05-wages-and-productivity"
  },
  {
-  "tagMain": "11/18 · 회장님의 도박판",
+  "tagMain": "11/18 · 재벌집의 도박판",
   "tagSub": "사건·자료 기준일은 본문 표기",
   "headline": "롯데의 새 조직도, 권한보다 성과표를 보자",
   "subheadline": "장부가 열렸습니다",
@@ -1858,7 +1858,7 @@
   "reportId": "report-2026-11-17-02-dram-lawsuit-revised"
  },
  {
-  "tagMain": "11/17 수정판 · 회장님의 도박판",
+  "tagMain": "11/17 수정판 · 재벌집의 도박판",
   "tagSub": "출처·기준일 명시",
   "headline": "공장 가동률은 내리고 평균 판매가는 오를 수 있다",
   "subheadline": "장부가 열렸습니다",
