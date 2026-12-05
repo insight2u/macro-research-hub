@@ -40,3 +40,9 @@ _s=open(_p,encoding='utf-8').read()
 _s=_re.sub(r'(<meta[^>]*name="twitter:description"[^>]*content=")[^"]*',lambda m:m.group(1)+_d,_s,count=1)
 _s=_re.sub(r'(<meta[^>]*name="twitter:title"[^>]*content=")[^"]*',lambda m:m.group(1)+_t,_s,count=1)
 open(_p,'w',encoding='utf-8').write(_s)
+
+_p2=SLUG+'-ko.html'
+_s=open(_p2,encoding='utf-8').read()
+_s=_re.sub(r'(<meta[^>]*name="twitter:description"[^>]*content=")[^"]*',lambda m:m.group(1)+_d,_s,count=1)
+_s=_re.sub(r'(<meta[^>]*name="twitter:title"[^>]*content=")[^"]*',lambda m:m.group(1)+_t,_s,count=1)
+open(_p2,'w',encoding='utf-8').write(_s)
