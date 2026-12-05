@@ -544,7 +544,7 @@
     "graphicHtml": "<img referrerpolicy=\"no-referrer\" src=\"https://lh3.googleusercontent.com/d/1Px1wZZ4Y38NaNqkyYOnHGK3DQ7Esbfof\" alt=\"기사 관련 이미지\" style=\"width:100%;max-height:260px;object-fit:contain\">"
   },
   {
-    "tagMain": "11/29 · 초합금의 변신은 무죄 / 드래곤볼을 삼킨 요술공주 (망가 특촬물)",
+    "tagMain": "11/29 · 초합금의 변신은 무죄 / 드래곤볼을 삼킨 요술공주 (망가/특촬)",
     "tagSub": "DailyShot · 2026.11.29",
     "headline": "신 아스카를 앞에 세운 ZERO, 강탈된 프리덤이 묻는 것",
     "subheadline": "11월 28일 공개된 공식 발표에서 확인한 주인공·기체·음악. 일본과 영어권 안내의 개봉 시점은 분리해 읽는다.",
