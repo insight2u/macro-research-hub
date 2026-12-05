@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-05",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-05T08:58:24+09:00",
+  "updated_at": "2026-12-05T11:12:46+09:00",
   "targets": {
-    "article_topics": 42,
-    "article_topics_published": 42,
-    "article_pages_published": 18
+    "article_topics": 43,
+    "article_topics_published": 43,
+    "article_pages_published": 19
   },
   "items": [
     {
@@ -479,9 +479,19 @@
       "language": "ko",
       "status": "published",
       "modified_at": "2026-12-05T08:58:24+09:00"
+    },
+    {
+      "id": "2026-12-05-hanjunho-claims-ledger",
+      "date": "2026-12-05",
+      "url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-05-hanjunho-claims-ledger.html",
+      "published_at": "2026-12-05T11:12:46+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-05T11:12:46+09:00"
     }
   ],
-  "last_content_modified_at": "2026-12-05T08:58:24+09:00",
+  "last_content_modified_at": "2026-12-05T11:12:46+09:00",
   "cartoon": {
     "date": "2026-11-30",
     "url": "https://insight2u.github.io/macro-research-hub/journal-monday/cartoons.html#toon-20261130",
@@ -491,8 +501,8 @@
   },
   "manifest_policy": "Rebuilt from published HTML and content commit times before every checked push; revisions do not count as new articles.",
   "indexed_totals": {
-    "article_topics": 42,
-    "article_pages": 18,
+    "article_topics": 43,
+    "article_pages": 19,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
   "revision_history": [
