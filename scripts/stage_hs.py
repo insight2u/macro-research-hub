@@ -35,3 +35,8 @@ _s=_re.sub(r'(<meta content=")[^"]*("[^>]*property="og:description")',lambda m:m
 _s=_re.sub(r'(<meta[^>]*property="og:description"[^>]*content=")[^"]*',lambda m:m.group(1)+_d,_s,count=1)
 _s=_re.sub(r'(<meta[^>]*property="og:url"[^>]*content=")[^"]*',lambda m:m.group(1)+'https://insight2u.github.io/macro-research-hub/journal-monday/'+SLUG+'.html',_s,count=1)
 open(_p,'w',encoding='utf-8').write(_s)
+
+_s=open(_p,encoding='utf-8').read()
+_s=_re.sub(r'(<meta[^>]*name="twitter:description"[^>]*content=")[^"]*',lambda m:m.group(1)+_d,_s,count=1)
+_s=_re.sub(r'(<meta[^>]*name="twitter:title"[^>]*content=")[^"]*',lambda m:m.group(1)+_t,_s,count=1)
+open(_p,'w',encoding='utf-8').write(_s)
