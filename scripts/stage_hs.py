@@ -21,3 +21,17 @@ if STAGE:
         t=open(p,encoding='utf-8').read()
         t=t.replace('</head>','<meta name="robots" content="noindex,nofollow"></head>',1)
         open(p,'w',encoding='utf-8').write(t)
+
+# PATCHMETA
+import re as _re,html as _h
+_p='journal-monday/'+SLUG+'.html'
+_s=open(_p,encoding='utf-8').read()
+_d=_h.escape(H.LEAD,quote=True); _t=_h.escape(H.TITLE,quote=True)
+_s=_re.sub(r'(<meta[^>]*name="description"[^>]*content=")[^"]*',lambda m:m.group(1)+_d,_s,count=1)
+_s=_re.sub(r'(<meta content=")[^"]*("[^>]*name="description")',lambda m:m.group(1)+_d+m.group(2),_s,count=1)
+_s=_re.sub(r'(<meta[^>]*property="og:title"[^>]*content=")[^"]*',lambda m:m.group(1)+_t,_s,count=1)
+_s=_re.sub(r'(<meta content=")[^"]*("[^>]*property="og:title")',lambda m:m.group(1)+_t+m.group(2),_s,count=1)
+_s=_re.sub(r'(<meta content=")[^"]*("[^>]*property="og:description")',lambda m:m.group(1)+_d+m.group(2),_s,count=1)
+_s=_re.sub(r'(<meta[^>]*property="og:description"[^>]*content=")[^"]*',lambda m:m.group(1)+_d,_s,count=1)
+_s=_re.sub(r'(<meta[^>]*property="og:url"[^>]*content=")[^"]*',lambda m:m.group(1)+'https://insight2u.github.io/macro-research-hub/journal-monday/'+SLUG+'.html',_s,count=1)
+open(_p,'w',encoding='utf-8').write(_s)
