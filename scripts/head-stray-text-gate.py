@@ -59,6 +59,17 @@ if __name__=='__main__':
         d=md.get('description')
         for k in ('og:description','twitter:description'):
             if d and k in md and md[k]!=d: bad.append((p,k+' differs from meta description'))
+    import collections as _c
+    for p in sorted(glob.glob('**/*.html',recursive=True)):
+        if not re.match(r'(journal-monday/)?2026-',p) or p.startswith('reports/'): continue
+        h=re.search(r'<head[^>]*>(.*?)</head>',open(p,encoding='utf-8',errors='replace').read(),re.S|re.I)
+        if not h: continue
+        ks=[re.search(r'(?:name|property)="([^"]*)"',m).group(1) for m in re.findall(r'<meta[^>]*>',h.group(1)) if re.search(r'(?:name|property)="([^"]*)"',m)]
+        c=_c.Counter(ks)
+        for k,v in c.items():
+            if v>1 and (k in('og:title','og:description','og:url','og:type','description') or k.startswith('twitter:')): bad.append((p,'duplicate '+k))
+        if c['og:title']==0: bad.append((p,'missing og:title'))
+        if c['og:description']==0 and c['description']>0: bad.append((p,'missing og:description'))
     for p,t in bad[:30]: print('STRAY HEAD TEXT',p,repr(t))
     if bad: print('FAIL: %d pages'%len(bad)); sys.exit(1)
     print('PASS: no stray text inside <head>')
