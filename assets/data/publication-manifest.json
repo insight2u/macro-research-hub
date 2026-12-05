@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-05",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-05T19:31:00+09:00",
+  "updated_at": "2026-12-05T19:36:15+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 15,
-    "article_pages_published": 15,
+    "article_topics_published": 16,
+    "article_pages_published": 16,
     "languages": [
       "ko",
       "en",
@@ -3842,6 +3842,17 @@
       "language": "ko",
       "status": "published",
       "modified_at": "2026-12-05T13:06:11+09:00"
+    },
+    {
+      "id": "2026-12-05-industry-supercar-market-end-claim-check-ko",
+      "date": "2026-12-05",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-05-industry-supercar-market-end-claim-check-ko.html",
+      "published_at": "2026-12-05T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-05T19:36:15+09:00",
+      "section": "공장장 보고"
     }
   ],
   "release_state": "published_verified",
@@ -3853,11 +3864,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 319,
-    "article_pages": 319,
+    "article_topics": 320,
+    "article_pages": 320,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-05T19:31:00+09:00",
+  "last_content_modified_at": "2026-12-05T19:36:15+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
