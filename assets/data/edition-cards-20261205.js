@@ -68,5 +68,12 @@
    "summary": "국가데이터처가 12월 2일 발표한 11월 소비자물가지수는 120.40으로 1년 전보다 2.7% 올랐고 전월보다는 0.3% 내렸다. 신선식품은 전년 대비 7.4% 내렸지만 공업제품은 4.2% 올랐다(기준일: 2026-11 소비자물가, 2026-12-02 발표, 국가데이터처 브리핑).",
    "href": "2026-12-05-cpi-nov-2-7pct-fresh-food-down-beef-up-ko.html"
   }
+ },
+ "report-2026-12-05-history-jamsil-island-to-olympic-town": {
+  "ko": {
+   "title": "잠실: 한강 속 섬이 뭍이 되고 올림픽타운이 되기까지",
+   "summary": "지금의 잠실은 불과 50여 년 전까지 여름이면 물에 잠기던 한강 속 섬이었다. 1971년 6월 매립공사가 시작되며 한강 본류였던 송파강이 메워졌고, 남은 물길이 석촌호수가 됐다. 국가기록원 자료로 잠실의 변천을 연도순으로 정리한다.",
+   "href": "2026-12-05-history-jamsil-island-to-olympic-town-ko.html"
+  }
  }
 };function apply(){const l=document.documentElement.dataset.lang||'ko';for(const a of document.querySelectorAll('#nr-article-grid .nr-card[data-article-id]')){const all=D[a.dataset.articleId];if(!all)continue;const z=all[l]||all.en;a.setAttribute('translate','no');const h=a.querySelector('h3'),p=a.querySelector('p');if(a.dataset.articleId==='report-2026-12-05-morning-briefing'){const b=a.querySelector('b');const label=({ko:'아침 브리핑',en:'Morning briefing',ja:'朝のブリーフィング',zh:'晨间简报',es:'Resumen de la mañana'})[l]||'Morning briefing';if(b&&b.textContent!==label+' · 2026.12.05')b.textContent=label+' · 2026.12.05';}if(h&&h.textContent!==z.title)h.textContent=z.title;if(p&&p.textContent!==z.summary)p.textContent=z.summary;}}new MutationObserver(apply).observe(document.documentElement,{attributes:true,attributeFilter:['data-lang']});const grid=document.getElementById('nr-article-grid');if(grid)new MutationObserver(apply).observe(grid,{childList:true,subtree:true});apply();})();
