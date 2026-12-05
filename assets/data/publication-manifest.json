@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-04T06:52:32+09:00",
+  "updated_at": "2026-12-05T10:48:58+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 15,
-    "article_pages_published": 15,
+    "article_topics_published": 11,
+    "article_pages_published": 11,
     "languages": [
       "ko",
       "en",
@@ -3097,7 +3097,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-01T13:31:04+09:00",
+      "modified_at": "2026-12-05T09:47:27+09:00",
       "section": "재벌집 속으로"
     },
     {
@@ -3361,7 +3361,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-03T21:56:26+09:00",
+      "modified_at": "2026-12-04T07:26:23+09:00",
       "section": "시장"
     },
     {
@@ -3647,6 +3647,160 @@
       "status": "published",
       "modified_at": "2026-12-04T03:45:10+09:00",
       "section": "네 생각, 내 생각, 우리 생각"
+    },
+    {
+      "id": "2026-12-05-culture-doomsday-prediction-ko",
+      "date": "2026-12-05",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-05-culture-doomsday-prediction-ko.html",
+      "published_at": "2026-12-05T00:50:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-05T00:49:20+09:00",
+      "section": "도파민 공장"
+    },
+    {
+      "id": "2026-12-05-won-dollar-1322-reversal-kospi-drop-ko",
+      "date": "2026-12-05",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-05-won-dollar-1322-reversal-kospi-drop-ko.html",
+      "published_at": "2026-12-05T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-05T08:32:13+09:00",
+      "section": "경제 체온계"
+    },
+    {
+      "id": "2026-12-05-history-jamsil-island-to-olympic-town-ko",
+      "date": "2026-12-05",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-05-history-jamsil-island-to-olympic-town-ko.html",
+      "published_at": "2026-12-05T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-05T10:10:04+09:00",
+      "section": "역사로 오늘을 읽다"
+    },
+    {
+      "id": "2026-12-05-economy-kospi-crash-openai-sidecar-ko",
+      "date": "2026-12-05",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-05-economy-kospi-crash-openai-sidecar-ko.html",
+      "published_at": "2026-12-05T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-05T03:36:33+09:00",
+      "section": "경제 체온계"
+    },
+    {
+      "id": "2026-12-05-ai-datacenter-gridcode-colocation-tax-forum-ko",
+      "date": "2026-12-05",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-05-ai-datacenter-gridcode-colocation-tax-forum-ko.html",
+      "published_at": "2026-12-05T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-05T08:32:13+09:00",
+      "section": "경제 체온계"
+    },
+    {
+      "id": "2026-12-05-cpi-nov-2-7pct-fresh-food-down-beef-up-ko",
+      "date": "2026-12-05",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-05-cpi-nov-2-7pct-fresh-food-down-beef-up-ko.html",
+      "published_at": "2026-12-05T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-05T08:39:30+09:00",
+      "section": "경제 체온계"
+    },
+    {
+      "id": "2026-12-04-kimyongbeom-02-capital-market-committee-launch-ko",
+      "date": "2026-12-04",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-04-kimyongbeom-02-capital-market-committee-launch-ko.html",
+      "published_at": "2026-12-04T09:30:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-04T09:10:19+09:00",
+      "section": "SPECIAL NEWS"
+    },
+    {
+      "id": "2026-12-05-buffett-series-03-giving-back-ko",
+      "date": "2026-12-05",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-05-buffett-series-03-giving-back-ko.html",
+      "published_at": "2026-12-05T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-05T07:03:01+09:00",
+      "section": "SPECIAL NEWS"
+    },
+    {
+      "id": "2026-12-04-tech-windows-mac-optimization-ko",
+      "date": "2026-12-04",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-04-tech-windows-mac-optimization-ko.html",
+      "published_at": "2026-12-04T17:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-04T16:52:03+09:00",
+      "section": "글로벌 트렌드 모니터"
+    },
+    {
+      "id": "2026-12-04-kimyongbeom-01-bond-veteran-meritz-15years-ko",
+      "date": "2026-12-04",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-04-kimyongbeom-01-bond-veteran-meritz-15years-ko.html",
+      "published_at": "2026-12-04T09:30:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-04T09:18:03+09:00",
+      "section": "SPECIAL NEWS"
+    },
+    {
+      "id": "2026-12-05-opinion-gallup-685-party-gap-9p-ko",
+      "date": "2026-12-05",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-05-opinion-gallup-685-party-gap-9p-ko.html",
+      "published_at": "2026-12-05T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-05T07:05:55+09:00",
+      "section": "여론"
+    },
+    {
+      "id": "2026-12-05-morning-briefing-ko",
+      "date": "2026-12-05",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-05-morning-briefing-ko.html",
+      "published_at": "2026-12-05T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-05T07:07:53+09:00",
+      "section": "Daily News Briefing"
+    },
+    {
+      "id": "2026-12-05-us-nov-payrolls-minus-6000-fed-week-ko",
+      "date": "2026-12-05",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-05-us-nov-payrolls-minus-6000-fed-week-ko.html",
+      "published_at": "2026-12-05T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-05T08:32:13+09:00",
+      "section": "경제 체온계"
+    },
+    {
+      "id": "2026-12-05-opec-plus-defers-2027-quota-capacity-review-ko",
+      "date": "2026-12-05",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-05-opec-plus-defers-2027-quota-capacity-review-ko.html",
+      "published_at": "2026-12-05T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-05T08:32:13+09:00",
+      "section": "경제 체온계"
     }
   ],
   "release_state": "published_verified",
@@ -3658,11 +3812,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 301,
-    "article_pages": 301,
+    "article_topics": 315,
+    "article_pages": 315,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-04T06:52:32+09:00",
+  "last_content_modified_at": "2026-12-05T10:48:58+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
