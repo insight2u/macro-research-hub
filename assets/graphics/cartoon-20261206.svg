@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-label="12월 6일 만평: 신호가 빨간색인 멈춘 열차, 서로 물린 네 개의 고리, 눈금이 높이 올라간 체온계, 막대가 솟는 반도체 칩">
+<rect width="900" height="560" fill="#f7f4ec"/>
+<rect x="16" y="16" width="868" height="528" fill="none" stroke="#222" stroke-width="4"/>
+<!-- ground -->
+<line x1="16" y1="470" x2="884" y2="470" stroke="#222" stroke-width="5"/>
+<g stroke="#222" stroke-width="3"><line x1="40" y1="490" x2="860" y2="490"/><line x1="60" y1="470" x2="60" y2="500"/><line x1="140" y1="470" x2="140" y2="500"/><line x1="220" y1="470" x2="220" y2="500"/><line x1="300" y1="470" x2="300" y2="500"/><line x1="380" y1="470" x2="380" y2="500"/><line x1="460" y1="470" x2="460" y2="500"/><line x1="540" y1="470" x2="540" y2="500"/><line x1="620" y1="470" x2="620" y2="500"/><line x1="700" y1="470" x2="700" y2="500"/><line x1="780" y1="470" x2="780" y2="500"/></g>
+<!-- rails under the train -->
+<g stroke="#222" stroke-width="4">
+<line x1="30" y1="452" x2="322" y2="452"/>
+<line x1="30" y1="468" x2="322" y2="468"/>
+<line x1="48" y1="452" x2="48" y2="468"/><line x1="82" y1="452" x2="82" y2="468"/><line x1="116" y1="452" x2="116" y2="468"/><line x1="150" y1="452" x2="150" y2="468"/><line x1="184" y1="452" x2="184" y2="468"/><line x1="218" y1="452" x2="218" y2="468"/><line x1="252" y1="452" x2="252" y2="468"/><line x1="286" y1="452" x2="286" y2="468"/>
+</g>
+<!-- train: two cars, sloped nose, window row, bogies, pantograph -->
+<g stroke="#222" stroke-width="5">
+<path d="M38 430 L38 384 Q40 356 76 348 L315 348 L315 430 Z" fill="#2a9d8f"/>
+<line x1="176" y1="348" x2="176" y2="430"/>
+<rect x="52" y="362" width="110" height="30" rx="4" fill="#fff"/>
+<rect x="190" y="362" width="110" height="30" rx="4" fill="#fff"/>
+<line x1="90" y1="362" x2="90" y2="392"/><line x1="126" y1="362" x2="126" y2="392"/>
+<line x1="228" y1="362" x2="228" y2="392"/><line x1="264" y1="362" x2="264" y2="392"/>
+</g>
+<circle cx="52" cy="408" r="8" fill="#f4e285" stroke="#222" stroke-width="3"/>
+<!-- pantograph -->
+<g fill="none" stroke="#222" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<polyline points="238,348 252,314 268,332 284,300"/>
+<line x1="272" y1="296" x2="306" y2="296"/>
+</g>
+<!-- bogies: paired wheels on the rail -->
+<g stroke="#222" stroke-width="5">
+<rect x="66" y="430" width="66" height="12" fill="#264653"/>
+<rect x="220" y="430" width="66" height="12" fill="#264653"/>
+<circle cx="82" cy="448" r="11" fill="#f7f4ec"/><circle cx="116" cy="448" r="11" fill="#f7f4ec"/>
+<circle cx="236" cy="448" r="11" fill="#f7f4ec"/><circle cx="270" cy="448" r="11" fill="#f7f4ec"/>
+</g>
+<!-- signal -->
+<g stroke="#222" stroke-width="5">
+<line x1="330" y1="470" x2="330" y2="200"/>
+<rect x="300" y="130" width="60" height="110" rx="12" fill="#333"/>
+</g>
+<circle cx="330" cy="162" r="18" fill="#e63946"/><circle cx="330" cy="208" r="18" fill="#555"/>
+<!-- clock above train: hands at 9 -->
+<circle cx="165" cy="190" r="50" fill="#fff" stroke="#222" stroke-width="5"/>
+<line x1="165" y1="190" x2="125" y2="190" stroke="#222" stroke-width="7" stroke-linecap="round"/>
+<line x1="165" y1="190" x2="165" y2="150" stroke="#222" stroke-width="5" stroke-linecap="round"/>
+<circle cx="165" cy="190" r="6" fill="#222"/>
+<!-- four linked rings (center) -->
+<g fill="none" stroke-width="12">
+<circle cx="450" cy="300" r="44" stroke="#e76f51"/>
+<circle cx="510" cy="300" r="44" stroke="#e9c46a"/>
+<circle cx="480" cy="352" r="44" stroke="#2a9d8f"/>
+<circle cx="480" cy="248" r="44" stroke="#264653"/>
+</g>
+<g fill="none" stroke="#222" stroke-width="3"><circle cx="450" cy="300" r="50"/><circle cx="510" cy="300" r="50"/><circle cx="480" cy="352" r="50"/><circle cx="480" cy="248" r="50"/></g>
+<!-- thermometer -->
+<g stroke="#222" stroke-width="5">
+<rect x="620" y="170" width="36" height="230" rx="18" fill="#fff"/>
+<circle cx="638" cy="420" r="34" fill="#e63946"/>
+</g>
+<rect x="631" y="215" width="14" height="190" fill="#e63946"/>
+<g stroke="#222" stroke-width="3"><line x1="664" y1="210" x2="690" y2="210"/><line x1="664" y1="250" x2="684" y2="250"/><line x1="664" y1="290" x2="690" y2="290"/><line x1="664" y1="330" x2="684" y2="330"/></g>
+<!-- chip -->
+<g stroke="#222" stroke-width="5">
+<rect x="730" y="290" width="120" height="120" rx="10" fill="#264653"/>
+</g>
+<g stroke="#222" stroke-width="5"><line x1="750" y1="270" x2="750" y2="290"/><line x1="790" y1="270" x2="790" y2="290"/><line x1="830" y1="270" x2="830" y2="290"/><line x1="750" y1="410" x2="750" y2="430"/><line x1="790" y1="410" x2="790" y2="430"/><line x1="830" y1="410" x2="830" y2="430"/><line x1="710" y1="320" x2="730" y2="320"/><line x1="710" y1="380" x2="730" y2="380"/><line x1="850" y1="320" x2="870" y2="320"/><line x1="850" y1="380" x2="870" y2="380"/></g>
+<g fill="#e9c46a"><rect x="752" y="360" width="20" height="30"/><rect x="782" y="335" width="20" height="55"/><rect x="812" y="310" width="20" height="80"/></g>
+<path d="M745 235 L790 195 L820 215 L850 170" fill="none" stroke="#2a9d8f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="862,152 838,160 856,180" fill="#2a9d8f" stroke="#2a9d8f" stroke-width="4" stroke-linejoin="round"/>
+</svg>
