@@ -76,4 +76,19 @@
    "href": "2026-12-05-history-jamsil-island-to-olympic-town-ko.html"
   }
  }
+,
+ "report-2026-12-05-superrobot-ideon-tomino-legacy": {
+  "ko": {
+   "title": "조기 종영이 만든 전설: 전설거신 이데온, 왜 지금 다시 읽히는가",
+   "summary": "39화 조기 종영에서 1982년 극장판 부활, 에바·마크로스의 뿌리까지. 확인된 기록으로 읽는 이데온.",
+   "href": "2026-12-05-superrobot-ideon-tomino-legacy-ko.html"
+  }
+ },
+ "report-2026-12-05-book-orwell-1984-surveillance-design": {
+  "ko": {
+   "title": "오늘의 책: 조지 오웰 『1984』, 77년째 낡지 않는 감시의 설계도",
+   "summary": "1949년 출간된 조지 오웰의 『1984』를 8월에 올라온 해설 영상과 함께 다시 읽는다. 확인된 사실과 해석을 나눠서.",
+   "href": "2026-12-05-book-orwell-1984-surveillance-design-ko.html"
+  }
+ }
 };function apply(){const l=document.documentElement.dataset.lang||'ko';for(const a of document.querySelectorAll('#nr-article-grid .nr-card[data-article-id]')){const all=D[a.dataset.articleId];if(!all)continue;const z=all[l]||all.en;a.setAttribute('translate','no');const h=a.querySelector('h3'),p=a.querySelector('p');if(a.dataset.articleId==='report-2026-12-05-morning-briefing'){const b=a.querySelector('b');const label=({ko:'아침 브리핑',en:'Morning briefing',ja:'朝のブリーフィング',zh:'晨间简报',es:'Resumen de la mañana'})[l]||'Morning briefing';if(b&&b.textContent!==label+' · 2026.12.05')b.textContent=label+' · 2026.12.05';}if(h&&h.textContent!==z.title)h.textContent=z.title;if(p&&p.textContent!==z.summary)p.textContent=z.summary;}}new MutationObserver(apply).observe(document.documentElement,{attributes:true,attributeFilter:['data-lang']});const grid=document.getElementById('nr-article-grid');if(grid)new MutationObserver(apply).observe(grid,{childList:true,subtree:true});apply();})();
