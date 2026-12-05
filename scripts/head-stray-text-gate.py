@@ -18,6 +18,30 @@ if __name__=='__main__':
     for p in glob.glob('*morning-briefing*.html'):
         h=re.search(r'<head[^>]*>(.*?)</head>',open(p,encoding='utf-8',errors='replace').read(),re.S|re.I)
         if h and not any(re.search(r'name="description"',m) and re.search(r'content="[^"]+"',m) for m in re.findall(r'<meta[^>]*>',h.group(1))): bad.append((p,'missing meta description'))
+    seen={}
+    for p in sorted(glob.glob('*morning-briefing*.html')):
+        mm=re.match(r'(\d{4})-(\d\d)-(\d\d)-morning-briefing-(\w+)\.html',p)
+        if not mm: continue
+        d=(int(mm.group(2)),int(mm.group(3))); lang=mm.group(4)
+        h=re.search(r'<head[^>]*>(.*?)</head>',open(p,encoding='utf-8',errors='replace').read(),re.S|re.I)
+        if not h: continue
+        metas=re.findall(r'<meta[^>]*>',h.group(1))
+        descs=[]
+        for m in metas:
+            if re.search(r'name="description"|property="og:description"|name="twitter:description"',m):
+                c=re.search(r'content="([^"]*)"',m)
+                if c: descs.append(c.group(1))
+        if len(set(descs))>1 and False: pass
+        for c in set(descs):
+            k=(lang,c)
+            if k in seen and seen[k]!=d: bad.append((p,'description copied from another date page %s'%('%d-%02d'%seen[k])))
+            seen[k]=d
+        t=re.search(r'<title>(.*?)</title>',h.group(1),re.S)
+        if t:
+            T=re.sub(r'\s+(?=[月日])|(?<=月)\s+','',t.group(1)); mo,da=d
+            ok=any(x in T for x in ('%d월 %d일'%(mo,da),'%d月%d日'%(mo,da),'December %d'%da,'%d de diciembre'%da,'Dec %d'%da)) or da==0
+            if not ok and not any(x in T for x in ('월','月','December','diciembre')): ok=True
+            if not ok: bad.append((p,'title date does not match filename date'))
     for p,t in bad[:30]: print('STRAY HEAD TEXT',p,repr(t))
     if bad: print('FAIL: %d pages'%len(bad)); sys.exit(1)
     print('PASS: no stray text inside <head>')
