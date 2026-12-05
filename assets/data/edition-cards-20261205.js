@@ -82,7 +82,8 @@
    "summary": "지금의 잠실은 불과 50여 년 전까지 여름이면 물에 잠기던 한강 속 섬이었다. 1971년 6월 매립공사가 시작되며 한강 본류였던 송파강이 메워졌고, 남은 물길이 석촌호수가 됐다. 국가기록원 자료로 잠실의 변천을 연도순으로 정리한다.",
    "href": "2026-12-05-history-jamsil-island-to-olympic-town-ko.html"
   }
- },
+ }
+,
  "report-2026-12-05-superrobot-ideon-tomino-legacy": {
   "ko": {
    "title": "조기 종영이 만든 전설: 전설거신 이데온, 왜 지금 다시 읽히는가",
@@ -95,13 +96,6 @@
    "title": "오늘의 책: 조지 오웰 『1984』, 77년째 낡지 않는 감시의 설계도",
    "summary": "1949년 출간된 조지 오웰의 『1984』를 8월에 올라온 해설 영상과 함께 다시 읽는다. 확인된 사실과 해석을 나눠서.",
    "href": "2026-12-05-book-orwell-1984-surveillance-design-ko.html"
-  }
- },
- "report-2026-12-05-economy-half-stock-buy-now-claims-checked": {
-  "ko": {
-   "title": "'반토막 난 주식, 지금 사면 부자 될까'에서 나온 말을 숫자로 확인했다: 반토막은 종가 -48.3%, 바닥은 아무도 확인하지 못했다",
-   "summary": "코스피는 6월 22일 종가 9,114.55에서 11월 23일 4,708.54까지 48.3% 내려 '반토막' 수준이 됐다(장중 저점 기준은 -51.1%). 이후 6거래일 연속 올라 12월 3일 5,518.27을 찍었지만 12월 4일 5.01% 급락한 5,241.55로 마감해 고점 대비 -42.5%에 머물렀다. 영상은 '바닥이 확인된 뒤에 사라'고 말한다. 공개 자료로 확인되는 것은 빚투 감소, 대기자금 회복, 연준 인상 전망이고, 금리 하락과 이익 증가가 함께 확인되는 조건은 아직 충족되지 않았다(기준일: 2026-12-04 종가, 2026-12-05 확인).",
-   "href": "2026-12-05-economy-half-stock-buy-now-claims-checked-ko.html"
   }
  }
 };function apply(){const l=document.documentElement.dataset.lang||'ko';for(const a of document.querySelectorAll('#nr-article-grid .nr-card[data-article-id]')){const all=D[a.dataset.articleId];if(!all)continue;const z=all[l]||all.en;a.setAttribute('translate','no');const h=a.querySelector('h3'),p=a.querySelector('p');if(a.dataset.articleId==='report-2026-12-05-morning-briefing'){const b=a.querySelector('b');const label=({ko:'아침 브리핑',en:'Morning briefing',ja:'朝のブリーフィング',zh:'晨间简报',es:'Resumen de la mañana'})[l]||'Morning briefing';if(b&&b.textContent!==label+' · 2026.12.05')b.textContent=label+' · 2026.12.05';}if(h&&h.textContent!==z.title)h.textContent=z.title;if(p&&p.textContent!==z.summary)p.textContent=z.summary;}}new MutationObserver(apply).observe(document.documentElement,{attributes:true,attributeFilter:['data-lang']});const grid=document.getElementById('nr-article-grid');if(grid)new MutationObserver(apply).observe(grid,{childList:true,subtree:true});apply();})();
