@@ -14,7 +14,7 @@ for k,v in H.BODY:
     elif k=='table':
         for r in v[1:]: cur[1].append(' / '.join(r))
 bl=[(h,' '.join(ps)) for h,ps in blocks]
-A=[dict(slug=SLUG,sec='음모론 검증소',badge='다툼·미확인 구분',title=H.TITLE,lead=H.LEAD,facts=[("-48.3%","코스피 종가 기준 낙폭(6/22 → 11/23)"),("103.7","10월 선행지수 순환변동치(9월 104.1)"),("15 / 21","한은 점도표에서 현 금리보다 높은 점")],blocks=bl,sources=H.SRC,note=H.NOTE)]
+A=[dict(slug=SLUG,sec='검증 노트',badge='다툼·미확인 구분',title=H.TITLE,lead=H.LEAD,facts=[("-48.3%","코스피 종가 기준 낙폭(6/22 → 11/23)"),("103.7","10월 선행지수 순환변동치(9월 104.1)"),("15 / 21","한은 점도표에서 현 금리보다 높은 점")],blocks=bl,sources=H.SRC,note=H.NOTE)]
 L.build(A,'2026-12-05')
 if STAGE:
     for p in [fn,'journal-monday/'+SLUG+'.html']:
