@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-05",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-05T19:36:15+09:00",
+  "updated_at": "2026-12-05T19:50:39+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 16,
@@ -223,8 +223,8 @@
       "status": "published_verified",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-hyundai-fine-proportionality-ko.html",
       "verified_at": "2026-11-29T07:03:52+09:00",
-      "section": "회장님의 도박판",
-      "modified_at": "2026-12-05T12:14:46+09:00"
+      "section": "재벌집의 도박판",
+      "modified_at": "2026-12-05T19:50:39+09:00"
     },
     {
       "id": "report-2026-11-29-hyundai-fine-proportionality-en",
@@ -236,8 +236,8 @@
       "status": "published_verified",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-hyundai-fine-proportionality-en.html",
       "verified_at": "2026-11-29T07:03:52+09:00",
-      "section": "회장님의 도박판",
-      "modified_at": "2026-12-05T12:14:46+09:00"
+      "section": "재벌집의 도박판",
+      "modified_at": "2026-12-05T19:50:39+09:00"
     },
     {
       "id": "report-2026-11-29-hyundai-fine-proportionality-ja",
@@ -249,8 +249,8 @@
       "status": "published_verified",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-hyundai-fine-proportionality-ja.html",
       "verified_at": "2026-11-29T07:03:52+09:00",
-      "section": "회장님의 도박판",
-      "modified_at": "2026-12-05T12:14:46+09:00"
+      "section": "재벌집의 도박판",
+      "modified_at": "2026-12-05T19:50:39+09:00"
     },
     {
       "id": "report-2026-11-29-hyundai-fine-proportionality-zh",
@@ -262,8 +262,8 @@
       "status": "published_verified",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-hyundai-fine-proportionality-zh.html",
       "verified_at": "2026-11-29T07:03:52+09:00",
-      "section": "회장님의 도박판",
-      "modified_at": "2026-12-05T12:14:46+09:00"
+      "section": "재벌집의 도박판",
+      "modified_at": "2026-12-05T19:50:39+09:00"
     },
     {
       "id": "report-2026-11-29-hyundai-fine-proportionality-es",
@@ -275,8 +275,8 @@
       "status": "published_verified",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-hyundai-fine-proportionality-es.html",
       "verified_at": "2026-11-29T07:03:52+09:00",
-      "section": "회장님의 도박판",
-      "modified_at": "2026-12-05T12:14:46+09:00"
+      "section": "재벌집의 도박판",
+      "modified_at": "2026-12-05T19:50:39+09:00"
     },
     {
       "id": "report-2026-11-29-bus-wifi-shared-speed-ko",
@@ -1247,7 +1247,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
-      "section": "회장님의 도박판",
+      "section": "재벌집의 도박판",
       "modified_at": "2026-12-05T12:18:09+09:00"
     },
     {
@@ -1259,7 +1259,7 @@
       "language": "en",
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
-      "section": "회장님의 도박판",
+      "section": "재벌집의 도박판",
       "modified_at": "2026-12-05T12:18:09+09:00"
     },
     {
@@ -1271,7 +1271,7 @@
       "language": "ja",
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
-      "section": "회장님의 도박판",
+      "section": "재벌집의 도박판",
       "modified_at": "2026-12-05T12:18:09+09:00"
     },
     {
@@ -1283,7 +1283,7 @@
       "language": "zh",
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
-      "section": "회장님의 도박판",
+      "section": "재벌집의 도박판",
       "modified_at": "2026-12-05T12:18:09+09:00"
     },
     {
@@ -1295,7 +1295,7 @@
       "language": "es",
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
-      "section": "회장님의 도박판",
+      "section": "재벌집의 도박판",
       "modified_at": "2026-12-05T12:18:09+09:00"
     },
     {
@@ -2268,7 +2268,7 @@
       "published_at": "2026-11-29T08:02:58+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs01-ownership-and-authority-ko.html",
       "verified_at": "2026-11-29T08:03:29+09:00",
-      "section": "회장님의 도박판",
+      "section": "재벌집의 도박판",
       "modified_at": "2026-12-05T12:14:46+09:00"
     },
     {
@@ -2281,7 +2281,7 @@
       "published_at": "2026-11-29T08:02:58+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs01-ownership-and-authority-en.html",
       "verified_at": "2026-11-29T08:03:29+09:00",
-      "section": "회장님의 도박판",
+      "section": "재벌집의 도박판",
       "modified_at": "2026-12-05T12:14:46+09:00"
     },
     {
@@ -2294,7 +2294,7 @@
       "published_at": "2026-11-29T08:02:58+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs01-ownership-and-authority-ja.html",
       "verified_at": "2026-11-29T08:03:29+09:00",
-      "section": "회장님의 도박판",
+      "section": "재벌집의 도박판",
       "modified_at": "2026-12-05T12:14:46+09:00"
     },
     {
@@ -2307,7 +2307,7 @@
       "published_at": "2026-11-29T08:02:58+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs01-ownership-and-authority-zh.html",
       "verified_at": "2026-11-29T08:03:29+09:00",
-      "section": "회장님의 도박판",
+      "section": "재벌집의 도박판",
       "modified_at": "2026-12-05T12:14:46+09:00"
     },
     {
@@ -2320,7 +2320,7 @@
       "published_at": "2026-11-29T08:02:58+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs01-ownership-and-authority-es.html",
       "verified_at": "2026-11-29T08:03:29+09:00",
-      "section": "회장님의 도박판",
+      "section": "재벌집의 도박판",
       "modified_at": "2026-12-05T12:14:46+09:00"
     },
     {
@@ -2333,7 +2333,7 @@
       "published_at": "2026-11-29T08:02:58+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs02-energy-profit-cycle-ko.html",
       "verified_at": "2026-11-29T08:03:29+09:00",
-      "section": "회장님의 도박판",
+      "section": "재벌집의 도박판",
       "modified_at": "2026-12-05T12:14:46+09:00"
     },
     {
@@ -2346,7 +2346,7 @@
       "published_at": "2026-11-29T08:02:58+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs02-energy-profit-cycle-en.html",
       "verified_at": "2026-11-29T08:03:29+09:00",
-      "section": "회장님의 도박판",
+      "section": "재벌집의 도박판",
       "modified_at": "2026-12-05T12:14:46+09:00"
     },
     {
@@ -2359,7 +2359,7 @@
       "published_at": "2026-11-29T08:02:58+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs02-energy-profit-cycle-ja.html",
       "verified_at": "2026-11-29T08:03:29+09:00",
-      "section": "회장님의 도박판",
+      "section": "재벌집의 도박판",
       "modified_at": "2026-12-05T12:14:46+09:00"
     },
     {
@@ -2372,7 +2372,7 @@
       "published_at": "2026-11-29T08:02:58+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs02-energy-profit-cycle-zh.html",
       "verified_at": "2026-11-29T08:03:29+09:00",
-      "section": "회장님의 도박판",
+      "section": "재벌집의 도박판",
       "modified_at": "2026-12-05T12:14:46+09:00"
     },
     {
@@ -2385,7 +2385,7 @@
       "published_at": "2026-11-29T08:02:58+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs02-energy-profit-cycle-es.html",
       "verified_at": "2026-11-29T08:03:29+09:00",
-      "section": "회장님의 도박판",
+      "section": "재벌집의 도박판",
       "modified_at": "2026-12-05T12:14:46+09:00"
     },
     {
@@ -2398,7 +2398,7 @@
       "published_at": "2026-11-29T08:02:58+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs03-retail-profit-quality-ko.html",
       "verified_at": "2026-11-29T08:03:29+09:00",
-      "section": "회장님의 도박판",
+      "section": "재벌집의 도박판",
       "modified_at": "2026-12-05T12:14:46+09:00"
     },
     {
@@ -2411,7 +2411,7 @@
       "published_at": "2026-11-29T08:02:58+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs03-retail-profit-quality-en.html",
       "verified_at": "2026-11-29T08:03:29+09:00",
-      "section": "회장님의 도박판",
+      "section": "재벌집의 도박판",
       "modified_at": "2026-12-05T12:14:46+09:00"
     },
     {
@@ -2424,7 +2424,7 @@
       "published_at": "2026-11-29T08:02:58+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs03-retail-profit-quality-ja.html",
       "verified_at": "2026-11-29T08:03:29+09:00",
-      "section": "회장님의 도박판",
+      "section": "재벌집의 도박판",
       "modified_at": "2026-12-05T12:14:46+09:00"
     },
     {
@@ -2437,7 +2437,7 @@
       "published_at": "2026-11-29T08:02:58+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs03-retail-profit-quality-zh.html",
       "verified_at": "2026-11-29T08:03:29+09:00",
-      "section": "회장님의 도박판",
+      "section": "재벌집의 도박판",
       "modified_at": "2026-12-05T12:14:46+09:00"
     },
     {
@@ -2450,7 +2450,7 @@
       "published_at": "2026-11-29T08:02:58+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs03-retail-profit-quality-es.html",
       "verified_at": "2026-11-29T08:03:29+09:00",
-      "section": "회장님의 도박판",
+      "section": "재벌집의 도박판",
       "modified_at": "2026-12-05T12:14:46+09:00"
     },
     {
@@ -2463,7 +2463,7 @@
       "published_at": "2026-11-29T08:02:58+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs04-construction-balance-sheet-ko.html",
       "verified_at": "2026-11-29T08:03:29+09:00",
-      "section": "회장님의 도박판",
+      "section": "재벌집의 도박판",
       "modified_at": "2026-12-05T12:14:46+09:00"
     },
     {
@@ -2476,7 +2476,7 @@
       "published_at": "2026-11-29T08:02:58+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs04-construction-balance-sheet-en.html",
       "verified_at": "2026-11-29T08:03:29+09:00",
-      "section": "회장님의 도박판",
+      "section": "재벌집의 도박판",
       "modified_at": "2026-12-05T12:14:46+09:00"
     },
     {
@@ -2489,7 +2489,7 @@
       "published_at": "2026-11-29T08:02:58+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs04-construction-balance-sheet-ja.html",
       "verified_at": "2026-11-29T08:03:29+09:00",
-      "section": "회장님의 도박판",
+      "section": "재벌집의 도박판",
       "modified_at": "2026-12-05T12:14:46+09:00"
     },
     {
@@ -2502,7 +2502,7 @@
       "published_at": "2026-11-29T08:02:58+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs04-construction-balance-sheet-zh.html",
       "verified_at": "2026-11-29T08:03:29+09:00",
-      "section": "회장님의 도박판",
+      "section": "재벌집의 도박판",
       "modified_at": "2026-12-05T12:14:46+09:00"
     },
     {
@@ -2515,7 +2515,7 @@
       "published_at": "2026-11-29T08:02:58+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs04-construction-balance-sheet-es.html",
       "verified_at": "2026-11-29T08:03:29+09:00",
-      "section": "회장님의 도박판",
+      "section": "재벌집의 도박판",
       "modified_at": "2026-12-05T12:14:46+09:00"
     },
     {
@@ -2528,7 +2528,7 @@
       "published_at": "2026-11-29T08:02:58+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs05-capital-allocation-test-ko.html",
       "verified_at": "2026-11-29T08:03:29+09:00",
-      "section": "회장님의 도박판",
+      "section": "재벌집의 도박판",
       "modified_at": "2026-12-05T12:14:46+09:00"
     },
     {
@@ -2541,7 +2541,7 @@
       "published_at": "2026-11-29T08:02:58+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs05-capital-allocation-test-en.html",
       "verified_at": "2026-11-29T08:03:29+09:00",
-      "section": "회장님의 도박판",
+      "section": "재벌집의 도박판",
       "modified_at": "2026-12-05T12:14:46+09:00"
     },
     {
@@ -2554,7 +2554,7 @@
       "published_at": "2026-11-29T08:02:58+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs05-capital-allocation-test-ja.html",
       "verified_at": "2026-11-29T08:03:29+09:00",
-      "section": "회장님의 도박판",
+      "section": "재벌집의 도박판",
       "modified_at": "2026-12-05T12:14:46+09:00"
     },
     {
@@ -2567,7 +2567,7 @@
       "published_at": "2026-11-29T08:02:58+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs05-capital-allocation-test-zh.html",
       "verified_at": "2026-11-29T08:03:29+09:00",
-      "section": "회장님의 도박판",
+      "section": "재벌집의 도박판",
       "modified_at": "2026-12-05T12:14:46+09:00"
     },
     {
@@ -2580,7 +2580,7 @@
       "published_at": "2026-11-29T08:02:58+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-11-29-gs05-capital-allocation-test-es.html",
       "verified_at": "2026-11-29T08:03:29+09:00",
-      "section": "회장님의 도박판",
+      "section": "재벌집의 도박판",
       "modified_at": "2026-12-05T12:14:46+09:00"
     },
     {
@@ -2844,8 +2844,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "section": "재벌집 속으로",
-      "modified_at": "2026-12-05T12:14:46+09:00"
+      "section": "재벌집의 도박판",
+      "modified_at": "2026-12-05T19:50:39+09:00"
     },
     {
       "id": "2026-11-30-market-100-halts-stability-fund-ko",
@@ -3053,8 +3053,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-05T12:14:46+09:00",
-      "section": "재벌집 속으로"
+      "modified_at": "2026-12-05T19:50:39+09:00",
+      "section": "재벌집의 도박판"
     },
     {
       "id": "2026-12-01-export-1216-record-semiconductor-ko",
@@ -3097,8 +3097,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-05T12:14:46+09:00",
-      "section": "재벌집 속으로"
+      "modified_at": "2026-12-05T19:38:39+09:00",
+      "section": "재벌집의 도박판"
     },
     {
       "id": "2026-12-01-yulsan-01-growth-financing-ko",
@@ -3108,8 +3108,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-05T12:14:46+09:00",
-      "section": "재벌집 속으로"
+      "modified_at": "2026-12-05T19:38:39+09:00",
+      "section": "재벌집의 도박판"
     },
     {
       "id": "2026-12-01-daewoo-01-growth-financing-ko",
@@ -3119,8 +3119,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-05T12:14:46+09:00",
-      "section": "재벌집 속으로"
+      "modified_at": "2026-12-05T19:38:39+09:00",
+      "section": "재벌집의 도박판"
     },
     {
       "id": "2026-12-01-hangang-geukdong-redevelopment-cost-feature-ko",
@@ -3273,8 +3273,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-05T12:14:46+09:00",
-      "section": "재벌집 속으로"
+      "modified_at": "2026-12-05T19:38:39+09:00",
+      "section": "재벌집의 도박판"
     },
     {
       "id": "2026-12-02-buffett-great-american-tribute-ko",
@@ -3372,8 +3372,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-05T12:14:46+09:00",
-      "section": "재벌집 속으로"
+      "modified_at": "2026-12-05T19:38:39+09:00",
+      "section": "재벌집의 도박판"
     },
     {
       "id": "2026-12-03-daily-cartoon-ko",
@@ -3429,8 +3429,8 @@
       "status": "published_verified",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-03-secretariat-01-birth-1959-ko.html",
       "verified_at": "2026-12-03T20:35:00+09:00",
-      "section": "재벌집 속으로",
-      "modified_at": "2026-12-05T12:14:46+09:00"
+      "section": "재벌집의 도박판",
+      "modified_at": "2026-12-05T19:38:39+09:00"
     },
     {
       "id": "report-2026-12-03-secretariat-02-inside-power-ko",
@@ -3442,8 +3442,8 @@
       "status": "published_verified",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-03-secretariat-02-inside-power-ko.html",
       "verified_at": "2026-12-03T20:55:00+09:00",
-      "section": "재벌집 속으로",
-      "modified_at": "2026-12-05T12:14:46+09:00"
+      "section": "재벌집의 도박판",
+      "modified_at": "2026-12-05T19:38:39+09:00"
     },
     {
       "id": "report-2026-12-03-secretariat-03-imf-restructuring-ko",
@@ -3455,8 +3455,8 @@
       "status": "published_verified",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-03-secretariat-03-imf-restructuring-ko.html",
       "verified_at": "2026-12-03T20:55:00+09:00",
-      "section": "재벌집 속으로",
-      "modified_at": "2026-12-05T12:14:46+09:00"
+      "section": "재벌집의 도박판",
+      "modified_at": "2026-12-05T19:38:39+09:00"
     },
     {
       "id": "report-2026-12-03-secretariat-04-final-decade-ko",
@@ -3468,8 +3468,8 @@
       "status": "published_verified",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-03-secretariat-04-final-decade-ko.html",
       "verified_at": "2026-12-03T20:55:00+09:00",
-      "section": "재벌집 속으로",
-      "modified_at": "2026-12-05T12:14:46+09:00"
+      "section": "재벌집의 도박판",
+      "modified_at": "2026-12-05T19:38:39+09:00"
     },
     {
       "id": "report-2026-12-03-secretariat-05-after-controltower-ko",
@@ -3481,8 +3481,8 @@
       "status": "published_verified",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-03-secretariat-05-after-controltower-ko.html",
       "verified_at": "2026-12-03T20:55:00+09:00",
-      "section": "재벌집 속으로",
-      "modified_at": "2026-12-05T12:14:46+09:00"
+      "section": "재벌집의 도박판",
+      "modified_at": "2026-12-05T19:38:39+09:00"
     },
     {
       "id": "2026-12-04-world-nvidia-senate-hearing-chip-index-ko",
@@ -3590,8 +3590,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-05T12:14:46+09:00",
-      "section": "재벌집 속으로"
+      "modified_at": "2026-12-05T19:38:39+09:00",
+      "section": "재벌집의 도박판"
     },
     {
       "id": "2026-12-04-mark-windmill-album-release-day-ko",
@@ -3868,7 +3868,7 @@
     "article_pages": 320,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-05T19:36:15+09:00",
+  "last_content_modified_at": "2026-12-05T19:50:39+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
