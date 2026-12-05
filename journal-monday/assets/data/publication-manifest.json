@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-05",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-05T21:00:05+09:00",
+  "updated_at": "2026-12-05T21:02:35+09:00",
   "targets": {
     "article_topics": 50,
     "article_topics_published": 50,
@@ -561,7 +561,7 @@
       "modified_at": "2026-12-05T20:57:29+09:00"
     }
   ],
-  "last_content_modified_at": "2026-12-05T21:00:05+09:00",
+  "last_content_modified_at": "2026-12-05T21:02:35+09:00",
   "cartoon": {
     "date": "2026-11-30",
     "url": "https://insight2u.github.io/macro-research-hub/journal-monday/cartoons.html#toon-20261130",
