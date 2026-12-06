@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-06",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-06T19:50:20+09:00",
+  "updated_at": "2026-12-07T07:41:46+09:00",
   "targets": {
     "article_topics": 62,
     "article_topics_published": 62,
@@ -18,7 +18,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-12-06T19:50:20+09:00",
+      "modified_at": "2026-12-07T07:41:46+09:00",
       "section": "재벌 지배구조"
     },
     {
@@ -30,7 +30,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-12-06T19:50:20+09:00",
+      "modified_at": "2026-12-07T07:41:46+09:00",
       "section": "재벌·기업"
     },
     {
@@ -42,7 +42,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-12-06T19:50:20+09:00",
+      "modified_at": "2026-12-07T07:41:46+09:00",
       "section": "재벌·기업"
     },
     {
@@ -54,7 +54,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-12-06T19:50:20+09:00",
+      "modified_at": "2026-12-07T07:41:46+09:00",
       "section": "재벌·기업"
     },
     {
@@ -66,7 +66,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-12-06T19:50:20+09:00",
+      "modified_at": "2026-12-07T07:41:46+09:00",
       "section": "재벌·기업"
     },
     {
@@ -78,7 +78,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-12-06T19:50:20+09:00",
+      "modified_at": "2026-12-07T07:41:46+09:00",
       "section": "연예계 뒷모습"
     },
     {
@@ -90,7 +90,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-12-06T19:50:20+09:00",
+      "modified_at": "2026-12-07T07:41:46+09:00",
       "section": "정치권 막후"
     },
     {
@@ -102,7 +102,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-12-06T19:50:20+09:00",
+      "modified_at": "2026-12-07T07:41:46+09:00",
       "section": "정치권 막후"
     },
     {
@@ -114,7 +114,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-12-06T19:50:20+09:00",
+      "modified_at": "2026-12-07T07:41:46+09:00",
       "section": "음모론 검증소"
     },
     {
@@ -126,7 +126,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-12-06T19:50:20+09:00",
+      "modified_at": "2026-12-07T07:41:46+09:00",
       "section": "음모론 검증소"
     },
     {
@@ -138,7 +138,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-12-06T19:50:20+09:00",
+      "modified_at": "2026-12-07T07:41:46+09:00",
       "section": "음모론 검증소"
     },
     {
@@ -150,7 +150,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-12-06T19:50:20+09:00",
+      "modified_at": "2026-12-07T07:41:46+09:00",
       "section": "음모론 검증소"
     },
     {
@@ -162,7 +162,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-12-06T19:50:20+09:00",
+      "modified_at": "2026-12-07T07:41:46+09:00",
       "section": "창간 특집 엽기 실화"
     },
     {
@@ -174,7 +174,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-12-06T19:50:20+09:00",
+      "modified_at": "2026-12-07T07:41:46+09:00",
       "section": "창간 특집 엽기 실화"
     },
     {
@@ -186,7 +186,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-12-06T19:50:20+09:00",
+      "modified_at": "2026-12-07T07:41:46+09:00",
       "section": "창간 특집 엽기 실화"
     },
     {
@@ -198,7 +198,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-12-06T19:50:20+09:00",
+      "modified_at": "2026-12-07T07:41:46+09:00",
       "section": "창간 특집 엽기 실화"
     },
     {
@@ -210,7 +210,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-12-06T19:50:20+09:00",
+      "modified_at": "2026-12-07T07:41:46+09:00",
       "section": "연애·결혼 연재(공식 인정)"
     },
     {
@@ -222,7 +222,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-12-06T19:50:20+09:00",
+      "modified_at": "2026-12-07T07:41:46+09:00",
       "section": "연애·결혼 연재(공식 인정)"
     },
     {
@@ -234,7 +234,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-12-06T19:50:20+09:00",
+      "modified_at": "2026-12-07T07:41:46+09:00",
       "section": "연애·결혼 연재(공식 인정)"
     },
     {
@@ -246,7 +246,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-12-06T19:50:20+09:00",
+      "modified_at": "2026-12-07T07:41:46+09:00",
       "section": "연애·결혼 연재(공식 인정)"
     },
     {
@@ -258,7 +258,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-12-06T19:50:20+09:00",
+      "modified_at": "2026-12-07T07:41:46+09:00",
       "section": "연애·결혼 연재(공식 인정)"
     },
     {
@@ -270,7 +270,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-12-06T19:50:20+09:00",
+      "modified_at": "2026-12-07T07:41:46+09:00",
       "section": "풍자 코너"
     },
     {
@@ -282,7 +282,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-12-06T19:50:20+09:00",
+      "modified_at": "2026-12-07T07:41:46+09:00",
       "section": "풍자 코너"
     },
     {
@@ -294,7 +294,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-12-06T19:50:20+09:00",
+      "modified_at": "2026-12-07T07:41:46+09:00",
       "section": "풍자 코너"
     },
     {
@@ -306,7 +306,7 @@
       "language": "ko",
       "status": "published",
       "evidence_url": "https://api.github.com/repos/insight2u/macro-research-hub/commits?path=journal-monday/articles.html",
-      "modified_at": "2026-12-06T19:50:20+09:00",
+      "modified_at": "2026-12-07T07:41:46+09:00",
       "section": "혼맥·결혼비용 공개자료"
     },
     {
@@ -317,7 +317,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-05T21:40:53+09:00",
+      "modified_at": "2026-12-07T07:38:37+09:00",
       "section": "재벌 가계도·지배구조"
     },
     {
@@ -328,7 +328,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-05T21:40:53+09:00"
+      "modified_at": "2026-12-07T07:38:37+09:00"
     },
     {
       "id": "2026-12-04-kospi-openai-rumor",
@@ -338,7 +338,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-05T21:40:53+09:00"
+      "modified_at": "2026-12-07T07:38:37+09:00"
     },
     {
       "id": "2026-12-04-satire-sidecar",
@@ -348,7 +348,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-05T21:40:53+09:00"
+      "modified_at": "2026-12-07T07:38:37+09:00"
     },
     {
       "id": "2026-12-04-poll-mediatomato-204",
@@ -358,7 +358,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-05T21:40:53+09:00"
+      "modified_at": "2026-12-07T07:38:37+09:00"
     },
     {
       "id": "2026-12-04-wedding-minimum-guarantee",
@@ -368,7 +368,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-05T21:40:53+09:00"
+      "modified_at": "2026-12-07T07:38:37+09:00"
     },
     {
       "id": "2026-12-04-hanwha-rank5",
@@ -378,7 +378,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-05T21:40:53+09:00"
+      "modified_at": "2026-12-07T07:38:37+09:00"
     },
     {
       "id": "2026-12-04-gapsin-three-days",
@@ -388,7 +388,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-05T21:40:53+09:00"
+      "modified_at": "2026-12-07T07:38:37+09:00"
     },
     {
       "id": "2026-12-04-mark-windmill-release",
@@ -398,7 +398,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-05T21:40:53+09:00"
+      "modified_at": "2026-12-07T07:38:37+09:00"
     },
     {
       "id": "2026-12-05-fake-death-thumbnail",
@@ -408,7 +408,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-05T21:40:53+09:00"
+      "modified_at": "2026-12-07T07:38:37+09:00"
     },
     {
       "id": "2026-12-05-prohibition-repeal",
@@ -418,7 +418,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-05T21:40:53+09:00"
+      "modified_at": "2026-12-07T07:38:37+09:00"
     },
     {
       "id": "2026-12-05-lotte-lawsuits",
@@ -428,7 +428,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-05T21:40:53+09:00"
+      "modified_at": "2026-12-07T07:38:37+09:00"
     },
     {
       "id": "2026-12-05-satire-thumbnail",
@@ -438,7 +438,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-05T21:40:53+09:00"
+      "modified_at": "2026-12-07T07:38:37+09:00"
     },
     {
       "id": "2026-12-05-budget-825",
@@ -448,7 +448,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-05T21:40:53+09:00"
+      "modified_at": "2026-12-07T07:38:37+09:00"
     },
     {
       "id": "2026-12-05-marriage-count-sept",
@@ -458,7 +458,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-05T21:40:53+09:00"
+      "modified_at": "2026-12-07T07:38:37+09:00"
     },
     {
       "id": "2026-12-05-contract-two-agencies",
@@ -468,7 +468,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-05T21:40:53+09:00"
+      "modified_at": "2026-12-07T07:38:37+09:00"
     },
     {
       "id": "2026-12-05-samsung-third-circuit-standing",
@@ -478,7 +478,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-05T21:40:53+09:00"
+      "modified_at": "2026-12-07T07:38:37+09:00"
     },
     {
       "id": "2026-12-05-hanjunho-claims-ledger",
@@ -488,7 +488,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-05T21:40:53+09:00"
+      "modified_at": "2026-12-07T07:38:37+09:00"
     },
     {
       "id": "2026-12-05-ai-song-royalty-factcheck",
@@ -498,7 +498,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-05T21:46:24+09:00"
+      "modified_at": "2026-12-07T07:41:46+09:00"
     },
     {
       "id": "2026-12-05-animal-sexual-abuse-law-gap",
@@ -508,7 +508,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-06T09:55:06+09:00"
+      "modified_at": "2026-12-07T07:41:46+09:00"
     },
     {
       "id": "2026-12-05-homosexuality-medicine-law-korea",
@@ -518,7 +518,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-06T09:55:06+09:00"
+      "modified_at": "2026-12-07T07:41:46+09:00"
     },
     {
       "id": "2026-12-05-furniture-top7-factcheck",
@@ -528,7 +528,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-05T21:46:24+09:00"
+      "modified_at": "2026-12-07T07:41:46+09:00"
     },
     {
       "id": "2026-12-05-ideon-review-factcheck",
@@ -538,7 +538,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-05T21:46:24+09:00"
+      "modified_at": "2026-12-07T07:41:46+09:00"
     },
     {
       "id": "2026-12-05-orwell-1984-explainer-factcheck",
@@ -548,7 +548,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-05T21:46:24+09:00"
+      "modified_at": "2026-12-07T07:41:46+09:00"
     },
     {
       "id": "2026-12-05-supercar-market-end-claim-factcheck",
@@ -558,7 +558,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-06T11:15:04+09:00"
+      "modified_at": "2026-12-07T07:38:37+09:00"
     },
     {
       "id": "2026-12-06-ayumi-hwang-jungeum-feud-denial",
@@ -668,7 +668,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-06T19:50:20+09:00"
+      "modified_at": "2026-12-07T07:41:46+09:00"
     },
     {
       "id": "2026-12-06-halla-bankruptcy-1997",
@@ -678,16 +678,16 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-06T19:50:20+09:00"
+      "modified_at": "2026-12-07T07:41:46+09:00"
     }
   ],
-  "last_content_modified_at": "2026-12-06T19:50:20+09:00",
+  "last_content_modified_at": "2026-12-07T07:41:46+09:00",
   "cartoon": {
     "date": "2026-11-30",
     "url": "https://insight2u.github.io/macro-research-hub/journal-monday/cartoons.html#toon-20261130",
     "image_host": "Google Drive",
     "status": "published",
-    "modified_at": "2026-12-06T13:57:02+09:00"
+    "modified_at": "2026-12-07T07:38:37+09:00"
   },
   "manifest_policy": "Rebuilt from published HTML and content commit times before every checked push; revisions do not count as new articles.",
   "indexed_totals": {
