@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-06",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-06T12:16:59+09:00",
+  "updated_at": "2026-12-06T12:41:21+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 10,
@@ -3894,7 +3894,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-06T11:19:53+09:00"
+      "modified_at": "2026-12-06T12:41:21+09:00"
     },
     {
       "id": "2026-12-06-morning-briefing-ko",
@@ -3976,7 +3976,7 @@
     "article_pages": 330,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-06T12:16:59+09:00",
+  "last_content_modified_at": "2026-12-06T12:41:21+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
