@@ -533,6 +533,39 @@
       }
     },
     {
+      "id": "report-2026-12-06-opinion-ai-cyber-babel-tower",
+      "title": "[사설] AI는 21세기의 사이버 바벨탑인가",
+      "subtitle": "전문직들이 스스로 자신의 노하우를 AI에 입력해 학습시키고 있다. 인류는 지금 자기 손으로 '기계신'을 키우고 있는 것은 아닐까.",
+      "category": "네 생각, 내 생각, 우리 생각",
+      "field": "네 생각, 내 생각, 우리 생각",
+      "tag": "2026.12.06 발행",
+      "date": "2026.12.06",
+      "author": "데일리샷 편집부",
+      "impact": "NORMAL",
+      "summary": "전문직들이 스스로 자신의 노하우를 AI에 입력해 학습시키고 있다. 인류는 지금 자기 손으로 '기계신'을 키우고 있는 것은 아닐까.",
+      "filename": "2026-12-06-opinion-ai-cyber-babel-tower-ko.html",
+      "read_time": "5분",
+      "edition": "daily",
+      "available_languages": [
+        "ko"
+      ],
+      "publication_urls": {
+        "ko": "2026-12-06-opinion-ai-cyber-babel-tower-ko.html"
+      },
+      "full_markdown": "# [사설] AI는 21세기의 사이버 바벨탑인가\n\n전문직들이 스스로 자신의 노하우를 AI에 입력해 학습시키고 있다. 인류는 지금 자기 손으로 '기계신'을 키우고 있는 것은 아닐까.",
+      "section": "opinion",
+      "local": {
+        "ko": {
+          "title": "[사설] AI는 21세기의 사이버 바벨탑인가",
+          "summary": "전문직들이 스스로 자신의 노하우를 AI에 입력해 학습시키고 있다. 인류는 지금 자기 손으로 '기계신'을 키우고 있는 것은 아닐까.",
+          "category": "네 생각, 내 생각, 우리 생각"
+        }
+      },
+      "urls": {
+        "ko": "2026-12-06-opinion-ai-cyber-babel-tower-ko.html"
+      }
+    },
+    {
       "id": "report-2026-12-05-book-orwell-1984-surveillance-design",
       "title": "오늘의 책: 조지 오웰 『1984』, 77년째 낡지 않는 감시의 설계도",
       "subtitle": "1949년 출간, 제목 유래의 경쟁설, 디스토피아 3부작의 구분까지. 11분 해설 영상을 출발점 삼아 확인된 사실로 읽는다.",
