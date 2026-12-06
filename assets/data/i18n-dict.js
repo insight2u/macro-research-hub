@@ -2137,7 +2137,7 @@ var CHAR_ALT = {"en":"Character in regional attire","zh":"\u8eab\u7740\u5730\u53
 var GREET = {"ko":["\uc548\ub155\ud558\uc138\uc694","ko-KR"],"en":["Hello","en-US"],"zh":["\u4f60\u597d","zh-CN"],"ja":["\u3053\u3093\u306b\u3061\u306f","ja-JP"],"es":["Hola","es-ES"],"ru":["\u0417\u0434\u0440\u0430\u0432\u0441\u0442\u0432\u0443\u0439\u0442\u0435","ru-RU"],"ar":["\u0645\u0631\u062d\u0628\u0627","ar-SA"],"sw":["Habari","sw-KE"]};
 var greetAudio = null;
 var LANGCAST = {
-  "ko": {"links": [{"t": "DailyShot 한국어 채널", "u": "https://www.youtube.com/@(private)"}], "pending": ""},
+  "ko": {"links": [{"t": "DailyShot 한국어 채널", "u": "https://www.youtube.com/@youngsun1976"}], "pending": ""},
   "en": {"links": [{"t": "DailyShot English 01", "u": "https://youtu.be/yRlifvJgfQk"}, {"t": "DailyShot English 02", "u": "https://youtu.be/pC48ZZTR8MY"}, {"t": "DailyShot English 03", "u": "https://youtu.be/A_zUpy_0dVk"}], "pending": ""},
   "ja": {"links": [{"t": "DailyShot 日本語 01", "u": "https://youtu.be/k7AHVB0yGf8"}, {"t": "DailyShot 日本語 02", "u": "https://youtu.be/uTN5Tx3Rej0"}], "pending": ""},
   "zh": {"links": [{"t": "DailyShot 中文 01", "u": "https://youtu.be/AbCHCzlJ158"}], "pending": ""},

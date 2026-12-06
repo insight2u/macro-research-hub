@@ -10,6 +10,9 @@
  "en": {
   "title": "Editorial cartoon: rails tied in a knot, the last train that cannot leave",
   "line": "At dusk the station clock points to nine, the signal is red, and the rails ahead are tied in a single huge knot.",
-  "meaning": "Commentary and symbolic satire on the announced rail strike (9 a.m. on the 10th) with final talks due on the 8th: the knotted rails are the deadlocked talks, nine o'clock is the strike hour, dusk is the last train. Figures and scenes are symbolic, not actual statements. DailyShot original."
+  "meaning": "Commentary and symbolic satire on the announced rail strike (9 a.m. on the 10th) with final talks due on the 8th: the knotted rails are the deadlocked talks, nine o'clock is the strike hour, dusk is the last train. Figures and scenes are symbolic, not actual statements. DailyShot original.",
+  "heading": "12/6 · Editorial cartoon",
+  "image": "https://insight2u.github.io/macro-research-hub/assets/graphics/cartoon-20261206.jpg",
+  "href": "archive/2026-12-06-cartoon.html"
  }
 };;const f=document.getElementById('nr-daily-cartoon');if(!f)return;let last='';function apply(){const l=document.documentElement.dataset.lang||'ko';if(last===l)return;last=l;const z=D[l]||D.en;f.lang=l;const h=f.querySelector('h2'),badge=h.querySelector('span');h.replaceChildren();if(badge)h.append(badge);h.append(z.heading);const a=f.querySelector('.today-cartoon-open');a.href=z.href;a.querySelector('img').src=z.image;a.querySelector('img').alt=z.title;const c=f.querySelector('figcaption');c.querySelector('strong').textContent=z.title;const p=c.querySelectorAll('p');p[0].textContent=z.line;p[1].textContent=z.meaning;}new MutationObserver(apply).observe(document.documentElement,{attributes:true,attributeFilter:['data-lang']});apply();})();
