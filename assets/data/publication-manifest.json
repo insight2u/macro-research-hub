@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-07",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-07T07:45:58+09:00",
+  "updated_at": "2026-12-07T07:47:49+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 13,
@@ -1068,7 +1068,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "아침 브리핑",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-morning-briefing-en",
@@ -1080,7 +1080,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "아침 브리핑",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-morning-briefing-ja",
@@ -1092,7 +1092,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "아침 브리핑",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-morning-briefing-zh",
@@ -1104,7 +1104,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "아침 브리핑",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-morning-briefing-es",
@@ -1116,7 +1116,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "아침 브리핑",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-income-between-growth-ko",
@@ -1128,7 +1128,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "경제 체온계",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-income-between-growth-en",
@@ -1140,7 +1140,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "경제 체온계",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-income-between-growth-ja",
@@ -1152,7 +1152,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "경제 체온계",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-income-between-growth-zh",
@@ -1164,7 +1164,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "경제 체온계",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-income-between-growth-es",
@@ -1176,7 +1176,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "경제 체온계",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-robot-data-before-motion-ko",
@@ -1188,7 +1188,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "공장장 보고",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-robot-data-before-motion-en",
@@ -1200,7 +1200,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "공장장 보고",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-robot-data-before-motion-ja",
@@ -1212,7 +1212,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "공장장 보고",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-robot-data-before-motion-zh",
@@ -1224,7 +1224,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "공장장 보고",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-robot-data-before-motion-es",
@@ -1236,7 +1236,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "공장장 보고",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-internal-sales-denominator-ko",
@@ -1248,7 +1248,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "재벌집의 도박판",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-internal-sales-denominator-en",
@@ -1260,7 +1260,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "재벌집의 도박판",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-internal-sales-denominator-ja",
@@ -1272,7 +1272,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "재벌집의 도박판",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-internal-sales-denominator-zh",
@@ -1284,7 +1284,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "재벌집의 도박판",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-internal-sales-denominator-es",
@@ -1296,7 +1296,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "재벌집의 도박판",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-consumption-buffer-ko",
@@ -1308,7 +1308,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "트렌드人체크카드",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-consumption-buffer-en",
@@ -1320,7 +1320,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "트렌드人체크카드",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-consumption-buffer-ja",
@@ -1332,7 +1332,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "트렌드人체크카드",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-consumption-buffer-zh",
@@ -1344,7 +1344,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "트렌드人체크카드",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-consumption-buffer-es",
@@ -1356,7 +1356,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "트렌드人체크카드",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-museum-two-records-ko",
@@ -1368,7 +1368,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "도파민성애자",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-museum-two-records-en",
@@ -1380,7 +1380,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "도파민성애자",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-museum-two-records-ja",
@@ -1392,7 +1392,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "도파민성애자",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-museum-two-records-zh",
@@ -1404,7 +1404,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "도파민성애자",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-museum-two-records-es",
@@ -1416,7 +1416,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "도파민성애자",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-book-algorithm-disobedience-ko",
@@ -1428,7 +1428,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "Today's Bookz (책소개)",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-book-algorithm-disobedience-en",
@@ -1440,7 +1440,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "Today's Bookz (책소개)",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-book-algorithm-disobedience-ja",
@@ -1452,7 +1452,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "Today's Bookz (책소개)",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-book-algorithm-disobedience-zh",
@@ -1464,7 +1464,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "Today's Bookz (책소개)",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-book-algorithm-disobedience-es",
@@ -1476,7 +1476,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "Today's Bookz (책소개)",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-rider-reissue-not-new-series-ko",
@@ -1488,7 +1488,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "초합금의 변신은 무죄 / 드래곤볼을 삼킨 요술공주 (망가/특촬)",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-rider-reissue-not-new-series-en",
@@ -1500,7 +1500,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "초합금의 변신은 무죄 / 드래곤볼을 삼킨 요술공주 (망가/특촬)",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-rider-reissue-not-new-series-ja",
@@ -1512,7 +1512,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "초합금의 변신은 무죄 / 드래곤볼을 삼킨 요술공주 (망가/특촬)",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-rider-reissue-not-new-series-zh",
@@ -1524,7 +1524,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "초합금의 변신은 무죄 / 드래곤볼을 삼킨 요술공주 (망가/특촬)",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-rider-reissue-not-new-series-es",
@@ -1536,7 +1536,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "초합금의 변신은 무죄 / 드래곤볼을 삼킨 요술공주 (망가/특촬)",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-three-finance-locks-ko",
@@ -1548,7 +1548,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "마이다스의 Z-Tech",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-three-finance-locks-en",
@@ -1560,7 +1560,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "마이다스의 Z-Tech",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-three-finance-locks-ja",
@@ -1572,7 +1572,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "마이다스의 Z-Tech",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-three-finance-locks-zh",
@@ -1584,7 +1584,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "마이다스의 Z-Tech",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-three-finance-locks-es",
@@ -1596,7 +1596,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "마이다스의 Z-Tech",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-impeachment-verbs-ko",
@@ -1608,7 +1608,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "여의도 한 입, 외교 한 접시",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-impeachment-verbs-en",
@@ -1620,7 +1620,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "여의도 한 입, 외교 한 접시",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-impeachment-verbs-ja",
@@ -1632,7 +1632,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "여의도 한 입, 외교 한 접시",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-impeachment-verbs-zh",
@@ -1644,7 +1644,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "여의도 한 입, 외교 한 접시",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-impeachment-verbs-es",
@@ -1656,7 +1656,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "여의도 한 입, 외교 한 접시",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-ai-world-growth-condition-ko",
@@ -1668,7 +1668,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "돈 벌러 세계속으로",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-ai-world-growth-condition-en",
@@ -1680,7 +1680,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "돈 벌러 세계속으로",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-ai-world-growth-condition-ja",
@@ -1692,7 +1692,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "돈 벌러 세계속으로",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-ai-world-growth-condition-zh",
@@ -1704,7 +1704,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "돈 벌러 세계속으로",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-ai-world-growth-condition-es",
@@ -1716,7 +1716,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "돈 벌러 세계속으로",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-automated-decision-questions-ko",
@@ -1728,7 +1728,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "라이프人정글",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-automated-decision-questions-en",
@@ -1740,7 +1740,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "라이프人정글",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-automated-decision-questions-ja",
@@ -1752,7 +1752,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "라이프人정글",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-automated-decision-questions-zh",
@@ -1764,7 +1764,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "라이프人정글",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-automated-decision-questions-es",
@@ -1776,7 +1776,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/actions/runs/46073995281",
       "section": "라이프人정글",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "report-2026-11-28-classics-time-anger-distance-people-zh",
@@ -2779,7 +2779,7 @@
       "language": "ko",
       "status": "published",
       "section": "도파민성애자(문화)",
-      "modified_at": "2026-12-07T07:38:37+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "2026-11-30-morning-briefing-ko",
@@ -2856,7 +2856,7 @@
       "language": "ko",
       "status": "published",
       "section": "마이다스의 Z-Tech",
-      "modified_at": "2026-12-07T07:38:37+09:00"
+      "modified_at": "2026-12-07T07:47:49+09:00"
     },
     {
       "id": "2026-12-01-morning-briefing-ko",
@@ -4284,7 +4284,7 @@
     "article_pages": 358,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-07T07:45:58+09:00",
+  "last_content_modified_at": "2026-12-07T07:47:49+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
