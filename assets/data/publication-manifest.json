@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-07",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-07T04:51:30+09:00",
+  "updated_at": "2026-12-07T05:33:24+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 10,
@@ -4003,7 +4003,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-07T04:51:30+09:00",
+      "modified_at": "2026-12-07T05:33:24+09:00",
       "section": "도파민성애자"
     },
     {
@@ -4058,7 +4058,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-07T03:48:28+09:00",
+      "modified_at": "2026-12-07T04:54:15+09:00",
       "section": "SPECIAL NEWS"
     },
     {
@@ -4113,7 +4113,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-07T03:48:28+09:00",
+      "modified_at": "2026-12-07T04:54:15+09:00",
       "section": "SPECIAL NEWS"
     },
     {
@@ -4201,7 +4201,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-07T03:48:28+09:00",
+      "modified_at": "2026-12-07T05:33:24+09:00",
       "section": "도파민성애자"
     },
     {
@@ -4251,7 +4251,7 @@
     "article_pages": 355,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-07T04:51:30+09:00",
+  "last_content_modified_at": "2026-12-07T05:33:24+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
