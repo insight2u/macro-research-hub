@@ -23,7 +23,7 @@ s,n=re.subn(r'/\* RSS_SNAPSHOT_START \*/.*?/\* RSS_SNAPSHOT_END \*/',lambda m:bl
 (ROOT/'assets/data/broadcast-rss-snapshot.json').write_text(json.dumps(dict(source_url=URL,updated_at=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).isoformat(),items=items),ensure_ascii=False,indent=2)+'\n')
 # Update the no-script fallback and cache key together with the feed snapshot.
 import html
-p=ROOT/'index.html';s=p.read_text();x=items[0]
+p=ROOT/'index.html';s=p.read_text();x=next((e for e in items if '브리핑' in e['title']),items[0])
 fallback='<p id="youtube-static-fallback">최신 확인 회차 · '+x['date']+' · <a href="'+x['url']+'" rel="noopener" target="_blank">'+html.escape(x['title'])+'</a>. 플레이어가 열리지 않으면 이 링크로 시청하세요.</p>'
 s=re.sub(r'<p id="youtube-static-fallback">.*?</p>',lambda m:fallback,s,count=1,flags=re.S)
 stamp=datetime.datetime.now().strftime('%Y%m%d%H%M')
