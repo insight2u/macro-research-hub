@@ -5,8 +5,8 @@
   "updated_at": "2026-12-07T05:38:09+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 12,
-    "article_pages_published": 12,
+    "article_topics_published": 13,
+    "article_pages_published": 13,
     "languages": [
       "ko",
       "en",
@@ -4258,6 +4258,17 @@
       "status": "published",
       "modified_at": "2026-12-07T05:38:09+09:00",
       "section": "경제 체온계"
+    },
+    {
+      "id": "2026-12-07-todays-book-shin-hanyang-gyenmunrok-ko",
+      "date": "2026-12-07",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-07-todays-book-shin-hanyang-gyenmunrok-ko.html",
+      "published_at": "2026-12-07T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": null,
+      "section": "Today's Bookz"
     }
   ],
   "release_state": "published_verified",
@@ -4269,8 +4280,8 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 357,
-    "article_pages": 357,
+    "article_topics": 358,
+    "article_pages": 358,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
   "last_content_modified_at": "2026-12-07T05:38:09+09:00",
