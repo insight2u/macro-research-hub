@@ -83,5 +83,3 @@ table td:last-child{min-width:5.5em}
 ::selection{background:#f0e2c2}
 @media(max-width:640px){.card{padding:28px 20px;border-radius:16px}h1{font-size:30px}.kpis{grid-template-columns:1fr 1fr}}
 @media print{header.top,.nav{display:none}body{background:#fff}.card{box-shadow:none;border:0;padding:0}}
-
-@media (max-width:640px){.tw table{min-width:560px}}
