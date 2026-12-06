@@ -20,8 +20,8 @@ for f in sys.argv[1:]:
       '<p style="margin:6px 0">'+esc+'</p>'
       '<p style="margin:6px 0"><a href="https://www.facebook.com/sharer/sharer.php?u='+enc+'" target="_blank" rel="noopener">페이스북에 공유</a> · '
       '<a href="'+url+'" onclick="if(navigator.clipboard){navigator.clipboard.writeText(this.href);this.textContent=\'복사됨\';return false}">링크 복사</a></p></aside>')
-    lm=re.search(r'<p class="lead">.*?</p>',s,re.S)
-    if not lm: skipped.append(f+' (no lead)');continue
+    lm=re.search(r'<p class="lead">.*?</p>',s,re.S) or re.search(r'<section class="reader-importance">.*?</section>',s,re.S) or re.search(r'</figure>',s,re.S) or re.search(r'<p>.*?</p>',s,re.S)
+    if not lm: skipped.append(f+' (no anchor)');continue
     s=s[:lm.end()]+block+s[lm.end():]
     open(f,'w').write(s);done.append(f)
 print('inserted:',len(done));print('skipped:',len(skipped))
