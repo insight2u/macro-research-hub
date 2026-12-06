@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-06",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-06T11:47:45+09:00",
+  "updated_at": "2026-12-06T12:16:59+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 8,
-    "article_pages_published": 8,
+    "article_topics_published": 10,
+    "article_pages_published": 10,
     "languages": [
       "ko",
       "en",
@@ -3939,6 +3939,28 @@
       "status": "published",
       "modified_at": "2026-12-06T11:47:45+09:00",
       "section": "네 생각, 내 생각, 우리 생각"
+    },
+    {
+      "id": "2026-12-06-housing-songpa-buyers-gone-els-jamsil-ko",
+      "date": "2026-12-06",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-06-housing-songpa-buyers-gone-els-jamsil-ko.html",
+      "published_at": "2026-12-06T15:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-06T12:16:59+09:00",
+      "section": "의식주 솔루션(소득 투자)"
+    },
+    {
+      "id": "2026-12-06-housing-reconstruction-levy-far-floor-ratio-ko",
+      "date": "2026-12-06",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-06-housing-reconstruction-levy-far-floor-ratio-ko.html",
+      "published_at": "2026-12-06T15:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-06T12:16:59+09:00",
+      "section": "의식주 솔루션(소득 투자)"
     }
   ],
   "release_state": "published_verified",
@@ -3950,11 +3972,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 328,
-    "article_pages": 328,
+    "article_topics": 330,
+    "article_pages": 330,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-06T11:47:45+09:00",
+  "last_content_modified_at": "2026-12-06T12:16:59+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
