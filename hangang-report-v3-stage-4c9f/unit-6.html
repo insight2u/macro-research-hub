@@ -34,7 +34,57 @@ footer{max-width:900px;margin:0 auto;padding:0 20px 44px;font-size:13px;color:#7
 .pg .url{word-break:break-all}.eyebrow{font-size:12px;color:#b48845;letter-spacing:.12em}
 .row{display:flex;gap:10px;margin:.5em 0;border:1px solid #e2dccf;border-radius:8px;background:#faf7f0}.row>div{flex:1;padding:6px 12px;min-width:0}@media(max-width:640px){.row{flex-direction:column}}
 .row p,.pg p,td,th{overflow-wrap:anywhere}.row>div{overflow:hidden}
-</style><link rel="stylesheet" href="../assets/spacing-token.css?v=20261205"></head><body>
+
+/* v6 design layer */
+:root{--ink:#1d1d1f;--mut:#6e6e73;--line:#e5e1d8;--gold:#b48845;--teal:#076c71;--paper:#f6f4ee}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:linear-gradient(180deg,#f6f4ee 0,#ebe7dd 100%);color:var(--ink);font-size:17px;line-height:1.85;letter-spacing:-.012em;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+header.top{position:sticky;top:0;z-index:10;max-width:none;margin:0;padding:12px max(20px,calc((100% - 900px)/2 + 20px));background:rgba(246,244,238,.82);-webkit-backdrop-filter:saturate(180%) blur(14px);backdrop-filter:saturate(180%) blur(14px);border-bottom:1px solid rgba(0,0,0,.06)}
+header.top b{font-size:12.5px;letter-spacing:.16em;color:var(--ink)}
+header.top a{font-weight:500}
+main{margin-top:26px}
+.card{border-radius:20px;padding:56px 56px 48px;box-shadow:0 1px 2px rgba(0,0,0,.04),0 18px 50px -20px rgba(60,45,20,.22);border:1px solid rgba(0,0,0,.04)}
+h1{font-size:44px;line-height:1.18;letter-spacing:-.035em;font-weight:800}
+h2{font-size:23px;letter-spacing:-.02em;border-top:1px solid var(--line);position:relative;padding-top:1.1em}
+h2::before{content:"";position:absolute;left:0;top:-1px;width:56px;height:3px;background:var(--gold);border-radius:2px}
+.pg h3{font-size:18px;letter-spacing:-.015em}
+.kicker,.eyebrow{font-weight:600;color:var(--gold);letter-spacing:.14em;text-transform:uppercase}
+.sub{font-size:16px;color:var(--mut)}
+.lead,.callout{background:linear-gradient(180deg,#fbf9f3,#f7f3e9);border:1px solid #eee6d3;border-left:4px solid var(--gold);border-radius:12px;padding:16px 20px}
+.cover{border-radius:16px;box-shadow:0 14px 40px -18px rgba(0,0,0,.35)}
+.tw{border:1px solid var(--line);border-radius:12px;overflow:auto}
+table{border-collapse:separate;border-spacing:0;font-size:14.5px;line-height:1.6}
+th,td{border:0;border-bottom:1px solid var(--line);padding:10px 14px}
+th{background:#f3efe6;font-weight:700;font-size:13px;letter-spacing:.02em;color:#4a4439;position:sticky;top:0}
+tr:last-child td{border-bottom:0}
+tbody tr:nth-child(even) td{background:#fcfbf8}
+.row{border-radius:12px;border-color:var(--line);background:#fbf9f3}
+a{text-underline-offset:3px;text-decoration-color:rgba(7,108,113,.35);text-decoration-thickness:1px}
+a:hover{text-decoration-color:var(--teal)}
+.toc li{border-radius:14px;border-color:var(--line);transition:transform .18s ease,box-shadow .18s ease}
+.toc li:hover{transform:translateY(-2px);box-shadow:0 10px 26px -14px rgba(60,45,20,.35)}
+.toc a{padding:16px 20px;align-items:center}
+.toc b{font-size:20px;min-width:1.8em;color:var(--gold);font-weight:800}
+.toc small{color:var(--mut)}
+.nav a{border-radius:12px;border-color:var(--line);font-weight:600;transition:background .15s}
+.nav a:hover{background:#f6f2e8}
+.pg{border-top:1px solid var(--line);position:relative;margin-top:44px;padding-top:14px}
+.pg::before{content:"";position:absolute;left:0;top:-1px;width:56px;height:3px;background:var(--gold);border-radius:2px}
+.pgn{font-weight:600;color:#a39a88}
+.src{color:var(--mut)}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:2px 9px;border-radius:99px;background:#eaf3f3;color:var(--teal);margin-right:6px;vertical-align:1px}
+.tag.w{background:#fbf0dc;color:#8a5a12}.tag.g{background:#eee;color:#555}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:18px 0}
+.kpi{border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:#fbf9f3}
+.kpi b{display:block;font-size:26px;letter-spacing:-.03em;line-height:1.2}.kpi span{font-size:13px;color:var(--mut)}
+footer{color:var(--mut)}
+.pg h2{border-top:0;padding-top:.2em;margin-top:.6em}.pg h2::before{display:none}
+td:first-child{min-width:6.5em}.tag{white-space:nowrap}
+table td:last-child{min-width:5.5em}
+::selection{background:#f0e2c2}
+@media(max-width:640px){.card{padding:28px 20px;border-radius:16px}h1{font-size:30px}.kpis{grid-template-columns:1fr 1fr}}
+@media print{header.top,.nav{display:none}body{background:#fff}.card{box-shadow:none;border:0;padding:0}}
+</style></head><body>
 <header class="top"><b>DAILYSHOT MACRO RESEARCH</b><a href="../?lang=ko">매거진 홈</a></header>
 <main><div class="card"><div class="kicker">DailyShot Macro Research · 별책 4 자산시장 · 제6편/10</div><h1>원문 대조 R1~R8</h1><p class="sub">제6편 · 원본 59~74쪽 / 전체 133쪽 · 2026년 11월 기준 · 확인·가정·미확인을 구분해 읽으십시오</p><section class="pg" id="p59"><div class="pgn">원본 59 / 133쪽</div>
 <h2>읽기 전에 · 남은 근거 확인</h2>
@@ -103,7 +153,7 @@ footer{max-width:900px;margin:0 auto;padding:0 20px 44px;font-size:13px;color:#7
 <h3>층수·규모에 따른 값</h3>
 <p class="">20층 미만, 건축연면적5천㎡미만:평균335엔, 중앙2/3범위235~430엔. 5천~1만㎡미만:평균252엔,170~320엔. 1만~2만㎡미만:평균271엔,200~330엔. 2만㎡이상:평균255엔,190~325엔. 20층이상:평균338엔,240~410엔. 기계식주차장분은 별도입니다.</p>
 <h3>한국의 월부담과 비교하는 방법</h3>
-<p class="">한국의580원은2015연구391원을 후대물가로 보정한 기사추산입니다. 초고층4~5배는전문가의견입니다. 법정일률단가가아니며35~40층구상에 자동 적용하지 않습니다. 75쪽과 말미 출처 대조를 참고합니다.</p>
+<p class="">한국의580원은2015연구391원을 후대물가로 보정한 기사추산입니다. 초고층4~5배는전문가의견입니다. 법정일률단가가아니며35~40층구상에 자동적용하지않습니다.75쪽과말미출처대조를참고합니다.</p>
 <h3>핵심 참고자료</h3>
 <p class="">국토교통성「맨션 수선적립금 가이드라인」2024.6개정 <a class="url" href="https://www.mlit.go.jp/jutakukentiku/house/content/001747009.pdf" target="_blank" rel="noopener">https://www.mlit.go.jp/jutakukentiku/house/content/001747009.pdf</a> 해당 표 원본은73쪽에 붙였습니다. 250~330엔을 보편기준처럼 쓴 기존 문구를 대체합니다.</p>
 </section><section class="pg" id="p66"><div class="pgn">원본 66 / 133쪽</div>

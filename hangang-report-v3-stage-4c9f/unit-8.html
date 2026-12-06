@@ -34,7 +34,57 @@ footer{max-width:900px;margin:0 auto;padding:0 20px 44px;font-size:13px;color:#7
 .pg .url{word-break:break-all}.eyebrow{font-size:12px;color:#b48845;letter-spacing:.12em}
 .row{display:flex;gap:10px;margin:.5em 0;border:1px solid #e2dccf;border-radius:8px;background:#faf7f0}.row>div{flex:1;padding:6px 12px;min-width:0}@media(max-width:640px){.row{flex-direction:column}}
 .row p,.pg p,td,th{overflow-wrap:anywhere}.row>div{overflow:hidden}
-</style><link rel="stylesheet" href="../assets/spacing-token.css?v=20261205"></head><body>
+
+/* v6 design layer */
+:root{--ink:#1d1d1f;--mut:#6e6e73;--line:#e5e1d8;--gold:#b48845;--teal:#076c71;--paper:#f6f4ee}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:linear-gradient(180deg,#f6f4ee 0,#ebe7dd 100%);color:var(--ink);font-size:17px;line-height:1.85;letter-spacing:-.012em;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+header.top{position:sticky;top:0;z-index:10;max-width:none;margin:0;padding:12px max(20px,calc((100% - 900px)/2 + 20px));background:rgba(246,244,238,.82);-webkit-backdrop-filter:saturate(180%) blur(14px);backdrop-filter:saturate(180%) blur(14px);border-bottom:1px solid rgba(0,0,0,.06)}
+header.top b{font-size:12.5px;letter-spacing:.16em;color:var(--ink)}
+header.top a{font-weight:500}
+main{margin-top:26px}
+.card{border-radius:20px;padding:56px 56px 48px;box-shadow:0 1px 2px rgba(0,0,0,.04),0 18px 50px -20px rgba(60,45,20,.22);border:1px solid rgba(0,0,0,.04)}
+h1{font-size:44px;line-height:1.18;letter-spacing:-.035em;font-weight:800}
+h2{font-size:23px;letter-spacing:-.02em;border-top:1px solid var(--line);position:relative;padding-top:1.1em}
+h2::before{content:"";position:absolute;left:0;top:-1px;width:56px;height:3px;background:var(--gold);border-radius:2px}
+.pg h3{font-size:18px;letter-spacing:-.015em}
+.kicker,.eyebrow{font-weight:600;color:var(--gold);letter-spacing:.14em;text-transform:uppercase}
+.sub{font-size:16px;color:var(--mut)}
+.lead,.callout{background:linear-gradient(180deg,#fbf9f3,#f7f3e9);border:1px solid #eee6d3;border-left:4px solid var(--gold);border-radius:12px;padding:16px 20px}
+.cover{border-radius:16px;box-shadow:0 14px 40px -18px rgba(0,0,0,.35)}
+.tw{border:1px solid var(--line);border-radius:12px;overflow:auto}
+table{border-collapse:separate;border-spacing:0;font-size:14.5px;line-height:1.6}
+th,td{border:0;border-bottom:1px solid var(--line);padding:10px 14px}
+th{background:#f3efe6;font-weight:700;font-size:13px;letter-spacing:.02em;color:#4a4439;position:sticky;top:0}
+tr:last-child td{border-bottom:0}
+tbody tr:nth-child(even) td{background:#fcfbf8}
+.row{border-radius:12px;border-color:var(--line);background:#fbf9f3}
+a{text-underline-offset:3px;text-decoration-color:rgba(7,108,113,.35);text-decoration-thickness:1px}
+a:hover{text-decoration-color:var(--teal)}
+.toc li{border-radius:14px;border-color:var(--line);transition:transform .18s ease,box-shadow .18s ease}
+.toc li:hover{transform:translateY(-2px);box-shadow:0 10px 26px -14px rgba(60,45,20,.35)}
+.toc a{padding:16px 20px;align-items:center}
+.toc b{font-size:20px;min-width:1.8em;color:var(--gold);font-weight:800}
+.toc small{color:var(--mut)}
+.nav a{border-radius:12px;border-color:var(--line);font-weight:600;transition:background .15s}
+.nav a:hover{background:#f6f2e8}
+.pg{border-top:1px solid var(--line);position:relative;margin-top:44px;padding-top:14px}
+.pg::before{content:"";position:absolute;left:0;top:-1px;width:56px;height:3px;background:var(--gold);border-radius:2px}
+.pgn{font-weight:600;color:#a39a88}
+.src{color:var(--mut)}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:2px 9px;border-radius:99px;background:#eaf3f3;color:var(--teal);margin-right:6px;vertical-align:1px}
+.tag.w{background:#fbf0dc;color:#8a5a12}.tag.g{background:#eee;color:#555}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:18px 0}
+.kpi{border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:#fbf9f3}
+.kpi b{display:block;font-size:26px;letter-spacing:-.03em;line-height:1.2}.kpi span{font-size:13px;color:var(--mut)}
+footer{color:var(--mut)}
+.pg h2{border-top:0;padding-top:.2em;margin-top:.6em}.pg h2::before{display:none}
+td:first-child{min-width:6.5em}.tag{white-space:nowrap}
+table td:last-child{min-width:5.5em}
+::selection{background:#f0e2c2}
+@media(max-width:640px){.card{padding:28px 20px;border-radius:16px}h1{font-size:30px}.kpis{grid-template-columns:1fr 1fr}}
+@media print{header.top,.nav{display:none}body{background:#fff}.card{box-shadow:none;border:0;padding:0}}
+</style></head><body>
 <header class="top"><b>DAILYSHOT MACRO RESEARCH</b><a href="../?lang=ko">매거진 홈</a></header>
 <main><div class="card"><div class="kicker">DailyShot Macro Research · 별책 4 자산시장 · 제8편/10</div><h1>원문 대조 R15~R19</h1><p class="sub">제8편 · 원본 91~105쪽 / 전체 133쪽 · 2026년 11월 기준 · 확인·가정·미확인을 구분해 읽으십시오</p><section class="pg" id="p91"><div class="pgn">원본 91 / 133쪽</div>
 <h2>R15 · 참고자료 수록과 남은 대조</h2>
@@ -126,17 +176,17 @@ footer{max-width:900px;margin:0 auto;padding:0 20px 44px;font-size:13px;color:#7
 <h3>7. 피난시설</h3>
 <div class="tw"><table><tr><th>구분</th><th>공사종별</th><th>수선방법</th><th>수선주기 (년)</th><th>수선율 (%)</th><th>비고</th></tr><tr><td>피난시설</td><td>1) 방화문 2) 옥상 비상문 자동 개폐장치</td><td>전면교체 부분수선 전면교체</td><td>15 5 15</td><td>100 30 100</td><td>공용부분에 설치되는 경우만 해당</td></tr></table></div>
 </section><section class="pg" id="p96"><div class="pgn">원본 96 / 133쪽</div>
-<p><img class="cover" src="https://lh3.googleusercontent.com/d/19mKjXkMMlKihjztsZ73kytceSsnZZyx7" alt="원본 96쪽 이미지" loading="lazy"></p>
+<p><img class="cover" src="img/p96-000.jpg" alt="원본 96쪽 이미지" loading="lazy"></p>
 <p class="sm">공적 열람 화면 | 원본증명서 아님 | 2026.11.30 | 현행서울조례 / 토지이음 건축물정보</p>
 </section><section class="pg" id="p97"><div class="pgn">원본 97 / 133쪽</div>
-<p><img class="cover" src="https://lh3.googleusercontent.com/d/1FtPVzOWOpDI-pAN3rwax7JW4BxyomYQ6" alt="원본 97쪽 이미지" loading="lazy"></p>
+<p><img class="cover" src="img/p97-000.jpg" alt="원본 97쪽 이미지" loading="lazy"></p>
 <p class="sm">공적 열람 화면 | 원본증명서 아님 | 2026.11.30 | 현행서울조례 / 토지이음 건축물정보</p>
 </section><section class="pg" id="p98"><div class="pgn">원본 98 / 133쪽</div>
 <h2>R16 · 구상자료의 위치와 읽는 법</h2>
 <p class="">독립적으로 판단을 돕는 참고자료</p>
 <p class="">제공된21쪽자료와 음성전사를 전부 대조했습니다. 작성자·주민단체의 공식채택·행정기관의 승인 여부는 확인되지 않았습니다. 공식계획이 아니라 배치·공공기여·수지를 함께 생각하기 위한 제안자료로 다룹니다. 이 보고서는 기존보고서를 비판하려는 것이 아니라 각자 처한 상황에서 합리적 결정을 내릴 수 있도록 독립적으로 근거와 계산을 갱신하기 위한 자료입니다.</p>
 <p class="">원본1~5쪽: 장점은 대안으로, 수치는 가정으로</p>
-<p class="">1쪽 투시도와2쪽의2억원대·290~300%는 완성된사업이 아닌 구상입니다. 2쪽 총 1,050~1,180세대는 895 대비 순증155~285로, 표기160~300과 다릅니다.3쪽배관노후는 실제교체이력과 구분합니다. 4쪽 균등배치 790세대·심의 전면 부결은 설계모델 없이는 입증되지 않습니다.5쪽저층·고층차등배치는 다른배치와 비교할 대안으로 남깁니다.</p>
+<p class="">1쪽 투시도와2쪽의2억원대·290~300%는 완성된사업이 아닌 구상입니다.2쪽총1,050~1,180세대는895대비 순증155~285로, 표기160~300과 다릅니다.3쪽배관노후는 실제교체이력과 구분합니다.4쪽균등배치790세대·심의전면부결은 설계모델 없이는 입증되지 않습니다.5쪽저층·고층차등배치는 다른배치와 비교할 대안으로 남깁니다.</p>
 <p class="">원본7~10쪽: 조망과 공공기여</p>
 <p class="">전세대조망은 방위·층·주변건물 검토 전 보장할 수 없습니다. 보정계수·기부채납·결합개발의 대상과 계산은 각각 확인해야 하며 인센티브를 단순덧셈하지 않습니다. 입체시설기부도 건설·운영비와 사용권 문제가 있습니다. 단지내배치조정과 다른구역에 용적률권리매각은 서로 다른 절차입니다. 미승인 TDR수입을 확정수지에 넣지 않습니다.</p>
 <p class="">핵심 참고자료</p>
@@ -146,7 +196,7 @@ footer{max-width:900px;margin:0 auto;padding:0 20px 44px;font-size:13px;color:#7
 <p class="">원본6쪽 산식의 범위</p>
 <p class="">제공자료의 가정은 H=7.5+D×tan27°입니다.60m→38.07m,120m→68.64m,220m→119.60m로 계산은 맞습니다. 그러나 같은쪽 하단의36~40층이 모두 들어간다는 결론은 이 산식에서 바로 나오지 않습니다.</p>
 <p class="">층고3.3m의 단순검산</p>
-<p class="">36층×3.3m=118.8m이므로220m에서의119.6m보다 작습니다.40층×3.3m=132m를 넣으면 필요한 D=(132-7.5)/tan27°=약 244.35m입니다. 45층 148.5m는 약 276.73m, 49층 161.7m는 약 302.63m입니다. 옥탑·구조물·실제 층고를 넣은 건축법상 높이산정은 별개입니다.</p>
+<p class="">36층×3.3m=118.8m이므로220m에서의119.6m보다 작습니다.40층×3.3m=132m를 넣으면 필요한D=(132-7.5)/tan27°=약244.35m입니다.45층148.5m는약276.73m,49층161.7m는약302.63m입니다. 옥탑·구조물·실제 층고를 넣은 건축법상 높이산정은 별개입니다.</p>
 <p class="">수학 검산과 규제확인은 다릅니다</p>
 <p class="">7.5m를 어디서 재는지, 실제 지반고와 성벽의 기준선, 여러방향에서 가장 엄격한 사선, 조망점, 적용거리, 개별심의 완화조건을 확인해야 합니다. 이 산식은 독립보고서의 법적 허용높이 판정이 아닙니다. 실제측량과 종단면 없이 북동측220m라는 거리도 확정하지 않습니다.</p>
 <p class="">원본5·18쪽을 살리는 방법</p>
@@ -160,9 +210,9 @@ footer{max-width:900px;margin:0 auto;padding:0 20px 44px;font-size:13px;color:#7
 <p class="">분류가 같아도 비용이 같지는 않습니다</p>
 <p class="">구조·내풍·내진·피난·양중·공기·지하공사·스카이브리지의 비용은 설계에 따라 달라집니다. 층수가 높으면 비용이 늘수 있다는 방향만으로 880만원과 1,150만원 사이의 차이를 입증하지 못합니다. 35~40층 안에서도 해당 피난·안전요건을 반영한 견적이 필요합니다.</p>
 <p class="">견적 비교에 필요한 기준</p>
-<p class="">원본820만·880만·1,150만원/평은 견적서와 면적표가 제시되지 않았습니다. 공사비3,723·3,995·5,221억원의 적용면적, 부가세, 물가시점, 지하·조경·철거·설계·공공기여 포함범위를 맞춰야 합니다. 공기52개월과 한강조망이 증액분25%만상쇄한다는 값도 산출근거가 필요합니다.</p>
+<p class="">원본820만·880만·1,150만원/평은 견적서와 면적표가 제시되지 않았습니다. 공사비3,723·3,995·5,221억원의 적용면적, 부가세,물가시점,지하·조경·철거·설계·공공기여 포함범위를 맞춰야 합니다. 공기52개월과 한강조망이 증액분25%만상쇄한다는 값도 산출근거가 필요합니다.</p>
 <p class="">핵심 참고자료</p>
-<p class="">건축법2026.2.27시행 열람본제2조➀19호: <a class="url" href="https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&amp;efYd=20260227&amp;lsiSeq=273437" target="_blank" rel="noopener">https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&amp;efYd=20260227&amp;lsiSeq=273437</a> 건축법 시행령 2026.11.12 시행 제2조 15·15의2호: <a class="url" href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1032689403" target="_blank" rel="noopener">https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1032689403</a> 사용자 제공구상자료11·21쪽과 제공음성전사.</p>
+<p class="">건축법2026.2.27시행 열람본제2조➀19호: <a class="url" href="https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&amp;efYd=20260227&amp;lsiSeq=273437" target="_blank" rel="noopener">https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&amp;efYd=20260227&amp;lsiSeq=273437</a> 건축법시행령2026.11.12시행제2조15·15의2호: <a class="url" href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1032689403" target="_blank" rel="noopener">https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1032689403</a> 사용자 제공구상자료11·21쪽과 제공음성전사.</p>
 </section><section class="pg" id="p101"><div class="pgn">원본 101 / 133쪽</div>
 <h2>R19 · 세대수와 수지의 계산조건</h2>
 <p class="">원본12·21쪽 세대수 산식</p>
@@ -170,9 +220,9 @@ footer{max-width:900px;margin:0 auto;padding:0 20px 44px;font-size:13px;color:#7
 <p class="">순증과 일반분양은 다릅니다</p>
 <p class="">1,146~1,186에서895를 빼면251~291은맞습니다. 그러나 일반분양191세대를 정하려면 조합원배정과 공공·임대물량 등의 차감내역이 필요합니다.250%로같은계산을하면 약988세대·순증93세대입니다. 원본14쪽일반분양33세대와의 차이60세대에 대한 배정표는 없습니다.</p>
 <p class="">원본13쪽 합계 검산</p>
-<p class="">일반분양·상가수입 3,137억+조합원 분담 2,596억=5,733억, 공사비 3,995억+기타 사업비·완충 1,738억=5,733억으로 합계는 맞습니다. 2,596억÷89 5=평균2.90056억원입니다. 균형수지는 입력값을채운결과이며 그예산의 적정성이나 개인별부담을 검증한것은 아닙니다.</p>
+<p class="">일반분양·상가수입3,137억+조합원분담2,596억=5,733억,공사비3,995억+기타사업비·완충1,738억=5,733억으로합계는맞습니다.2,596억÷89 5=평균2.90056억원입니다. 균형수지는 입력값을채운결과이며 그예산의 적정성이나 개인별부담을 검증한것은 아닙니다.</p>
 <p class="">분양수입과 개인부담</p>
-<p class="">평당 4,600만원×33평×190세대=2,884.2억원으로, 원본 약 3,000억은 평균면적·세대수의 추가가정이필요합니다. 종전자산평가·비례율·조합원분양가·평형선택·금융비·세금 등을갖춰야 개인별분담금을 산정할수 있습니다. 평균값을32→33평개인의 견적으로 삼지않습니다.</p>
+<p class="">평당4,600만원×33평×190세대=2,884.2억원으로,원본약3,000억은 평균면적·세대수의 추가가정이필요합니다. 종전자산평가·비례율·조합원분양가·평형선택·금융비·세금 등을갖춰야 개인별분담금을 산정할수 있습니다. 평균값을32→33평개인의 견적으로 삼지않습니다.</p>
 <p class="">핵심 참고자료</p>
 <p class="">사용자 제공 구상자료 2·12~14·21쪽, 직접 산술 검산. 토지이음 공적열람 자료 90·97쪽. 발급 건축물대장·실시설계 면적표·감정평가·세부수지·분양확정가는 미확보입니다.</p>
 </section><section class="pg" id="p102"><div class="pgn">원본 102 / 133쪽</div>
@@ -182,7 +232,7 @@ footer{max-width:900px;margin:0 auto;padding:0 20px 44px;font-size:13px;color:#7
 <p class="">원본16쪽: 동을 빼면 무조건 붕괴하나요</p>
 <p class="">토지 분할·동의요건·구역 변경·동별 자산과 기반시설·규모경제를 검토해야 합니다. 한 동 제외만으로 언제나 사업 불가, 남은 동 가격 폭락, 분담금 6억 원 초과라는 결론을 낼 자료는 없습니다. 통합안의 장점은 비교하되 반대자의 선택을 불가능한 것으로 단정하지 않습니다.</p>
 <p class="">원본17쪽: 사전조사는 위험감소입니다</p>
-<p class="">4권역이라는분류만으로 해당필지의 문화층소실이입증되거나 무유물이보장되지는않습니다. 지표·시굴·정밀발굴을구분해야하며 사전조사·협약으로 위험 100% 제거, 차질 없는 착공을 약속할 수 없습니다. 지하1층 대장도 실제 기초 깊이와 문화층 자료를 대체하지 못합니다.</p>
+<p class="">4권역이라는분류만으로 해당필지의 문화층소실이입증되거나 무유물이보장되지는않습니다. 지표·시굴·정밀발굴을구분해야하며 사전조사·협약으로 위험100%제거,차질없는착공을약속할수없습니다. 지하1층대장도실제기초깊이와문화층자료를대체하지못합니다.</p>
 <p class="">원본19~20쪽: 추진일정과 완성투시도</p>
 <p class="">1~90일 측량, 3~6개월 모델, 6~12개월 협의, 12개월 후 구역·조합은 희망 일정입니다. 동의·법정절차·문화유산 조사·보완 심의에 따라 달라집니다. 이미지와 계획이 이미 채택·승인·착공되었다는 뜻은 아닙니다.</p>
 <p class="">핵심 참고자료</p>
@@ -221,12 +271,12 @@ footer{max-width:900px;margin:0 auto;padding:0 20px 44px;font-size:13px;color:#7
 <p class="">주택법시행령36860호(2026.11.24) 별표4의75→70%는2027.1.1부터 시행하며 시행후 허가신청분 적용 부칙을 함께 봅니다.2026.7에 이미</p>
 <p class="">적용되었다는 기사표현을 현재법으로 삼지 않습니다. 세대수증가15%는 상한이지 실제허가물량 보장이 아닙니다.</p>
 <p class="">공사비:월별로 계속 오른 것은 아닙니다</p>
-<p class="">KICT2026.10잠정139.16은 전월 -0.24%·전년 +5.45%입니다. 9월 수정 139.49·8월 수정 139.14입니다. 최근1년의 높아진 원가와 최신월하락을</p>
+<p class="">KICT2026.10잠정139.16은 전월-0.24%·전년+5.45%입니다.9월수정139.49·8월수정139.14입니다. 최근1년의 높아진 원가와 최신월하락을</p>
 <p class="">함께 봅니다. 제공구상의 연3~5%는 별도의 민감도가정이지 이월지수의 연율화가 아닙니다.</p>
 <p class="">연금·고령가구:평균과 모집단</p>
 <p class="">2024연금통계의73.7만원은65세이상 수급자평균이며 수급률은91.2%입니다. 전체65세이상 인구의 평균과</p>
 <p class="">다릅니다.2025고령1인가구245.6만은 사람수가 아닌 가구수이며, 고령자가있는749.5만가구 대비약32.8%는 직접계산입니다.</p>
 <p class="">금리·세금:현재 통계와 개인조건은 다릅니다</p>
-<p class="">한국은행2026.10잠정 신규취급 주담대 평균 4.98%, 고정 5.13%를 11/25 원본에서 확인했습니다. 개인별현재견적이 아닙니다. 종부세법8조</p>
-<p class="">열람의 공제는 1세대 1주택 12억·일반 9억이며, 14억은 정부안보도와 구분합니다. 개인요건·적용연도·개정처리를 따로 확인합니다.</p>
+<p class="">한국은행2026.10잠정 신규취급주담대평균4.98%,고정5.13%를11/25원본에서 확인했습니다. 개인별현재견적이 아닙니다. 종부세법8조</p>
+<p class="">열람의 공제는1세대1주택12억·일반9억이며,14억은 정부안보도와 구분합니다. 개인요건·적용연도·개정처리를 따로 확인합니다.</p>
 </section><h2>이 편의 출처 링크</h2><p class="src">공개 출처만 담았고 2026.12.05 22:04 KST 기준 내용을 확인한 링크입니다. 원문에 주소가 잘려 있거나 접속 확인이 되지 않은 출처는 본문에 텍스트로만 남기고 링크는 생략했습니다.</p><ol><li><a href="https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&amp;efYd=20260227&amp;lsiSeq=273437" target="_blank" rel="noopener">www.law.go.kr</a> <span class="src">www.law.go.kr</span></li><li><a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1032689403" target="_blank" rel="noopener">국가법령정보센터 | 조문정보</a> <span class="src">www.law.go.kr</span></li></ol><div class="nav"><a href="unit-7.html">← 제7편</a><a href="index.html">목차</a><a href="unit-9.html">제9편 →</a></div></div></main><footer>© 2026 DailyShot Macro Research</footer></body></html>

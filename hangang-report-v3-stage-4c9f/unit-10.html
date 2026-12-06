@@ -34,7 +34,57 @@ footer{max-width:900px;margin:0 auto;padding:0 20px 44px;font-size:13px;color:#7
 .pg .url{word-break:break-all}.eyebrow{font-size:12px;color:#b48845;letter-spacing:.12em}
 .row{display:flex;gap:10px;margin:.5em 0;border:1px solid #e2dccf;border-radius:8px;background:#faf7f0}.row>div{flex:1;padding:6px 12px;min-width:0}@media(max-width:640px){.row{flex-direction:column}}
 .row p,.pg p,td,th{overflow-wrap:anywhere}.row>div{overflow:hidden}
-</style><link rel="stylesheet" href="../assets/spacing-token.css?v=20261205"></head><body>
+
+/* v6 design layer */
+:root{--ink:#1d1d1f;--mut:#6e6e73;--line:#e5e1d8;--gold:#b48845;--teal:#076c71;--paper:#f6f4ee}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:linear-gradient(180deg,#f6f4ee 0,#ebe7dd 100%);color:var(--ink);font-size:17px;line-height:1.85;letter-spacing:-.012em;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+header.top{position:sticky;top:0;z-index:10;max-width:none;margin:0;padding:12px max(20px,calc((100% - 900px)/2 + 20px));background:rgba(246,244,238,.82);-webkit-backdrop-filter:saturate(180%) blur(14px);backdrop-filter:saturate(180%) blur(14px);border-bottom:1px solid rgba(0,0,0,.06)}
+header.top b{font-size:12.5px;letter-spacing:.16em;color:var(--ink)}
+header.top a{font-weight:500}
+main{margin-top:26px}
+.card{border-radius:20px;padding:56px 56px 48px;box-shadow:0 1px 2px rgba(0,0,0,.04),0 18px 50px -20px rgba(60,45,20,.22);border:1px solid rgba(0,0,0,.04)}
+h1{font-size:44px;line-height:1.18;letter-spacing:-.035em;font-weight:800}
+h2{font-size:23px;letter-spacing:-.02em;border-top:1px solid var(--line);position:relative;padding-top:1.1em}
+h2::before{content:"";position:absolute;left:0;top:-1px;width:56px;height:3px;background:var(--gold);border-radius:2px}
+.pg h3{font-size:18px;letter-spacing:-.015em}
+.kicker,.eyebrow{font-weight:600;color:var(--gold);letter-spacing:.14em;text-transform:uppercase}
+.sub{font-size:16px;color:var(--mut)}
+.lead,.callout{background:linear-gradient(180deg,#fbf9f3,#f7f3e9);border:1px solid #eee6d3;border-left:4px solid var(--gold);border-radius:12px;padding:16px 20px}
+.cover{border-radius:16px;box-shadow:0 14px 40px -18px rgba(0,0,0,.35)}
+.tw{border:1px solid var(--line);border-radius:12px;overflow:auto}
+table{border-collapse:separate;border-spacing:0;font-size:14.5px;line-height:1.6}
+th,td{border:0;border-bottom:1px solid var(--line);padding:10px 14px}
+th{background:#f3efe6;font-weight:700;font-size:13px;letter-spacing:.02em;color:#4a4439;position:sticky;top:0}
+tr:last-child td{border-bottom:0}
+tbody tr:nth-child(even) td{background:#fcfbf8}
+.row{border-radius:12px;border-color:var(--line);background:#fbf9f3}
+a{text-underline-offset:3px;text-decoration-color:rgba(7,108,113,.35);text-decoration-thickness:1px}
+a:hover{text-decoration-color:var(--teal)}
+.toc li{border-radius:14px;border-color:var(--line);transition:transform .18s ease,box-shadow .18s ease}
+.toc li:hover{transform:translateY(-2px);box-shadow:0 10px 26px -14px rgba(60,45,20,.35)}
+.toc a{padding:16px 20px;align-items:center}
+.toc b{font-size:20px;min-width:1.8em;color:var(--gold);font-weight:800}
+.toc small{color:var(--mut)}
+.nav a{border-radius:12px;border-color:var(--line);font-weight:600;transition:background .15s}
+.nav a:hover{background:#f6f2e8}
+.pg{border-top:1px solid var(--line);position:relative;margin-top:44px;padding-top:14px}
+.pg::before{content:"";position:absolute;left:0;top:-1px;width:56px;height:3px;background:var(--gold);border-radius:2px}
+.pgn{font-weight:600;color:#a39a88}
+.src{color:var(--mut)}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:2px 9px;border-radius:99px;background:#eaf3f3;color:var(--teal);margin-right:6px;vertical-align:1px}
+.tag.w{background:#fbf0dc;color:#8a5a12}.tag.g{background:#eee;color:#555}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:18px 0}
+.kpi{border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:#fbf9f3}
+.kpi b{display:block;font-size:26px;letter-spacing:-.03em;line-height:1.2}.kpi span{font-size:13px;color:var(--mut)}
+footer{color:var(--mut)}
+.pg h2{border-top:0;padding-top:.2em;margin-top:.6em}.pg h2::before{display:none}
+td:first-child{min-width:6.5em}.tag{white-space:nowrap}
+table td:last-child{min-width:5.5em}
+::selection{background:#f0e2c2}
+@media(max-width:640px){.card{padding:28px 20px;border-radius:16px}h1{font-size:30px}.kpis{grid-template-columns:1fr 1fr}}
+@media print{header.top,.nav{display:none}body{background:#fff}.card{box-shadow:none;border:0;padding:0}}
+</style></head><body>
 <header class="top"><b>DAILYSHOT MACRO RESEARCH</b><a href="../?lang=ko">매거진 홈</a></header>
 <main><div class="card"><div class="kicker">DailyShot Macro Research · 별책 4 자산시장 · 제10편/10</div><h1>기존 참고 URL 대조와 공공 원문</h1><p class="sub">제10편 · 원본 119~133쪽 / 전체 133쪽 · 2026년 11월 기준 · 확인·가정·미확인을 구분해 읽으십시오</p><section class="pg" id="p119"><div class="pgn">원본 119 / 133쪽</div>
 <h2>기존 참고URL 대조 · 36~40</h2>
@@ -57,7 +107,7 @@ footer{max-width:900px;margin:0 auto;padding:0 20px 44px;font-size:13px;color:#7
 <p class="sm"><a class="url" href="https://sedaily.com/article/20112148" target="_blank" rel="noopener">https://sedaily.com/article/20112148</a></p>
 <p class="">H40 · 4.6억 부담금 고지서⋯은퇴한 고령 주민 “나가란 말이냐” | 중앙일보</p>
 <p class="sm">본문 확보·관련구절 대조 · 기존PDF52쪽</p>
-<p class="sm">반포현대 평균 2.2억·은마 평균 4.6334억은 예정액통지 보도. 분담금과재초환을 구분합니다.</p>
+<p class="sm">반포현대평균2.2억·은마평균4.6334억은 예정액통지 보도. 분담금과재초환을 구분합니다.</p>
 <p class="sm"><a class="url" href="https://joongang.co.kr/article/25477830" target="_blank" rel="noopener">https://joongang.co.kr/article/25477830</a></p>
 </section><section class="pg" id="p120"><div class="pgn">원본 120 / 133쪽</div>
 <h2>기존 참고URL 대조 · 41~45</h2>
@@ -114,7 +164,7 @@ footer{max-width:900px;margin:0 auto;padding:0 20px 44px;font-size:13px;color:#7
 <p class="sm"><a class="url" href="https://dailyhousing.kr/news/articleView.html?idxno=1058" target="_blank" rel="noopener">https://dailyhousing.kr/news/articleView.html?idxno=1058</a></p>
 <p class="">H52 · &quot;우리 나이가 대부분 70인데&quot;...재건축 입주 시작되자 &#x27;날벼락&#x27; [자막뉴스] | YTN</p>
 <p class="sm">본문 확보·관련구절 대조 · 기존PDF54쪽</p>
-<p class="sm">신반포 21차 조합원 75% 은퇴·은퇴예정이라는 취재보도. 전체단지연령통계가 아닙니다.</p>
+<p class="sm">신반포21차조합원75%은퇴·은퇴예정이라는 취재보도. 전체단지연령통계가 아닙니다.</p>
 <p class="sm"><a class="url" href="https://ytn.co.kr/_ln/0134_202611221204561970" target="_blank" rel="noopener">https://ytn.co.kr/_ln/0134_202611221204561970</a></p>
 <p class="">H53 · 집값 떨어지는데 전세 ‘쑥’⋯강남 전세가율 1년 5개월 만에 최고- 매경ECONOMY</p>
 <p class="sm">본문 확보·관련구절 대조 · 기존PDF54쪽</p>
@@ -126,8 +176,8 @@ footer{max-width:900px;margin:0 auto;padding:0 20px 44px;font-size:13px;color:#7
 <p class="sm"><a class="url" href="https://biz.chosun.com/real_estate/real_estate_general/2026/11/25/5YMTV3WPSNBHVDGCX3ES26BKFM/" target="_blank" rel="noopener">https://biz.chosun.com/real_estate/real_estate_general/2026/11/25/5YMTV3WPSNBHVDGCX3ES26BKFM/</a></p>
 <p class="">H55 · 장기빈집 보도</p>
 <p class="sm">원문 직접확보 미완료 · 기존PDF54쪽</p>
-<p class="sm">직접추출 오류. 56.1만 장기빈집·32.6%는 국가데이터처2025표본총조사발표로 대조 경로를 보강합니다.</p>
-<p class="sm"><a class="url" href="https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611251337555960581" target="_blank" rel="noopener">https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611251337555960581</a></p>
+<p class="sm">직접추출오류.56.1만장기빈집·32.6%는 국가데이터처2025표본총조사발표로 대조 경로를 보강합니다.</p>
+<p class="sm"><a class="url" href="https://dnews.co.kr/uhtml/view.jsp?idxno=202611251337555960581" target="_blank" rel="noopener">https://dnews.co.kr/uhtml/view.jsp?idxno=202611251337555960581</a></p>
 </section><section class="pg" id="p123"><div class="pgn">원본 123 / 133쪽</div>
 <h2>기존 참고URL 대조 · 56~60</h2>
 <p class="sm">기존부록H의60개고유URL · 열람은 인용된모든주장의독립입증과 다릅니다</p>
@@ -155,36 +205,36 @@ footer{max-width:900px;margin:0 auto;padding:0 20px 44px;font-size:13px;color:#7
 <h2>기존 공적자료 목록의 확보상태</h2>
 <p class="sm">2026.11.30 기준 · 독립적인 판단을 돕는 참고자료</p>
 <p class="">A1~A5 · 공부·법령·문화유산·세금</p>
-<p class="">A1 토지이음과 K-apt 공적열람을 확인했지만 발급대장·대지권은없습니다. A2 현행 시행규칙 별표1 원본 4쪽은 92~95쪽.</p>
+<p class="">A1토지이음과K-apt공적열람을확인했지만 발급대장·대지권은없습니다. A2현행시행규칙별표1원본4쪽은92~95쪽.</p>
 <p class="">A3 최종 2023 종합계획 전문은 미확보이며 68~71쪽 권역고시와 다릅니다. A4 특별법은 법명·개정이력 확인, 5조 현행 본문의 세부 문구 대조가 남습니다.</p>
-<p class="">A5 정부안 보도와 현재 종부세법 8조를 구분했습니다.</p>
+<p class="">A5정부안보도와현재종부세법8조를구분했습니다.</p>
 <p class="">A6~A9 · 인구·디자인·부담완화</p>
-<p class="">A6 NABO 146쪽 보고서에서 요약 3쪽을 85~87쪽 발췌했습니다.</p>
+<p class="">A6NABO146쪽보고서에서요약3쪽을85~87쪽발췌했습니다.</p>
 <p class="">A7 공공주택 UD 지침의 공간개방은 권고·설계 취지를 민간단지 의무로 옮기지 않습니다. A8 현행 재초환 면제·감경·유예,</p>
 <p class="">A9 HF 가입·재건축 유지·인출 조건은 88~89쪽에 범위를 구분했습니다.</p>
 <p class="">A10~A14 · 일본·수선연구·서울백서</p>
-<p class="">A10 일본 노후재고·누적재건축은 시점·모집단이 다릅니다. A11 현행 e-Gov 법령에서 재건축과 매각·철거 등 절차를 구분했습니다.</p>
-<p class="">A12수선·철거원본발췌는72~74쪽. A13 LH2021은 2015 연구 재인용이며 직접 2015 원문은 미확보입니다.</p>
+<p class="">A10일본노후재고·누적재건축은시점·모집단이다릅니다. A11현행e-Gov법령에서재건축과매각·철거등절차를구분했습니다.</p>
+<p class="">A12수선·철거원본발췌는72~74쪽. A13LH2021은2015연구재인용이며직접2015원문은미확보입니다.</p>
 <p class="">A14 서울시는 389 해제·43만호 공급 기회를 평가했으며 실현 공급 손실의 인과 확정은 아닙니다.</p>
 <p class="">A15~A21 · 관리·절차·시세·물가·금리</p>
-<p class="">A15 단지의 실제 관리비·장충금 잔액·수선이력은 미확보. A16 정비법과 A17 재건축진단기준은 89쪽.</p>
-<p class="">A18 디아파트는 단지원장 연결 실패로 시세 채택 보류. A19KICT원자료로최신값갱신.</p>
+<p class="">A15단지의실제관리비·장충금잔액·수선이력은미확보. A16정비법과A17재건축진단기준은89쪽.</p>
+<p class="">A18디아파트는단지원장연결실패로시세채택보류. A19KICT원자료로최신값갱신.</p>
 <p class="">A20 한국은행 9월 원본 발췌와 추가 10월 원본 발췌를 구분하고 과거 주담대 최고값은 미확인.</p>
 <p class="">A21 결정문 4쪽 전문은 80~83쪽이며 조건부 전망·표결을 구분합니다.</p>
 </section><section class="pg" id="p125"><div class="pgn">원본 125 / 133쪽</div>
 <h2>원문 수록과 남아 있는 자료</h2>
 <p class="sm">2026.11.30 기준 · 독립적인 판단을 돕는 참고자료</p>
 <p class="">이 PDF 안의 원본</p>
-<p class="">68~71쪽은 권역고시 4쪽, 72~74쪽은 일본자료 발췌, 77쪽은 LH2021 보고서 1쪽, 78~79쪽은 9월 금리 발췌, 80~83쪽은 11/26 결정문 4쪽 전문, 85~87</p>
+<p class="">68~71쪽은권역고시4쪽,72~74쪽은일본자료발췌,77쪽은LH2021보고서1쪽,78~79쪽은9월금리발췌,80~83쪽은11/26결정문4쪽전문,85~87</p>
 <p class="">쪽은 NABO 요약 발췌, 92~95쪽은 수선 별표 4쪽 전문입니다. 96~97쪽은 공적열람 화면입니다.</p>
 <p class="">말미에는 KICT 10월 1~3쪽·한은 10월 2·13쪽·행안부 고시 1~2쪽을 더했습니다.</p>
 <p class="">목록과 요약으로 수록한 자료</p>
-<p class="">기존 부록 A·H 전체 항목을 보존하고 60개 고유 URL의 접속·관련구절 상태를 추가 대장에 연결했습니다.</p>
-<p class="">중복·복수출처가 섞인 66개 행과 60개 URL은 같은 개수가 아닙니다.</p>
+<p class="">기존부록A·H전체항목을보존하고60개고유URL의접속·관련구절상태를추가대장에연결했습니다.</p>
+<p class="">중복·복수출처가섞인66개행과60개URL은같은개수가아닙니다.</p>
 <p class="">신문기사는 저작권 허락 없이 전문 복제하지 않고 직접 작성 요약·출처·연결 주소로 정리했습니다.</p>
-<p class="">직접 열람에 실패하거나 다른 기사가 열린 항목은 그대로 밝힙니다.</p>
+<p class="">직접열람에실패하거나다른기사가열린항목은그대로밝힙니다.</p>
 <p class="">완료와 미확인의 경계</p>
-<p class="">이 판은 본문 정리와 현재 확보 근거 묶음을 완성한 개인 검토본입니다. 모든 원문 전문 수록이나 모든 미확인 사항 해소를 뜻하지 않습니다.</p>
+<p class="">이판은본문정리와현재확보근거묶음을완성한개인검토본입니다. 모든원문전문수록이나모든미확인사항해소를뜻하지않습니다.</p>
 <p class="">최종 2023 계획, 발급 공부·등기·수선 이력·개별 거래, 2015 직접 연구·일부 과거 원계열과 개별 세금은 남아 있습니다.</p>
 <p class="">제공 전사는 전체 대조했지만 원음 청취·시간코드는 하지 않았습니다.</p>
 <p class="">결정을 바꾸는 정보</p>
@@ -199,7 +249,7 @@ footer{max-width:900px;margin:0 auto;padding:0 20px 44px;font-size:13px;color:#7
 <p class="">전체원본은P03~P04연결입니다.</p>
 <p class="">한국은행2026.10 발표 중2·13쪽</p>
 <p class="">원본 총 20쪽 중 인포그래픽과 신규취급액 대출금리표입니다. 주담대 평균 4.98·고정 5.13은 잠정통계이며 개인 제안금리가 아닙니다.</p>
-<p class="">같은 원본의 잔액기준·비은행 금리와 섞지 않습니다. 전체원본은P07~P08입니다.</p>
+<p class="">같은원본의잔액기준·비은행금리와섞지않습니다. 전체원본은P07~P08입니다.</p>
 <p class="">행정안전부고시2026-74 중1~2쪽</p>
 <p class="">원본 총 4쪽 중 근거와 대상 기관·시기를 보여주는 2쪽입니다. 31기관·정원 5460명은 계획 규모이지 이전 완료 인원·서울 주택 수요 감소 실적이 아닙니다.</p>
 <p class="">전체원본은P20~P21입니다.</p>
@@ -207,7 +257,7 @@ footer{max-width:900px;margin:0 auto;padding:0 20px 44px;font-size:13px;color:#7
 <p class="">이후 7쪽은 원본 발췌이며 페이지 내 문구·표·그림은 원자료 그대로입니다.</p>
 <p class="">이 보고서의 추정과 혼동하지 않도록 바로 앞에 원자료 범위와 해석을 적었습니다. 원본의 쪽번호는 이 PDF의 물리 쪽번호와 다를 수 있습니다.</p>
 </section><section class="pg" id="p127"><div class="pgn">원본 127 / 133쪽</div>
-<p><img class="cover" src="https://lh3.googleusercontent.com/d/1PwmWlS8mZSYxcZkulg1QfuC__j8-TAwp" alt="원본 127쪽 이미지" loading="lazy"></p>
+<p><img class="cover" src="img/p127-001.jpg" alt="원본 127쪽 이미지" loading="lazy"></p>
 <div class="tw"><table><tr><th>설 명 자 료</th><th></th><th><a class="url" href="http://www.kict.re.kr" target="_blank" rel="noopener">http://www.kict.re.kr</a></th></tr><tr><td>문의</td><td>강태경 선임연구위원</td><td>031-910-0418</td></tr></table></div>
 <h2>2026년 10월 건설공사비지수 동향</h2>
 <h3>□ 한국건설기술연구원(원장 : 박선규)이 발표한 2026년 10월 건설공사비지수는</h3>
@@ -229,7 +279,7 @@ footer{max-width:900px;margin:0 auto;padding:0 20px 44px;font-size:13px;color:#7
 <h3>※ 붙임. “2026년 10월 건설공사비지수 동향”</h3>
 <p class="">- 1 -</p>
 </section><section class="pg" id="p128"><div class="pgn">원본 128 / 133쪽</div>
-<p><img class="cover" style="width:auto;max-width:min(100%,372px)" src="https://lh3.googleusercontent.com/d/1SRbXiikgZwYlefy6FlFv7vN0gkAnyM_6" alt="원본 128쪽 이미지" loading="lazy"></p>
+<p><img class="cover" src="img/p128-001.jpg" alt="원본 128쪽 이미지" loading="lazy"></p>
 <h2>2026년10월 건설공사비지수동향</h2>
 <h2>2026. 11. 30.</h2>
 </section><section class="pg" id="p129"><div class="pgn">원본 129 / 133쪽</div>
@@ -263,7 +313,7 @@ footer{max-width:900px;margin:0 auto;padding:0 20px 44px;font-size:13px;color:#7
 <p class="">가격은 하락</p>
 <p class="">- 1 -</p>
 </section><section class="pg" id="p130"><div class="pgn">원본 130 / 133쪽</div>
-<p><img class="cover" src="https://lh3.googleusercontent.com/d/1pLO015PculC1g9gvlEhl3A-JYFggdQaS" alt="원본 130쪽 이미지" loading="lazy"></p>
+<p><img class="cover" src="img/p130-000.jpg" alt="원본 130쪽 이미지" loading="lazy"></p>
 </section><section class="pg" id="p131"><div class="pgn">원본 131 / 133쪽</div>
 <p class="">나. 대출금리</p>
 <p class="">(1) 신규취급액 기준1)</p>
@@ -310,10 +360,10 @@ footer{max-width:900px;margin:0 auto;padding:0 20px 44px;font-size:13px;color:#7
 <p class="">나. 국무총리 소속기관 등 : 9개 기관, 842명</p>
 <p class="">①개인정보보호위원회 ②원자력안전위원회 ③금융위원회 ④금융정보분석원 ⑤국가바이오혁신</p>
 <p class="">위원회 ⑥사행산업통합감독위원회 ⑦국가도서관위원회 ⑧부마민주항쟁진상규명및관련자명예회복</p>
-<p class="">심의위원회 ⑨여수ㆍ순천 10ㆍ19사건 진상규명 및 희생자 명예회복 위원회</p>
+<p class="">심의위원회 ⑨여수ㆍ순천 10ㆍ19사건진상규명및희생자명예회복위원회</p>
 <p class="">다. 청 및 부 소속기관 등 : 8개 기관, 2,678명</p>
 <p class="">①경찰청 ②재외동포청 ③국립국제교육원 ④국사편찬위원회 ⑤국가경찰위원회 ⑥국립국어원</p>
-<p class="">⑦첨단재생의료 및 첨단바이오의약품 심의위원회 사무국 ⑧국토지리정보원</p>
+<p class="">⑦첨단재생의료및첨단바이오의약품심의위원회사무국 ⑧국토지리정보원</p>
 <p class="">라. 직무상 독립기관 및 소속기관 : 4개 기관, 1,410명</p>
 <p class="">①감사원 ②감사연구원 ③국가인권위원회 ④고위공직자범죄수사처</p>
 <p class="">※ 인력 규모는 2026.9.29. 정원 기준이며, 실제 이전 인원은 이전 시점의 정원을 기준으로 적용</p>
@@ -324,12 +374,12 @@ footer{max-width:900px;margin:0 auto;padding:0 20px 44px;font-size:13px;color:#7
 <p class="">재외동포청, 금융위원회, 국민경제자문회의, 국가과학기술자문회의, 경제사회노동위원회, 국가</p>
 <p class="">바이오혁신위원회, 국가건축정책위원회, 농어업‧농어촌특별위원회, 국가도서관위원회, 인구전략</p>
 <p class="">위원회, 국가인공지능전략위원회, 국민통합위원회, 사행산업통합감독위원회, 부마민주항쟁</p>
-<p class="">진상규명및관련자명예회복심의위원회, 여수ㆍ순천 10ㆍ19사건 진상규명 및 희생자 명예회복 위원회,</p>
-<p class="">금융정보분석원, 국립국어원, 첨단재생의료 및 첨단바이오의약품 심의위원회 사무국</p>
+<p class="">진상규명및관련자명예회복심의위원회, 여수ㆍ순천 10ㆍ19사건진상규명및희생자명예회복위원회,</p>
+<p class="">금융정보분석원, 국립국어원, 첨단재생의료및첨단바이오의약품심의위원회사무국</p>
 <p class="">○ 임차청사 이전기관은 향후 신축청사 건립 및 입주 여건 등을 고려하여 신축청사에 순차적으로</p>
 <p class="">입주</p>
 <p class="">□ 신축청사 건립 후 이전 : 9개 기관, 3,860명</p>
 <p class="">○ 기관별 업무특성에 적합한 신축청사 및 필요한 시설을 확보한 후 2031년까지 이전 완료</p>
 <p class="">-(대상기관) 감사원, 감사연구원, 국가인권위원회, 고위공직자범죄수사처, 경찰청, 국립국제교육원,</p>
 <p class="">국사편찬위원회, 국가경찰위원회, 국토지리정보원</p>
-</section><h2>이 편의 출처 링크</h2><p class="src">공개 출처만 담았고 2026.12.05 22:04 KST 기준 내용을 확인한 링크입니다. 원문에 주소가 잘려 있거나 접속 확인이 되지 않은 출처는 본문에 텍스트로만 남기고 링크는 생략했습니다.</p><ol><li><a href="http://www.kict.re.kr" target="_blank" rel="noopener">한국건설기술연구원</a> <span class="src">www.kict.re.kr</span></li><li><a href="https://asiatime.co.kr/article/20261109500158" target="_blank" rel="noopener">건설사 이자 부담 커졌다…부실기업 비중 금융위기 이후 최대</a> <span class="src">asiatime.co.kr</span></li><li><a href="https://biz.chosun.com/real_estate/real_estate_general/2026/11/25/5YMTV3WPSNBHVDGCX3ES26BKFM/" target="_blank" rel="noopener">목동 재건축 6곳 모두 ‘나홀로 입찰’… 경쟁 붙은 성수는 500억 깎았다 - 조선비즈</a> <span class="src">biz.chosun.com</span></li><li><a href="https://biz.newdaily.co.kr/site/data/html/2026/11/14/2026111450036.html" target="_blank" rel="noopener">서울 재건축, 열에 아홉 곳 첫 삽조차 못 떠 … &#x27;대못&#x27; 안 빼면 &#x27;닥공&#x27;도 필패 | 뉴데일리</a> <span class="src">biz.newdaily.co.kr</span></li><li><a href="https://bok.or.kr/portal/bbs/P0000559/view.do?menuNo=200690&amp;nttId=11067084" target="_blank" rel="noopener">통화정책방향(2026.11.26) | 통화정책 보도자료(상세) | 보도자료 | 뉴스 및 의사록 | 뉴스/정보 |  한국은행 홈페이지</a> <span class="src">bok.or.kr</span></li><li><a href="https://dailyhousing.kr/news/articleView.html?idxno=1058" target="_blank" rel="noopener">목동 5·12·14단지, 통합심의 통과로 6곳 &#x27;심의 졸업&#x27;…14개 단지 추진 현황 톺아보기 &lt; 재건축 &lt; 미래의 신축 &lt; 기사본문 - 데일리하우징</a> <span class="src">dailyhousing.kr</span></li><li><a href="https://dapt.kr/" target="_blank" rel="noopener">아파트 실거래가 조회 | 서울·경기·수도권·광역시 - 디아파트 DAPT.kr</a> <span class="src">dapt.kr</span></li><li><a href="https://dapt.kr/아파트/서울특별시/송파구/풍납동/한강극동" target="_blank" rel="noopener">한강극동 실거래가 조회 - 디아파트 DAPT.kr</a> <span class="src">dapt.kr</span></li><li><a href="https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611251337555960581" target="_blank" rel="noopener">1년 넘게 빈 집 56만호…&#x27;장기 공실&#x27; 5년새 7%p↑ - 대한경제</a> <span class="src">dnews.co.kr</span></li><li><a href="https://ekn.kr/view.php?key=20261116025360259" target="_blank" rel="noopener">ekn.kr</a> <span class="src">ekn.kr</span></li><li><a href="https://joongang.co.kr/article/25477830" target="_blank" rel="noopener">4.6억 부담금 고지서…은퇴한 고령 주민 “나가란 말이냐” | 중앙일보</a> <span class="src">joongang.co.kr</span></li><li><a href="https://joongang.co.kr/article/25477856" target="_blank" rel="noopener">같은 반포주공인데 ‘0원 vs 3.5억’…재초환 ‘복불복’된 까닭   | 중앙일보</a> <span class="src">joongang.co.kr</span></li><li><a href="https://khan.co.kr/article/202611160600061" target="_blank" rel="noopener">월 2만원 내던 아파트 수선비, 초고층은 20만원…그래도 사실 건가요?[올앳부동산] - 경향신문</a> <span class="src">khan.co.kr</span></li><li><a href="https://leadeconomy.co.kr/news/articleView.html?idxno=11253" target="_blank" rel="noopener">&amp;quot;재건축 막힌 초고층 아파트&amp;quot;…장기수선비는 필요액 10분의 1 &lt; 경제 &lt; 기사본문 - 리드경제</a> <span class="src">leadeconomy.co.kr</span></li><li><a href="https://mk.co.kr/news/all/12196661" target="_blank" rel="noopener">은퇴 후 월세 꿈꿨는데 …&#x27;재건축 1+1&#x27; 종부세 된서리 - 매일경제</a> <span class="src">mk.co.kr</span></li><li><a href="https://mk.co.kr/news/economy/12217940" target="_blank" rel="noopener">집값 떨어지는데 전세 ‘쑥’…강남 전세가율 1년 5개월 만에 최고- 매경ECONOMY</a> <span class="src">mk.co.kr</span></li><li><a href="https://mt.co.kr/estate/2026/11/13/2026111215182422352" target="_blank" rel="noopener">&amp;quot;집 내놔도 안 팔려&amp;quot; 서울 아파트 거래 &amp;#039;반토막&amp;#039;...매수심리 연중 최저 - 머니투데이</a> <span class="src">mt.co.kr</span></li><li><a href="https://newsis.com/view/NISX20261113_0003867820" target="_blank" rel="noopener">서울 풍납극동아파트 재건축 심의 통과…40층·598세대 :: 공감언론 뉴시스 ::</a> <span class="src">newsis.com</span></li><li><a href="https://newsis.com/view/NISX20261126_0003884653" target="_blank" rel="noopener">대출이자 부담 커진다…서울 아파트 거래절벽 짙어지나[기준금리 인상 파장①] :: 공감언론 뉴시스 ::</a> <span class="src">newsis.com</span></li><li><a href="https://pinpointnews.co.kr/news/articleView.html?idxno=508262" target="_blank" rel="noopener">[톡톡! 부동산] 경쟁 없는 재입찰에 두 달 허비…재건축 속도 높인다 &lt; 건설·부동산 &lt; 건설·부동산 &lt; 기사본문 - 핀포인트뉴스</a> <span class="src">pinpointnews.co.kr</span></li><li><a href="https://sedaily.com/article/20112148" target="_blank" rel="noopener">[위기의 건설업] “공사비·이자 치솟아 지을수록 손해”…매일 12곳 문 닫는다 | 서울경제</a> <span class="src">sedaily.com</span></li><li><a href="https://sedaily.com/article/20119218" target="_blank" rel="noopener">금리 동결 소수 의견 늘었는데…한은, 내년 상반기 3.75% 가능성 열어둬 | 서울경제</a> <span class="src">sedaily.com</span></li><li><a href="https://sisajournal.com/news/articleView.html?idxno=395423" target="_blank" rel="noopener">‘서울 첫 수직증축’ 반포MV아파트 30일 착공…인허가 막힌 리모델링 시장 ‘물꼬’ 기대 &lt; 서울·경기 &lt; 네트워크 &lt; 기사본문 - 시사저널</a> <span class="src">sisajournal.com</span></li><li><a href="https://wowtv.co.kr/NewsCenter/News/Read?articleId=A202611120099" target="_blank" rel="noopener">[단독] 도봉구는 0곳…“서울 아파트 20%, 사업성 없다” | 한국경제TV</a> <span class="src">wowtv.co.kr</span></li><li><a href="https://www.news1.kr/realestate/general/6357086" target="_blank" rel="noopener">서울 양극화 4개월째 완화…격차 좁힌 건 &#x27;외곽 상승&#x27; - 뉴스1</a> <span class="src">www.news1.kr</span></li><li><a href="https://yna.co.kr/view/AKR20261113156500530" target="_blank" rel="noopener">작년 독거노인 응급상황 대응 38만5천건…4년 새 5배 | 연합뉴스</a> <span class="src">yna.co.kr</span></li><li><a href="https://ytn.co.kr/_ln/0134_202611221204561970" target="_blank" rel="noopener">&amp;quot;우리 나이가 대부분 70인데&amp;quot;...재건축 입주 시작되자 &amp;#039;날벼락&amp;#039; [자막뉴스] | YTN</a> <span class="src">ytn.co.kr</span></li></ol><div class="nav"><a href="unit-9.html">← 제9편</a><a href="index.html">목차</a><a href="index.html">목차 →</a></div></div></main><footer>© 2026 DailyShot Macro Research</footer></body></html>
+</section><h2>이 편의 출처 링크</h2><p class="src">공개 출처만 담았고 2026.12.05 22:04 KST 기준 내용을 확인한 링크입니다. 원문에 주소가 잘려 있거나 접속 확인이 되지 않은 출처는 본문에 텍스트로만 남기고 링크는 생략했습니다.</p><ol><li><a href="http://www.kict.re.kr" target="_blank" rel="noopener">한국건설기술연구원</a> <span class="src">www.kict.re.kr</span></li><li><a href="https://asiatime.co.kr/article/20261109500158" target="_blank" rel="noopener">건설사 이자 부담 커졌다…부실기업 비중 금융위기 이후 최대</a> <span class="src">asiatime.co.kr</span></li><li><a href="https://biz.chosun.com/real_estate/real_estate_general/2026/11/25/5YMTV3WPSNBHVDGCX3ES26BKFM/" target="_blank" rel="noopener">목동 재건축 6곳 모두 ‘나홀로 입찰’… 경쟁 붙은 성수는 500억 깎았다 - 조선비즈</a> <span class="src">biz.chosun.com</span></li><li><a href="https://biz.newdaily.co.kr/site/data/html/2026/11/14/2026111450036.html" target="_blank" rel="noopener">서울 재건축, 열에 아홉 곳 첫 삽조차 못 떠 … &#x27;대못&#x27; 안 빼면 &#x27;닥공&#x27;도 필패 | 뉴데일리</a> <span class="src">biz.newdaily.co.kr</span></li><li><a href="https://bok.or.kr/portal/bbs/P0000559/view.do?menuNo=200690&amp;nttId=11067084" target="_blank" rel="noopener">통화정책방향(2026.11.26) | 통화정책 보도자료(상세) | 보도자료 | 뉴스 및 의사록 | 뉴스/정보 |  한국은행 홈페이지</a> <span class="src">bok.or.kr</span></li><li><a href="https://dailyhousing.kr/news/articleView.html?idxno=1058" target="_blank" rel="noopener">목동 5·12·14단지, 통합심의 통과로 6곳 &#x27;심의 졸업&#x27;…14개 단지 추진 현황 톺아보기 &lt; 재건축 &lt; 미래의 신축 &lt; 기사본문 - 데일리하우징</a> <span class="src">dailyhousing.kr</span></li><li><a href="https://dapt.kr/" target="_blank" rel="noopener">아파트 실거래가 조회 | 서울·경기·수도권·광역시 - 디아파트 DAPT.kr</a> <span class="src">dapt.kr</span></li><li><a href="https://dapt.kr/아파트/서울특별시/송파구/풍납동/한강극동" target="_blank" rel="noopener">한강극동 실거래가 조회 - 디아파트 DAPT.kr</a> <span class="src">dapt.kr</span></li><li><a href="https://dnews.co.kr/uhtml/view.jsp?idxno=202611251337555960581" target="_blank" rel="noopener">1년 넘게 빈 집 56만호…&#x27;장기 공실&#x27; 5년새 7%p↑ - 대한경제</a> <span class="src">dnews.co.kr</span></li><li><a href="https://ekn.kr/view.php?key=20261116025360259" target="_blank" rel="noopener">ekn.kr</a> <span class="src">ekn.kr</span></li><li><a href="https://joongang.co.kr/article/25477830" target="_blank" rel="noopener">4.6억 부담금 고지서…은퇴한 고령 주민 “나가란 말이냐” | 중앙일보</a> <span class="src">joongang.co.kr</span></li><li><a href="https://joongang.co.kr/article/25477856" target="_blank" rel="noopener">같은 반포주공인데 ‘0원 vs 3.5억’…재초환 ‘복불복’된 까닭   | 중앙일보</a> <span class="src">joongang.co.kr</span></li><li><a href="https://khan.co.kr/article/202611160600061" target="_blank" rel="noopener">월 2만원 내던 아파트 수선비, 초고층은 20만원…그래도 사실 건가요?[올앳부동산] - 경향신문</a> <span class="src">khan.co.kr</span></li><li><a href="https://leadeconomy.co.kr/news/articleView.html?idxno=11253" target="_blank" rel="noopener">&amp;quot;재건축 막힌 초고층 아파트&amp;quot;…장기수선비는 필요액 10분의 1 &lt; 경제 &lt; 기사본문 - 리드경제</a> <span class="src">leadeconomy.co.kr</span></li><li><a href="https://mk.co.kr/news/all/12196661" target="_blank" rel="noopener">은퇴 후 월세 꿈꿨는데 …&#x27;재건축 1+1&#x27; 종부세 된서리 - 매일경제</a> <span class="src">mk.co.kr</span></li><li><a href="https://mk.co.kr/news/economy/12217940" target="_blank" rel="noopener">집값 떨어지는데 전세 ‘쑥’…강남 전세가율 1년 5개월 만에 최고- 매경ECONOMY</a> <span class="src">mk.co.kr</span></li><li><a href="https://mt.co.kr/estate/2026/11/13/2026111215182422352" target="_blank" rel="noopener">&amp;quot;집 내놔도 안 팔려&amp;quot; 서울 아파트 거래 &amp;#039;반토막&amp;#039;...매수심리 연중 최저 - 머니투데이</a> <span class="src">mt.co.kr</span></li><li><a href="https://newsis.com/view/NISX20261113_0003867820" target="_blank" rel="noopener">서울 풍납극동아파트 재건축 심의 통과…40층·598세대 :: 공감언론 뉴시스 ::</a> <span class="src">newsis.com</span></li><li><a href="https://newsis.com/view/NISX20261126_0003884653" target="_blank" rel="noopener">대출이자 부담 커진다…서울 아파트 거래절벽 짙어지나[기준금리 인상 파장①] :: 공감언론 뉴시스 ::</a> <span class="src">newsis.com</span></li><li><a href="https://pinpointnews.co.kr/news/articleView.html?idxno=508262" target="_blank" rel="noopener">[톡톡! 부동산] 경쟁 없는 재입찰에 두 달 허비…재건축 속도 높인다 &lt; 건설·부동산 &lt; 건설·부동산 &lt; 기사본문 - 핀포인트뉴스</a> <span class="src">pinpointnews.co.kr</span></li><li><a href="https://sedaily.com/article/20112148" target="_blank" rel="noopener">[위기의 건설업] “공사비·이자 치솟아 지을수록 손해”…매일 12곳 문 닫는다 | 서울경제</a> <span class="src">sedaily.com</span></li><li><a href="https://sedaily.com/article/20119218" target="_blank" rel="noopener">금리 동결 소수 의견 늘었는데…한은, 내년 상반기 3.75% 가능성 열어둬 | 서울경제</a> <span class="src">sedaily.com</span></li><li><a href="https://sisajournal.com/news/articleView.html?idxno=395423" target="_blank" rel="noopener">‘서울 첫 수직증축’ 반포MV아파트 30일 착공…인허가 막힌 리모델링 시장 ‘물꼬’ 기대 &lt; 서울·경기 &lt; 네트워크 &lt; 기사본문 - 시사저널</a> <span class="src">sisajournal.com</span></li><li><a href="https://wowtv.co.kr/NewsCenter/News/Read?articleId=A202611120099" target="_blank" rel="noopener">[단독] 도봉구는 0곳…“서울 아파트 20%, 사업성 없다” | 한국경제TV</a> <span class="src">wowtv.co.kr</span></li><li><a href="https://www.news1.kr/realestate/general/6357086" target="_blank" rel="noopener">서울 양극화 4개월째 완화…격차 좁힌 건 &#x27;외곽 상승&#x27; - 뉴스1</a> <span class="src">www.news1.kr</span></li><li><a href="https://yna.co.kr/view/AKR20261113156500530" target="_blank" rel="noopener">작년 독거노인 응급상황 대응 38만5천건…4년 새 5배 | 연합뉴스</a> <span class="src">yna.co.kr</span></li><li><a href="https://ytn.co.kr/_ln/0134_202611221204561970" target="_blank" rel="noopener">&amp;quot;우리 나이가 대부분 70인데&amp;quot;...재건축 입주 시작되자 &amp;#039;날벼락&amp;#039; [자막뉴스] | YTN</a> <span class="src">ytn.co.kr</span></li></ol><div class="nav"><a href="unit-9.html">← 제9편</a><a href="index.html">목차</a><a href="index.html">목차 →</a></div></div></main><footer>© 2026 DailyShot Macro Research</footer></body></html>
