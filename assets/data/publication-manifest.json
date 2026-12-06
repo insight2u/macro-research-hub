@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-07",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-07T05:33:24+09:00",
+  "updated_at": "2026-12-07T05:38:09+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 10,
-    "article_pages_published": 10,
+    "article_topics_published": 12,
+    "article_pages_published": 12,
     "languages": [
       "ko",
       "en",
@@ -4236,6 +4236,28 @@
       "status": "published",
       "modified_at": "2026-12-07T03:48:28+09:00",
       "section": "재벌집의 도박판"
+    },
+    {
+      "id": "special-weekly-20261207-kei-ko",
+      "date": "2026-12-07",
+      "url": "https://insight2u.github.io/macro-research-hub/special-weekly-20261207-kei-ko.html",
+      "published_at": "2026-12-07T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-07T05:38:09+09:00",
+      "section": "글로벌이코노미뉴스"
+    },
+    {
+      "id": "special-weekly-20261207-hri-ko",
+      "date": "2026-12-07",
+      "url": "https://insight2u.github.io/macro-research-hub/special-weekly-20261207-hri-ko.html",
+      "published_at": "2026-12-07T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-07T05:38:09+09:00",
+      "section": "경제 체온계"
     }
   ],
   "release_state": "published_verified",
@@ -4247,11 +4269,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 355,
-    "article_pages": 355,
+    "article_topics": 357,
+    "article_pages": 357,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-07T05:33:24+09:00",
+  "last_content_modified_at": "2026-12-07T05:38:09+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
