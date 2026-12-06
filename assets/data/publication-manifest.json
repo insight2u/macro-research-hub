@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-06T20:30:00+09:00",
+  "updated_at": "2026-12-07T04:51:30+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 15,
-    "article_pages_published": 15,
+    "article_topics_published": 10,
+    "article_pages_published": 10,
     "languages": [
       "ko",
       "en",
@@ -3862,7 +3862,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-06T09:52:09+09:00"
+      "modified_at": "2026-12-06T12:50:15+09:00"
     },
     {
       "id": "2026-12-06-economy-kospi-crash-conditions-openai-fed-nvidia-ko",
@@ -3872,7 +3872,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-06T08:30:46+09:00",
+      "modified_at": "2026-12-06T12:50:15+09:00",
       "section": "경제 체온계"
     },
     {
@@ -3883,7 +3883,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-06T07:27:25+09:00",
+      "modified_at": "2026-12-06T13:04:25+09:00",
       "section": "경제 체온계"
     },
     {
@@ -3894,7 +3894,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-06T12:41:21+09:00"
+      "modified_at": "2026-12-06T12:50:15+09:00"
     },
     {
       "id": "2026-12-06-morning-briefing-ko",
@@ -3904,7 +3904,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-06T06:58:12+09:00",
+      "modified_at": "2026-12-06T12:50:15+09:00",
       "section": "Daily News Briefing"
     },
     {
@@ -3915,7 +3915,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-06T07:25:54+09:00",
+      "modified_at": "2026-12-06T13:01:46+09:00",
       "section": "역사로 오늘을 읽다"
     },
     {
@@ -3926,7 +3926,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-06T11:42:18+09:00",
+      "modified_at": "2026-12-06T12:50:15+09:00",
       "section": "돈 벌러 세계속으로"
     },
     {
@@ -3937,7 +3937,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-06T11:47:45+09:00",
+      "modified_at": "2026-12-06T12:59:48+09:00",
       "section": "네 생각, 내 생각, 우리 생각"
     },
     {
@@ -3948,63 +3948,63 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-06T12:16:59+09:00",
+      "modified_at": "2026-12-06T12:50:15+09:00",
       "section": "의식주 솔루션(소득 투자)"
     },
     {
-          "id": "2026-12-06-industry-chip-exports-nvidia-10q-ko",
-          "date": "2026-12-06",
-          "url": "https://insight2u.github.io/macro-research-hub/2026-12-06-industry-chip-exports-nvidia-10q-ko.html",
-          "published_at": "2026-12-06T20:30:00+09:00",
-          "channel": "web",
-          "language": "ko",
-          "status": "published",
-          "modified_at": "2026-12-06T20:05:00+09:00",
-          "section": "공장장 보고"
+      "id": "2026-12-06-industry-chip-exports-nvidia-10q-ko",
+      "date": "2026-12-06",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-06-industry-chip-exports-nvidia-10q-ko.html",
+      "published_at": "2026-12-06T20:30:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-06T19:57:14+09:00",
+      "section": "공장장 보고"
     },
     {
-          "id": "2026-12-06-consumer-october-retail-online-offline-ko",
-          "date": "2026-12-06",
-          "url": "https://insight2u.github.io/macro-research-hub/2026-12-06-consumer-october-retail-online-offline-ko.html",
-          "published_at": "2026-12-06T20:30:00+09:00",
-          "channel": "web",
-          "language": "ko",
-          "status": "published",
-          "modified_at": "2026-12-06T20:30:00+09:00",
-          "section": "트렌드人체크카드"
+      "id": "2026-12-06-consumer-october-retail-online-offline-ko",
+      "date": "2026-12-06",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-06-consumer-october-retail-online-offline-ko.html",
+      "published_at": "2026-12-06T20:30:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-06T19:50:20+09:00",
+      "section": "트렌드人체크카드"
     },
     {
-          "id": "2026-12-06-politics-december-hearings-week-ko",
-          "date": "2026-12-06",
-          "url": "https://insight2u.github.io/macro-research-hub/2026-12-06-politics-december-hearings-week-ko.html",
-          "published_at": "2026-12-06T20:30:00+09:00",
-          "channel": "web",
-          "language": "ko",
-          "status": "published",
-          "modified_at": "2026-12-06T20:30:00+09:00",
-          "section": "여의도 한 입, 외교 한 접시"
+      "id": "2026-12-06-politics-december-hearings-week-ko",
+      "date": "2026-12-06",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-06-politics-december-hearings-week-ko.html",
+      "published_at": "2026-12-06T20:30:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-06T19:50:20+09:00",
+      "section": "여의도 한 입, 외교 한 접시"
     },
     {
-          "id": "2026-12-06-finance-bitcoin-quantum-qday-ko",
-          "date": "2026-12-06",
-          "url": "https://insight2u.github.io/macro-research-hub/2026-12-06-finance-bitcoin-quantum-qday-ko.html",
-          "published_at": "2026-12-06T20:30:00+09:00",
-          "channel": "web",
-          "language": "ko",
-          "status": "published",
-          "modified_at": "2026-12-06T20:05:00+09:00",
-          "section": "마이다스의 Z-Tech"
+      "id": "2026-12-06-finance-bitcoin-quantum-qday-ko",
+      "date": "2026-12-06",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-06-finance-bitcoin-quantum-qday-ko.html",
+      "published_at": "2026-12-06T20:30:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-06T19:57:14+09:00",
+      "section": "마이다스의 Z-Tech"
     },
     {
-          "id": "2026-12-06-culture-december-carols-box-office-ko",
-          "date": "2026-12-06",
-          "url": "https://insight2u.github.io/macro-research-hub/2026-12-06-culture-december-carols-box-office-ko.html",
-          "published_at": "2026-12-06T20:30:00+09:00",
-          "channel": "web",
-          "language": "ko",
-          "status": "published",
-          "modified_at": "2026-12-06T20:30:00+09:00",
-          "section": "도파민성애자"
+      "id": "2026-12-06-culture-december-carols-box-office-ko",
+      "date": "2026-12-06",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-06-culture-december-carols-box-office-ko.html",
+      "published_at": "2026-12-06T20:30:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-07T04:51:30+09:00",
+      "section": "도파민성애자"
     },
     {
       "id": "2026-12-06-housing-reconstruction-levy-far-floor-ratio-ko",
@@ -4014,8 +4014,228 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-06T12:16:59+09:00",
+      "modified_at": "2026-12-06T12:50:15+09:00",
       "section": "의식주 솔루션(소득 투자)"
+    },
+    {
+      "id": "2026-12-07-books-animal-farm-orwell-1945-rereading-ko",
+      "date": "2026-12-07",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-07-books-animal-farm-orwell-1945-rereading-ko.html",
+      "published_at": "2026-12-07T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-07T03:48:28+09:00",
+      "section": "Today's Bookz (책소개)"
+    },
+    {
+      "id": "2026-12-07-health-norovirus-winter-prevention-ko",
+      "date": "2026-12-07",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-07-health-norovirus-winter-prevention-ko.html",
+      "published_at": "2026-12-07T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-07T03:48:28+09:00",
+      "section": "나 오래 살래!"
+    },
+    {
+      "id": "2026-12-07-industry-tesla-korea-100k-first-import-ko",
+      "date": "2026-12-06",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-07-industry-tesla-korea-100k-first-import-ko.html",
+      "published_at": "2026-12-06T20:30:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-07T03:48:28+09:00",
+      "section": "공장장 보고"
+    },
+    {
+      "id": "2026-12-07-buffett-series-04-what-markets-learned-ko",
+      "date": "2026-12-07",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-07-buffett-series-04-what-markets-learned-ko.html",
+      "published_at": "2026-12-07T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-07T03:48:28+09:00",
+      "section": "SPECIAL NEWS"
+    },
+    {
+      "id": "2026-12-07-finance-bitcoin-weekend-crash-44k-fear8-ko",
+      "date": "2026-12-06",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-07-finance-bitcoin-weekend-crash-44k-fear8-ko.html",
+      "published_at": "2026-12-06T20:30:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-07T03:48:28+09:00",
+      "section": "마이다스의 Z-Tech"
+    },
+    {
+      "id": "2026-12-07-entertainment-leehongki-ost-taolla-ko",
+      "date": "2026-12-07",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-07-entertainment-leehongki-ost-taolla-ko.html",
+      "published_at": "2026-12-07T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-07T03:48:28+09:00",
+      "section": "어울렁더울렁(엔터테인먼트)"
+    },
+    {
+      "id": "2026-12-07-economy-fomc-hike-week-jobs-shock-ko",
+      "date": "2026-12-06",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-07-economy-fomc-hike-week-jobs-shock-ko.html",
+      "published_at": "2026-12-06T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-07T03:48:28+09:00",
+      "section": "경제 체온계"
+    },
+    {
+      "id": "2026-12-07-morning-briefing-ko",
+      "date": "2026-12-07",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-07-morning-briefing-ko.html",
+      "published_at": "2026-12-07T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-07T03:48:28+09:00",
+      "section": "Daily News Briefing"
+    },
+    {
+      "id": "2026-12-07-buffett-series-05-berkshire-after-buffett-abel-ko",
+      "date": "2026-12-07",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-07-buffett-series-05-berkshire-after-buffett-abel-ko.html",
+      "published_at": "2026-12-07T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-07T03:48:28+09:00",
+      "section": "SPECIAL NEWS"
+    },
+    {
+      "id": "2026-12-07-history-pearl-harbor-85th-anniversary-ko",
+      "date": "2026-12-06",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-07-history-pearl-harbor-85th-anniversary-ko.html",
+      "published_at": "2026-12-06T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-07T03:48:28+09:00",
+      "section": "역사로 오늘을 읽다"
+    },
+    {
+      "id": "2026-12-07-global-bitcoin-crash-overseas-coverage-ko",
+      "date": "2026-12-07",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-07-global-bitcoin-crash-overseas-coverage-ko.html",
+      "published_at": "2026-12-07T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-07T03:48:28+09:00",
+      "section": "돈 벌러 세계속으로"
+    },
+    {
+      "id": "2026-12-07-superrobot-december-smp-minipla-release-ko",
+      "date": "2026-12-07",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-07-superrobot-december-smp-minipla-release-ko.html",
+      "published_at": "2026-12-07T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-07T03:48:28+09:00",
+      "section": "초합금의 변신은 무죄 / 드래곤볼을 삼킨 요술공주 (망가/특촬)"
+    },
+    {
+      "id": "2026-12-07-culture-music-starlight-confession-mj-chaehyun-ko",
+      "date": "2026-12-06",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-07-culture-music-starlight-confession-mj-chaehyun-ko.html",
+      "published_at": "2026-12-06T20:30:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-07T03:48:28+09:00",
+      "section": "도파민성애자"
+    },
+    {
+      "id": "2026-12-07-consumer-cu-wine-festival-72pct-ko",
+      "date": "2026-12-06",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-07-consumer-cu-wine-festival-72pct-ko.html",
+      "published_at": "2026-12-06T20:30:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-07T03:48:28+09:00",
+      "section": "트렌드人체크카드"
+    },
+    {
+      "id": "2026-12-07-society-rail-strike-d3-dec8-talks-ko",
+      "date": "2026-12-07",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-07-society-rail-strike-d3-dec8-talks-ko.html",
+      "published_at": "2026-12-07T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-07T03:48:28+09:00",
+      "section": "라이프人정글"
+    },
+    {
+      "id": "2026-12-07-housing-gs-eunha-samik-1point6t-ko",
+      "date": "2026-12-06",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-07-housing-gs-eunha-samik-1point6t-ko.html",
+      "published_at": "2026-12-06T15:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-07T03:48:28+09:00",
+      "section": "의식주 솔루션(소득 투자)"
+    },
+    {
+      "id": "2026-12-07-culture-film-heavy-snow-1m-17days-ko",
+      "date": "2026-12-06",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-07-culture-film-heavy-snow-1m-17days-ko.html",
+      "published_at": "2026-12-06T20:30:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-07T03:48:28+09:00",
+      "section": "도파민성애자"
+    },
+    {
+      "id": "2026-12-07-opinion-gallup685-future-leaders-han-oh-cho-ko",
+      "date": "2026-12-06",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-07-opinion-gallup685-future-leaders-han-oh-cho-ko.html",
+      "published_at": "2026-12-06T11:50:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-07T03:48:28+09:00",
+      "section": "네 생각, 내 생각, 우리 생각"
+    },
+    {
+      "id": "2026-12-07-politics-kang-geumsil-nis-hearing-dec11-ko",
+      "date": "2026-12-06",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-07-politics-kang-geumsil-nis-hearing-dec11-ko.html",
+      "published_at": "2026-12-06T20:30:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-07T03:48:28+09:00",
+      "section": "여의도 한 입 외교 한 접시"
+    },
+    {
+      "id": "2026-12-07-company-hanwha-top5-defense-assets-ko",
+      "date": "2026-12-07",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-07-company-hanwha-top5-defense-assets-ko.html",
+      "published_at": "2026-12-07T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-07T03:48:28+09:00",
+      "section": "재벌집의 도박판"
     }
   ],
   "release_state": "published_verified",
@@ -4027,11 +4247,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 330,
-    "article_pages": 330,
+    "article_topics": 355,
+    "article_pages": 355,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-06T12:41:21+09:00",
+  "last_content_modified_at": "2026-12-07T04:51:30+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
