@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-06",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-06T10:22:33+09:00",
+  "updated_at": "2026-12-06T10:30:30+09:00",
   "targets": {
-    "article_topics": 57,
-    "article_topics_published": 57,
-    "article_pages_published": 33
+    "article_topics": 60,
+    "article_topics_published": 60,
+    "article_pages_published": 36
   },
   "items": [
     {
@@ -561,6 +561,16 @@
       "modified_at": "2026-12-05T21:40:53+09:00"
     },
     {
+      "id": "2026-12-06-ayumi-hwang-jungeum-feud-denial",
+      "date": "2026-12-06",
+      "url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-06-ayumi-hwang-jungeum-feud-denial.html",
+      "published_at": "2026-12-06T07:40:05+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-06T10:30:30+09:00"
+    },
+    {
       "id": "2026-12-06-ansan-station-prayer-image-factcheck",
       "date": "2026-12-06",
       "url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-06-ansan-station-prayer-image-factcheck.html",
@@ -611,6 +621,26 @@
       "modified_at": "2026-12-06T08:36:19+09:00"
     },
     {
+      "id": "2026-12-06-jokwon-guyonggyu-dating-rumor",
+      "date": "2026-12-06",
+      "url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-06-jokwon-guyonggyu-dating-rumor.html",
+      "published_at": "2026-12-06T08:36:19+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-06T10:30:30+09:00"
+    },
+    {
+      "id": "2026-12-06-seojanghun-eomjungwon-flirting-denial",
+      "date": "2026-12-06",
+      "url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-06-seojanghun-eomjungwon-flirting-denial.html",
+      "published_at": "2026-12-06T08:36:19+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-06T10:30:30+09:00"
+    },
+    {
       "id": "2026-12-06-bitcoin-quantum-dormant-wallet-rumor",
       "date": "2026-12-06",
       "url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-06-bitcoin-quantum-dormant-wallet-rumor.html",
@@ -631,7 +661,7 @@
       "modified_at": "2026-12-06T10:22:33+09:00"
     }
   ],
-  "last_content_modified_at": "2026-12-06T10:22:33+09:00",
+  "last_content_modified_at": "2026-12-06T10:30:30+09:00",
   "cartoon": {
     "date": "2026-11-30",
     "url": "https://insight2u.github.io/macro-research-hub/journal-monday/cartoons.html#toon-20261130",
@@ -641,8 +671,8 @@
   },
   "manifest_policy": "Rebuilt from published HTML and content commit times before every checked push; revisions do not count as new articles.",
   "indexed_totals": {
-    "article_topics": 57,
-    "article_pages": 33,
+    "article_topics": 60,
+    "article_pages": 36,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
   "revision_history": [
