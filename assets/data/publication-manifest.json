@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-06",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-06T12:41:21+09:00",
+  "updated_at": "2026-12-06T20:30:00+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 10,
-    "article_pages_published": 10,
+    "article_topics_published": 15,
+    "article_pages_published": 15,
     "languages": [
       "ko",
       "en",
@@ -3950,6 +3950,61 @@
       "status": "published",
       "modified_at": "2026-12-06T12:16:59+09:00",
       "section": "의식주 솔루션(소득 투자)"
+    },
+    {
+          "id": "2026-12-06-industry-chip-exports-nvidia-10q-ko",
+          "date": "2026-12-06",
+          "url": "https://insight2u.github.io/macro-research-hub/2026-12-06-industry-chip-exports-nvidia-10q-ko.html",
+          "published_at": "2026-12-06T20:30:00+09:00",
+          "channel": "web",
+          "language": "ko",
+          "status": "published",
+          "modified_at": "2026-12-06T20:30:00+09:00",
+          "section": "공장장 보고"
+    },
+    {
+          "id": "2026-12-06-consumer-october-retail-online-offline-ko",
+          "date": "2026-12-06",
+          "url": "https://insight2u.github.io/macro-research-hub/2026-12-06-consumer-october-retail-online-offline-ko.html",
+          "published_at": "2026-12-06T20:30:00+09:00",
+          "channel": "web",
+          "language": "ko",
+          "status": "published",
+          "modified_at": "2026-12-06T20:30:00+09:00",
+          "section": "트렌드人체크카드"
+    },
+    {
+          "id": "2026-12-06-politics-december-hearings-week-ko",
+          "date": "2026-12-06",
+          "url": "https://insight2u.github.io/macro-research-hub/2026-12-06-politics-december-hearings-week-ko.html",
+          "published_at": "2026-12-06T20:30:00+09:00",
+          "channel": "web",
+          "language": "ko",
+          "status": "published",
+          "modified_at": "2026-12-06T20:30:00+09:00",
+          "section": "여의도 한 입, 외교 한 접시"
+    },
+    {
+          "id": "2026-12-06-finance-bitcoin-quantum-qday-ko",
+          "date": "2026-12-06",
+          "url": "https://insight2u.github.io/macro-research-hub/2026-12-06-finance-bitcoin-quantum-qday-ko.html",
+          "published_at": "2026-12-06T20:30:00+09:00",
+          "channel": "web",
+          "language": "ko",
+          "status": "published",
+          "modified_at": "2026-12-06T20:30:00+09:00",
+          "section": "마이다스의 Z-Tech"
+    },
+    {
+          "id": "2026-12-06-culture-december-carols-box-office-ko",
+          "date": "2026-12-06",
+          "url": "https://insight2u.github.io/macro-research-hub/2026-12-06-culture-december-carols-box-office-ko.html",
+          "published_at": "2026-12-06T20:30:00+09:00",
+          "channel": "web",
+          "language": "ko",
+          "status": "published",
+          "modified_at": "2026-12-06T20:30:00+09:00",
+          "section": "도파민성애자"
     },
     {
       "id": "2026-12-06-housing-reconstruction-levy-far-floor-ratio-ko",
