@@ -1,7 +1,25 @@
 {
   "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQLg57KWFEweA6IiXJPteLA",
-  "updated_at": "2026-12-06T09:21:49.358987+09:00",
+  "updated_at": "2026-12-06T09:25:35.230853+09:00",
   "items": [
+    {
+      "id": "OSRDV1dZYTU",
+      "title": "2026.12.06 | 건강 | 독감 입원환자 1,356명, 한 주 만에 39% 늘었다, 65세 이상 무료접종은 아직 늦지 않았다",
+      "url": "https://www.youtube.com/watch?v=OSRDV1dZYTU",
+      "date": "2026.12.06",
+      "published_at": "2026-12-06T00:24:58+00:00",
+      "article": "",
+      "order": 0
+    },
+    {
+      "id": "D3Shdps76OY",
+      "title": "2026.12.06 | 경제 | 12월 6일 아침 브리핑, 미국 소비심리 55.7로 반등, 조희대 탄핵 공방 이어져",
+      "url": "https://www.youtube.com/watch?v=D3Shdps76OY",
+      "date": "2026.12.06",
+      "published_at": "2026-12-06T00:24:28+00:00",
+      "article": "",
+      "order": 1
+    },
     {
       "id": "IdlMs0T_Z3I",
       "title": "2026.12.06 | 종합 | 12월 6일 일요일 종합 브리핑, 오늘 아침 소식 아홉 가지",
@@ -9,7 +27,7 @@
       "date": "2026.12.06",
       "published_at": "2026-12-06T00:14:38+00:00",
       "article": "",
-      "order": 0
+      "order": 2
     },
     {
       "id": "_Wgu3v9k0M0",
@@ -18,7 +36,7 @@
       "date": "2026.12.06",
       "published_at": "2026-12-06T00:14:18+00:00",
       "article": "",
-      "order": 1
+      "order": 3
     },
     {
       "id": "GSV9Y2k7MBI",
@@ -27,7 +45,7 @@
       "date": "2026.12.06",
       "published_at": "2026-12-06T00:10:12+00:00",
       "article": "",
-      "order": 2
+      "order": 4
     },
     {
       "id": "zIuImqKo5Y8",
@@ -36,7 +54,7 @@
       "date": "2026.12.06",
       "published_at": "2026-12-06T00:09:49+00:00",
       "article": "",
-      "order": 3
+      "order": 5
     },
     {
       "id": "MLu-izF-6kw",
@@ -45,7 +63,7 @@
       "date": "2026.12.06",
       "published_at": "2026-12-06T00:08:28+00:00",
       "article": "",
-      "order": 4
+      "order": 6
     },
     {
       "id": "-xla2RwZRjk",
@@ -54,7 +72,7 @@
       "date": "2026.12.06",
       "published_at": "2026-12-06T00:08:09+00:00",
       "article": "",
-      "order": 5
+      "order": 7
     },
     {
       "id": "Q1jHmPB5Sdw",
@@ -63,16 +81,7 @@
       "date": "2026.12.06",
       "published_at": "2026-12-06T00:07:50+00:00",
       "article": "",
-      "order": 6
-    },
-    {
-      "id": "JtG2lCtxeAg",
-      "title": "2026.12.06 | 경제 | 12월 6일 아침 브리핑, 미국 소비심리 55.7로 반등, 조희대 탄핵 공방 이어져",
-      "url": "https://www.youtube.com/watch?v=JtG2lCtxeAg",
-      "date": "2026.12.06",
-      "published_at": "2026-12-05T23:27:27+00:00",
-      "article": "",
-      "order": 7
+      "order": 8
     },
     {
       "id": "SX7MzcdqJy0",
@@ -81,7 +90,7 @@
       "date": "2026.12.06",
       "published_at": "2026-12-05T22:56:16+00:00",
       "article": "",
-      "order": 8
+      "order": 9
     },
     {
       "id": "5D8fQJmACRU",
@@ -90,7 +99,7 @@
       "date": "2026.12.05",
       "published_at": "2026-12-05T01:07:14+00:00",
       "article": "",
-      "order": 9
+      "order": 10
     },
     {
       "id": "DhK9gfYnC5I",
@@ -99,7 +108,7 @@
       "date": "2026.12.05",
       "published_at": "2026-12-05T01:06:46+00:00",
       "article": "",
-      "order": 10
+      "order": 11
     },
     {
       "id": "yJp1AX8LRg0",
@@ -108,7 +117,7 @@
       "date": "2026.12.05",
       "published_at": "2026-12-05T01:06:10+00:00",
       "article": "",
-      "order": 11
+      "order": 12
     },
     {
       "id": "2G_s-M20nAI",
@@ -116,15 +125,6 @@
       "url": "https://www.youtube.com/watch?v=2G_s-M20nAI",
       "date": "2026.12.05",
       "published_at": "2026-12-05T01:05:36+00:00",
-      "article": "",
-      "order": 12
-    },
-    {
-      "id": "W-N-cSN2rdw",
-      "title": "2026.12.05 | 여론 | 갤럽 685호, 정당 지지 37% 대 28%, 응답률 10.3%를 같이 읽기",
-      "url": "https://www.youtube.com/watch?v=W-N-cSN2rdw",
-      "date": "2026.12.05",
-      "published_at": "2026-12-05T01:05:03+00:00",
       "article": "",
       "order": 13
     }
