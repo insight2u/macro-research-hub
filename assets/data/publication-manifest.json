@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-06",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-06T09:59:28+09:00",
+  "updated_at": "2026-12-06T11:42:18+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 6,
-    "article_pages_published": 6,
+    "article_topics_published": 7,
+    "article_pages_published": 7,
     "languages": [
       "ko",
       "en",
@@ -1812,7 +1812,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/commit/58109e5d4c3ed02493abd54c70546a7f1c2b2a35",
       "section": "마이다스의 Z-Tech",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-06T11:24:05+09:00"
     },
     {
       "id": "report-2026-11-28-rates-and-prices-1998-2008-record-zh",
@@ -2052,7 +2052,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/commit/58109e5d4c3ed02493abd54c70546a7f1c2b2a35",
       "section": "마이다스의 Z-Tech",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-06T11:34:40+09:00"
     },
     {
       "id": "report-2026-11-28-japan-long-adjustment-aging-condos-ko",
@@ -2148,7 +2148,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/commit/58109e5d4c3ed02493abd54c70546a7f1c2b2a35",
       "section": "마이다스의 Z-Tech",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-06T11:34:40+09:00"
     },
     {
       "id": "report-2026-11-28-rates-and-prices-1998-2008-record-en",
@@ -2208,7 +2208,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/commit/58109e5d4c3ed02493abd54c70546a7f1c2b2a35",
       "section": "마이다스의 Z-Tech",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-06T11:24:05+09:00"
     },
     {
       "id": "report-2026-11-28-rates-and-prices-1998-2008-record-es",
@@ -2232,7 +2232,7 @@
       "status": "published",
       "evidence_url": "https://github.com/insight2u/macro-research-hub/commit/58109e5d4c3ed02493abd54c70546a7f1c2b2a35",
       "section": "마이다스의 Z-Tech",
-      "modified_at": "2026-12-05T21:43:21+09:00"
+      "modified_at": "2026-12-06T11:34:40+09:00"
     },
     {
       "id": "report-2026-11-28-rate-regime-expert-view-official-figures-en",
@@ -3744,7 +3744,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-06T09:59:14+09:00",
+      "modified_at": "2026-12-06T11:15:04+09:00",
       "section": "글로벌 트렌드 모니터"
     },
     {
@@ -3851,7 +3851,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-06T09:59:14+09:00",
+      "modified_at": "2026-12-06T11:15:04+09:00",
       "section": "공장장 보고"
     },
     {
@@ -3894,7 +3894,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-06T09:25:40+09:00"
+      "modified_at": "2026-12-06T11:19:53+09:00"
     },
     {
       "id": "2026-12-06-morning-briefing-ko",
@@ -3917,6 +3917,17 @@
       "status": "published",
       "modified_at": "2026-12-06T07:25:54+09:00",
       "section": "역사로 오늘을 읽다"
+    },
+    {
+      "id": "2026-12-06-japan-household-economy-four-numbers-ko",
+      "date": "2026-12-06",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-06-japan-household-economy-four-numbers-ko.html",
+      "published_at": "2026-12-06T11:45:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-06T11:42:18+09:00",
+      "section": "돈 벌러 세계속으로"
     }
   ],
   "release_state": "published_verified",
@@ -3928,11 +3939,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 326,
-    "article_pages": 326,
+    "article_topics": 327,
+    "article_pages": 327,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-06T09:59:28+09:00",
+  "last_content_modified_at": "2026-12-06T11:42:18+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
