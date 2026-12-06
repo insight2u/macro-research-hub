@@ -4,9 +4,9 @@
   "timezone": "Asia/Seoul",
   "updated_at": "2026-12-07T08:12:02+09:00",
   "targets": {
-    "article_topics": 64,
-    "article_topics_published": 64,
-    "article_pages_published": 40
+    "article_topics": 69,
+    "article_topics_published": 69,
+    "article_pages_published": 45
   },
   "items": [
     {
@@ -699,6 +699,56 @@
       "language": "ko",
       "status": "published",
       "modified_at": "2026-12-07T08:12:02+09:00"
+    },
+    {
+      "id": "2026-12-07-conspiracy-bitcoin-quantum-hack-rumor",
+      "date": "2026-12-07",
+      "url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-07-conspiracy-bitcoin-quantum-hack-rumor.html",
+      "published_at": null,
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": null
+    },
+    {
+      "id": "2026-12-07-entertainment-leehongki-taolla-ost-release",
+      "date": "2026-12-07",
+      "url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-07-entertainment-leehongki-taolla-ost-release.html",
+      "published_at": null,
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": null
+    },
+    {
+      "id": "2026-12-07-politics-budget-passed-remaining-week",
+      "date": "2026-12-07",
+      "url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-07-politics-budget-passed-remaining-week.html",
+      "published_at": null,
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": null
+    },
+    {
+      "id": "2026-12-07-wedding-cost-duo-381m-total",
+      "date": "2026-12-07",
+      "url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-07-wedding-cost-duo-381m-total.html",
+      "published_at": null,
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": null
+    },
+    {
+      "id": "2026-12-07-chaebol-hanwha-split-structure",
+      "date": "2026-12-07",
+      "url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-07-chaebol-hanwha-split-structure.html",
+      "published_at": null,
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": null
     }
   ],
   "last_content_modified_at": "2026-12-07T08:12:02+09:00",
@@ -711,8 +761,8 @@
   },
   "manifest_policy": "Rebuilt from published HTML and content commit times before every checked push; revisions do not count as new articles.",
   "indexed_totals": {
-    "article_topics": 64,
-    "article_pages": 40,
+    "article_topics": 69,
+    "article_pages": 45,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
   "revision_history": [
