@@ -4278,7 +4278,8 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": null
+      "modified_at": "2026-12-07T09:00:00+09:00",
+      "section": "경제 체온계"
     }
   ],
   "release_state": "published_verified",
