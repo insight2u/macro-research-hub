@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-08",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-08T08:39:19+09:00",
+  "updated_at": "2026-12-08T08:40:01+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 7,
-    "article_pages_published": 7,
+    "article_topics_published": 8,
+    "article_pages_published": 8,
     "languages": [
       "ko",
       "en",
@@ -14,8 +14,8 @@
       "zh",
       "es"
     ],
-    "article_topics_prepared": 7,
-    "article_pages_prepared": 7
+    "article_topics_prepared": 8,
+    "article_pages_prepared": 8
   },
   "items": [
     {
@@ -4357,6 +4357,17 @@
       "status": "published",
       "modified_at": "2026-12-08T08:39:19+09:00",
       "section": "라이프人정글"
+    },
+    {
+      "id": "2026-12-08-finance-bok-dissent-two-members-growth-41-ko",
+      "date": "2026-12-08",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-08-finance-bok-dissent-two-members-growth-41-ko.html",
+      "published_at": "2026-12-08T08:40:01+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-08T08:40:01+09:00",
+      "section": "마이다스의 Z-Tech"
     }
   ],
   "release_state": "published_verified",
@@ -4368,11 +4379,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 363,
-    "article_pages": 363,
+    "article_topics": 364,
+    "article_pages": 364,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-08T08:39:19+09:00",
+  "last_content_modified_at": "2026-12-08T08:40:01+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
