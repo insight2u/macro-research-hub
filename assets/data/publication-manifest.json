@@ -5,8 +5,8 @@
   "updated_at": "2026-12-07T08:25:17+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 13,
-    "article_pages_published": 13,
+    "article_topics_published": 14,
+    "article_pages_published": 14,
     "languages": [
       "ko",
       "en",
@@ -4269,6 +4269,16 @@
       "status": "published",
       "modified_at": "2026-12-07T07:43:35+09:00",
       "section": "Today's Bookz"
+    },
+    {
+      "id": "2026-12-07-economy-church-industry-idle-property-ko",
+      "date": "2026-12-07",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-07-economy-church-industry-idle-property-ko.html",
+      "published_at": "2026-12-07T09:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": null
     }
   ],
   "release_state": "published_verified",
@@ -4280,8 +4290,8 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 358,
-    "article_pages": 358,
+    "article_topics": 359,
+    "article_pages": 359,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
   "last_content_modified_at": "2026-12-07T08:25:17+09:00",
