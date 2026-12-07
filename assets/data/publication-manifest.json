@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-07T09:06:57+09:00",
+  "updated_at": "2026-12-08T07:47:35+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 14,
-    "article_pages_published": 14,
+    "article_topics_published": 3,
+    "article_pages_published": 3,
     "languages": [
       "ko",
       "en",
@@ -14,8 +14,8 @@
       "zh",
       "es"
     ],
-    "article_topics_prepared": 21,
-    "article_pages_prepared": 105
+    "article_topics_prepared": 3,
+    "article_pages_prepared": 3
   },
   "items": [
     {
@@ -4069,7 +4069,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-07T03:48:28+09:00",
+      "modified_at": "2026-12-07T21:48:20+09:00",
       "section": "마이다스의 Z-Tech"
     },
     {
@@ -4091,7 +4091,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-07T03:48:28+09:00",
+      "modified_at": "2026-12-07T21:48:31+09:00",
       "section": "경제 체온계"
     },
     {
@@ -4168,7 +4168,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-07T03:48:28+09:00",
+      "modified_at": "2026-12-07T21:48:20+09:00",
       "section": "트렌드人체크카드"
     },
     {
@@ -4212,7 +4212,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-07T03:48:28+09:00",
+      "modified_at": "2026-12-07T21:55:55+09:00",
       "section": "네 생각, 내 생각, 우리 생각"
     },
     {
@@ -4234,7 +4234,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-07T07:43:35+09:00",
+      "modified_at": "2026-12-07T21:48:31+09:00",
       "section": "재벌집의 도박판"
     },
     {
@@ -4280,6 +4280,39 @@
       "status": "published",
       "modified_at": "2026-12-07T09:06:57+09:00",
       "section": "경제 체온계"
+    },
+    {
+      "id": "2026-12-08-finance-kospi-5200-open-up-190-close-down-034-ko",
+      "date": "2026-12-08",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-08-finance-kospi-5200-open-up-190-close-down-034-ko.html",
+      "published_at": "2026-12-08T07:04:26+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-08T07:04:22+09:00",
+      "section": "마이다스의 Z-Tech"
+    },
+    {
+      "id": "2026-12-08-industry-lges-cyberattack-15-plants-10-restarted-ko",
+      "date": "2026-12-08",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-08-industry-lges-cyberattack-15-plants-10-restarted-ko.html",
+      "published_at": "2026-12-08T07:04:26+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-08T07:04:22+09:00",
+      "section": "공장장 보고"
+    },
+    {
+      "id": "2026-12-08-global-nvidia-10q-delay-internal-control-ko",
+      "date": "2026-12-08",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-08-global-nvidia-10q-delay-internal-control-ko.html",
+      "published_at": "2026-12-08T07:04:26+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-08T07:04:22+09:00",
+      "section": "돈 벌러 세계속으로"
     }
   ],
   "release_state": "published_verified",
@@ -4295,7 +4328,7 @@
     "article_pages": 359,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-07T09:06:57+09:00",
+  "last_content_modified_at": "2026-12-08T07:47:35+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
