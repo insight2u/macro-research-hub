@@ -52,7 +52,7 @@ s=open(fn,encoding='utf-8').read()
 # hero figure after lead / importance
 URL='https://insight2u.github.io/macro-research-hub/assets/img/'
 HERO=URL+'society-20261207-ai-agent-gate.jpg'; OG=URL+'society-20261207-ai-agent-gate-og.jpg'
-fig=f'<figure><img class="hero" src="{HERO}" alt="수화기를 바닥에 내려놓은 하늘색 로봇 옆에 빨간 불이 켜진 차단기가 길을 막고 있다. 바닥에는 장난감 블록 두 개가 놓여 있다." width="1600" height="900" loading="eager"><figcaption class="image-credit">자체 제작 3D 렌더(Three.js(MIT 라이선스), 외부 이미지 소스 없음). DailyShot 제작.</figcaption></figure>'
+fig=f'<figure><img class="hero" src="{HERO}" alt="어두운 바닥 위에 세워 둔 스마트폰 양옆에 차단기 두 대가 있다. 왼쪽 차단기는 내려와 길을 막고 있고 오른쪽 차단기는 올라가 길이 열려 있다." width="1600" height="900" loading="eager"><figcaption class="image-credit">자체 제작 3D 렌더(Three.js(MIT 라이선스), 외부 이미지 소스 없음). DailyShot 제작.</figcaption></figure>'
 s=s.replace('<aside class="reader-importance">',fig+'<aside class="reader-importance">',1)
 def setmeta(s,pat,val):
     return re.sub(pat,lambda m:m.group(1)+val,s)
