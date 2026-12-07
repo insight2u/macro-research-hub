@@ -47,7 +47,7 @@ s=s.replace('<h2>인용한 영상</h2>','<h2>인용한 영상</h2>'+raw,1)
 # hero figure after lead / importance
 URL='https://insight2u.github.io/macro-research-hub/assets/img/'
 HERO=URL+'society-20261207-parenting-blocks.jpg'; OG=URL+'society-20261207-parenting-blocks-og.jpg'
-fig=f'<figure><img class="hero" src="{HERO}" alt="어두운 바닥 위에 책이 열일곱 권 높이 쌓여 위쪽이 흐트러져 있고, 오른쪽에는 다섯 권짜리 낮은 책더미와 연필 한 자루가 놓여 있다." width="1600" height="900" loading="eager"><figcaption class="image-credit">자체 제작 3D 렌더(Three.js(MIT 라이선스), 외부 이미지 소스 없음). DailyShot 제작.</figcaption></figure>'
+fig=f'<figure><img class="hero" src="{HERO}" alt="어두운 바닥 위에 천 장정 책 열한 권이 흐트러지게 높이 쌓여 있고, 오른쪽에는 네 권짜리 낮은 책더미 위에 연필 한 자루가 놓여 있다." width="1600" height="900" loading="eager"><figcaption class="image-credit">자체 제작 3D 렌더(Three.js(MIT 라이선스), 외부 이미지 소스 없음). DailyShot 제작.</figcaption></figure>'
 s=s.replace('<aside class="reader-importance">',fig+'<aside class="reader-importance">',1)
 def setmeta(s,pat,val):
     return re.sub(pat,lambda m:m.group(1)+val,s)
