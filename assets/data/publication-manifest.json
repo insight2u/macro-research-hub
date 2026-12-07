@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-08",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-08T08:47:10+09:00",
+  "updated_at": "2026-12-08T08:48:46+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 9,
-    "article_pages_published": 9,
+    "article_topics_published": 10,
+    "article_pages_published": 10,
     "languages": [
       "ko",
       "en",
@@ -14,8 +14,8 @@
       "zh",
       "es"
     ],
-    "article_topics_prepared": 9,
-    "article_pages_prepared": 9
+    "article_topics_prepared": 10,
+    "article_pages_prepared": 10
   },
   "items": [
     {
@@ -4379,6 +4379,17 @@
       "status": "published",
       "modified_at": "2026-12-08T08:47:10+09:00",
       "section": "네 생각, 내 생각, 우리 생각"
+    },
+    {
+      "id": "2026-12-08-culture-avengers-doomsday-dune3-presale-race-ko",
+      "date": "2026-12-08",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-08-culture-avengers-doomsday-dune3-presale-race-ko.html",
+      "published_at": "2026-12-08T08:48:46+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-08T08:48:46+09:00",
+      "section": "도파민성애자"
     }
   ],
   "release_state": "published_verified",
@@ -4390,11 +4401,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 365,
-    "article_pages": 365,
+    "article_topics": 366,
+    "article_pages": 366,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-08T08:47:10+09:00",
+  "last_content_modified_at": "2026-12-08T08:48:46+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
