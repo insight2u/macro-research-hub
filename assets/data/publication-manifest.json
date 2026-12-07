@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-08",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-08T08:34:26+09:00",
+  "updated_at": "2026-12-08T08:38:11+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 5,
-    "article_pages_published": 5,
+    "article_topics_published": 6,
+    "article_pages_published": 6,
     "languages": [
       "ko",
       "en",
@@ -14,8 +14,8 @@
       "zh",
       "es"
     ],
-    "article_topics_prepared": 5,
-    "article_pages_prepared": 5
+    "article_topics_prepared": 6,
+    "article_pages_prepared": 6
   },
   "items": [
     {
@@ -4335,6 +4335,17 @@
       "status": "published",
       "modified_at": "2026-12-08T08:34:26+09:00",
       "section": "트렌드人체크카드"
+    },
+    {
+      "id": "2026-12-08-politics-chief-justice-impeachment-procedure-dates-ko",
+      "date": "2026-12-08",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-08-politics-chief-justice-impeachment-procedure-dates-ko.html",
+      "published_at": "2026-12-08T08:38:11+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-08T08:38:11+09:00",
+      "section": "여의도 한 입, 외교 한 접시"
     }
   ],
   "release_state": "published_verified",
@@ -4346,11 +4357,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 361,
-    "article_pages": 361,
+    "article_topics": 362,
+    "article_pages": 362,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-08T08:34:26+09:00",
+  "last_content_modified_at": "2026-12-08T08:38:11+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
