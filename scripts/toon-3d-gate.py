@@ -15,7 +15,7 @@ import json,re,sys
 ROOT=Path(__file__).resolve().parents[1]
 JM=ROOT/'journal-monday'
 manifest=json.loads((ROOT/'scripts/toon-3d-manifest.json').read_text())
-pages=[JM/'cartoons.html',JM/'index.html']
+pages=[JM/'cartoons.html',JM/'index.html',JM/'sections.html']
 bad=[]
 for page in pages:
     if not page.is_file(): continue
