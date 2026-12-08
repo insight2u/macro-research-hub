@@ -43,5 +43,15 @@
     "render": "three.js",
     "scene": "t1204",
     "note": "기운 저울·보석함·금고·금화 깔때기·법복 상징 3D (2D 일러스트 원본 대체, 2026-12-08)"
+  },
+  "assets/graphics/cartoon-20261205.jpg": {
+    "render": "three.js",
+    "scene": "t1205",
+    "note": "시상대 로봇 가수·주인 없는 트로피·빈 마이크 상징 3D (AI 가수 1위 만평, 원본 대체, 2026-12-08)"
+  },
+  "assets/graphics/cartoon-20261206.jpg": {
+    "render": "three.js",
+    "scene": "t1206",
+    "note": "매듭진 선로·멈춘 막차·9시 시계·빨간 신호 상징 3D (실사풍 원본 대체, 2026-12-08)"
   }
 }

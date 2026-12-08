@@ -4,7 +4,7 @@
   "line": "1위 시상대 위의 작은 로봇 가수와 주인 없는 황금 트로피, 홀로 선 마이크 스탠드 — 오늘 발행 기사들이 한 장의 그림으로.",
   "meaning": "논평·상징적 풍자. AI 가상 가수의 음악방송 첫 1위, 받을 사람이 없는 트로피와 갈 곳을 잃은 저작권료, 물어 볼 사람이 없는 질문을 그렸습니다. 인물과 장면은 상징이며 실제 발언이 아닙니다.",
   "heading": "12/5 · 만평",
-  "image": "https://lh3.googleusercontent.com/d/1QFbPXLZVluQW57P2PRHsoma0dUDtXEyS",
+  "image": "https://insight2u.github.io/macro-research-hub/assets/graphics/cartoon-20261205.jpg",
   "href": "archive/2026-12-05-cartoon.html"
  },
  "en": {
