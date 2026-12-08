@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-08",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-08T09:52:46+09:00",
+  "updated_at": "2026-12-08T09:58:03+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 13,
-    "article_pages_published": 13,
+    "article_topics_published": 14,
+    "article_pages_published": 14,
     "languages": [
       "ko",
       "en",
@@ -14,8 +14,8 @@
       "zh",
       "es"
     ],
-    "article_topics_prepared": 13,
-    "article_pages_prepared": 13
+    "article_topics_prepared": 14,
+    "article_pages_prepared": 14
   },
   "items": [
     {
@@ -4423,6 +4423,17 @@
       "status": "published",
       "modified_at": "2026-12-08T09:52:46+09:00",
       "section": "어울렁더울렁(엔터테인먼트)"
+    },
+    {
+      "id": "2026-12-08-health-flu-rsv-noro-triple-spread-infants-ko",
+      "date": "2026-12-08",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-08-health-flu-rsv-noro-triple-spread-infants-ko.html",
+      "published_at": "2026-12-08T09:58:03+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-08T09:58:03+09:00",
+      "section": "나 오래 살래!"
     }
   ],
   "release_state": "published_verified",
@@ -4434,11 +4445,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 369,
-    "article_pages": 369,
+    "article_topics": 370,
+    "article_pages": 370,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-08T09:52:46+09:00",
+  "last_content_modified_at": "2026-12-08T09:58:03+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
