@@ -58,5 +58,10 @@
     "render": "three.js",
     "scene": "t1207",
     "note": "최고점에 멈춘 금빛 진자·화살표 그림자·거래소 홀 기둥 상징 3D (전광판 글자·동물 캐릭터 제거 재제작, 2026-12-08)"
+  },
+  "assets/img/hero-20261208-economy-bok-survey-middle-class-verify.jpg": {
+    "render": "three.js",
+    "scene": "tasset",
+    "note": "금화 탑 양극화 상징 3D (한은 가계금융복지조사 검증 기사 히어로, 2026-12-08)"
   }
 }
