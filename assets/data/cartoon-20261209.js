@@ -11,7 +11,7 @@
  "en": {
   "title": "Editorial cartoon: a red ball off a spring, a balance standing still",
   "line": "On a dark stage a red ball bounces high off a compressed brass spring, leaving a faint trail, while a brass balance stands still with both pans level.",
-  "meaning": "Commentary and symbolic satire on the KOSPI rebound (+2.00%) on December 8 and the Fed rate decision due that night: the red ball off the spring is the rebounding market, the still balance is the Fed weighing its decision. Figures and scenes are symbolic, not actual statements. DailyShot original.",
+  "meaning": "Commentary and symbolic satire on the KOSPI rebound (+2.00%) on December 8 and the Fed rate decision due the next day (US time): the red ball off the spring is the rebounding market, the still balance is the Fed weighing its decision. Figures and scenes are symbolic, not actual statements. DailyShot original.",
   "alt": "A 3D cartoon on a dark stage: a red ball bounces high off a compressed brass spring with three faint ghost images trailing below, and a brass balance stands with both pans level. No text or people in the image. DailyShot original 3D render.",
   "heading": "12/9 · Editorial cartoon",
   "image": "https://insight2u.github.io/macro-research-hub/assets/graphics/cartoon-20261209.jpg",
