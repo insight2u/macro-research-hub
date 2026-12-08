@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-09T00:08:07+09:00",
+  "updated_at": "2026-12-09T07:02:51+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 23,
-    "article_pages_published": 23,
+    "article_topics_published": 2,
+    "article_pages_published": 2,
     "languages": [
       "ko",
       "en",
@@ -3383,7 +3383,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-07T07:43:35+09:00",
+      "modified_at": "2026-12-08T20:49:37+09:00",
       "section": "만평"
     },
     {
@@ -3579,7 +3579,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-07T07:43:35+09:00",
+      "modified_at": "2026-12-08T20:49:37+09:00",
       "section": "만평"
     },
     {
@@ -4322,7 +4322,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-08T08:34:05+09:00",
+      "modified_at": "2026-12-08T08:34:07+09:00",
       "section": "의식주 솔루션(소득 투자)"
     },
     {
@@ -4333,7 +4333,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-08T08:34:26+09:00",
+      "modified_at": "2026-12-08T08:34:27+09:00",
       "section": "트렌드人체크카드"
     },
     {
@@ -4355,7 +4355,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-08T08:39:19+09:00",
+      "modified_at": "2026-12-08T08:39:20+09:00",
       "section": "라이프人정글"
     },
     {
@@ -4366,7 +4366,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-08T08:40:01+09:00",
+      "modified_at": "2026-12-08T08:40:02+09:00",
       "section": "마이다스의 Z-Tech"
     },
     {
@@ -4377,7 +4377,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-08T08:47:10+09:00",
+      "modified_at": "2026-12-08T08:47:11+09:00",
       "section": "네 생각, 내 생각, 우리 생각"
     },
     {
@@ -4388,7 +4388,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-08T08:48:46+09:00",
+      "modified_at": "2026-12-08T08:48:52+09:00",
       "section": "도파민성애자"
     },
     {
@@ -4399,7 +4399,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-08T09:34:36+09:00",
+      "modified_at": "2026-12-08T09:34:43+09:00",
       "section": "경제 체온계"
     },
     {
@@ -4410,7 +4410,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-08T09:36:11+09:00",
+      "modified_at": "2026-12-08T09:36:12+09:00",
       "section": "재벌집의 도박판"
     },
     {
@@ -4421,7 +4421,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-08T09:52:46+09:00",
+      "modified_at": "2026-12-08T09:54:16+09:00",
       "section": "어울렁더울렁(엔터테인먼트)"
     },
     {
@@ -4432,7 +4432,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-08T09:58:03+09:00",
+      "modified_at": "2026-12-08T09:58:09+09:00",
       "section": "나 오래 살래!"
     },
     {
@@ -4443,7 +4443,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-08T10:00:15+09:00",
+      "modified_at": "2026-12-08T10:00:16+09:00",
       "section": "역사로 오늘을 읽다"
     },
     {
@@ -4454,7 +4454,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-08T10:06:37+09:00",
+      "modified_at": "2026-12-08T10:06:38+09:00",
       "section": "초합금의 변신은 무죄 / 드래곤볼을 삼킨 요술공주 (망가/특촬)"
     },
     {
@@ -4465,7 +4465,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-08T10:08:28+09:00",
+      "modified_at": "2026-12-08T10:08:29+09:00",
       "section": "Today's Bookz (책소개)"
     },
     {
@@ -4476,7 +4476,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-08T11:18:44+09:00",
+      "modified_at": "2026-12-08T11:23:29+09:00",
       "section": "Daily News Briefing"
     },
     {
@@ -4487,7 +4487,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-08T11:28:39+09:00",
+      "modified_at": "2026-12-08T13:14:43+09:00",
       "section": "sunday-journal"
     },
     {
@@ -4498,7 +4498,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-08T12:01:02+09:00",
+      "modified_at": "2026-12-08T22:02:29+09:00",
       "section": "finance"
     },
     {
@@ -4509,7 +4509,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-08T12:07:33+09:00",
+      "modified_at": "2026-12-08T12:09:42+09:00",
       "section": "마이다스의 Z-Tech"
     },
     {
@@ -4520,7 +4520,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-08T13:18:03+09:00",
+      "modified_at": "2026-12-08T13:20:05+09:00",
       "section": "마이다스의 Z-Tech"
     },
     {
@@ -4531,8 +4531,19 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-09T00:08:07+09:00",
+      "modified_at": "2026-12-09T00:08:41+09:00",
       "section": "스포츠의 계산대"
+    },
+    {
+      "id": "2026-12-09-morning-briefing-ko",
+      "date": "2026-12-09",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-09-morning-briefing-ko.html",
+      "published_at": "2026-12-09T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-09T06:43:07+09:00",
+      "section": "Daily News Briefing"
     }
   ],
   "release_state": "published_verified",
@@ -4544,11 +4555,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 379,
-    "article_pages": 379,
+    "article_topics": 383,
+    "article_pages": 383,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-09T00:08:07+09:00",
+  "last_content_modified_at": "2026-12-09T07:02:51+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",

@@ -63,5 +63,10 @@
     "render": "three.js",
     "scene": "tasset",
     "note": "금화 탑 양극화 상징 3D (한은 가계금융복지조사 검증 기사 히어로, 2026-12-08)"
+  },
+  "journal-monday/assets/toon-20261209.jpg": {
+    "render": "three.js",
+    "scene": "scaleclock",
+    "note": "황동 저울·녹색 돔 의사당 미니어처·법봉·무숫자 벽시계·투표용지 상징 3D (12/9 만평)"
   }
 }
