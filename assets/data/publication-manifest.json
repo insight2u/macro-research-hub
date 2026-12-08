@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-08",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-08T10:06:37+09:00",
+  "updated_at": "2026-12-08T10:08:28+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 16,
-    "article_pages_published": 16,
+    "article_topics_published": 17,
+    "article_pages_published": 17,
     "languages": [
       "ko",
       "en",
@@ -14,8 +14,8 @@
       "zh",
       "es"
     ],
-    "article_topics_prepared": 16,
-    "article_pages_prepared": 16
+    "article_topics_prepared": 17,
+    "article_pages_prepared": 17
   },
   "items": [
     {
@@ -4456,6 +4456,17 @@
       "status": "published",
       "modified_at": "2026-12-08T10:06:37+09:00",
       "section": "초합금의 변신은 무죄 / 드래곤볼을 삼킨 요술공주 (망가/특촬)"
+    },
+    {
+      "id": "2026-12-08-books-three-stores-no1-differ-haruki-protection-ko",
+      "date": "2026-12-08",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-08-books-three-stores-no1-differ-haruki-protection-ko.html",
+      "published_at": "2026-12-08T10:08:28+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-08T10:08:28+09:00",
+      "section": "Today's Bookz (책소개)"
     }
   ],
   "release_state": "published_verified",
@@ -4467,11 +4478,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 372,
-    "article_pages": 372,
+    "article_topics": 373,
+    "article_pages": 373,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-08T10:06:37+09:00",
+  "last_content_modified_at": "2026-12-08T10:08:28+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
