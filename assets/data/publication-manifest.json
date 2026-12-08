@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-08",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-08T12:07:33+09:00",
+  "updated_at": "2026-12-08T13:18:03+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 21,
-    "article_pages_published": 21,
+    "article_topics_published": 22,
+    "article_pages_published": 22,
     "languages": [
       "ko",
       "en",
@@ -14,8 +14,8 @@
       "zh",
       "es"
     ],
-    "article_topics_prepared": 21,
-    "article_pages_prepared": 21
+    "article_topics_prepared": 22,
+    "article_pages_prepared": 22
   },
   "items": [
     {
@@ -4511,6 +4511,17 @@
       "status": "published",
       "modified_at": "2026-12-08T12:07:33+09:00",
       "section": "마이다스의 Z-Tech"
+    },
+    {
+      "id": "2026-12-08-people-jang-chihyeok-1935-2026-gohap-textile-diplomacy-ko",
+      "date": "2026-12-08",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-08-people-jang-chihyeok-1935-2026-gohap-textile-diplomacy-ko.html",
+      "published_at": "2026-12-08T13:18:03+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-08T13:18:03+09:00",
+      "section": "마이다스의 Z-Tech"
     }
   ],
   "release_state": "published_verified",
@@ -4522,11 +4533,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 377,
-    "article_pages": 377,
+    "article_topics": 378,
+    "article_pages": 378,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-08T12:07:33+09:00",
+  "last_content_modified_at": "2026-12-08T13:18:03+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
