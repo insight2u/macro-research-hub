@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-08",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-08T11:18:44+09:00",
+  "updated_at": "2026-12-08T11:28:39+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 18,
-    "article_pages_published": 18,
+    "article_topics_published": 19,
+    "article_pages_published": 19,
     "languages": [
       "ko",
       "en",
@@ -14,8 +14,8 @@
       "zh",
       "es"
     ],
-    "article_topics_prepared": 18,
-    "article_pages_prepared": 18
+    "article_topics_prepared": 19,
+    "article_pages_prepared": 19
   },
   "items": [
     {
@@ -4478,6 +4478,17 @@
       "status": "published",
       "modified_at": "2026-12-08T11:18:44+09:00",
       "section": "Daily News Briefing"
+    },
+    {
+      "id": "2026-12-08-sunday-journal-budget-825-numbers-check-ko",
+      "date": "2026-12-08",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-08-sunday-journal-budget-825-numbers-check-ko.html",
+      "published_at": "2026-12-08T11:28:39+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-08T11:28:39+09:00",
+      "section": "sunday-journal"
     }
   ],
   "release_state": "published_verified",
@@ -4489,11 +4500,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 374,
-    "article_pages": 374,
+    "article_topics": 375,
+    "article_pages": 375,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-08T11:18:44+09:00",
+  "last_content_modified_at": "2026-12-08T11:28:39+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
