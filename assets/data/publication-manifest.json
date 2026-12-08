@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-08",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-08T09:34:36+09:00",
+  "updated_at": "2026-12-08T09:36:11+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 11,
-    "article_pages_published": 11,
+    "article_topics_published": 12,
+    "article_pages_published": 12,
     "languages": [
       "ko",
       "en",
@@ -14,8 +14,8 @@
       "zh",
       "es"
     ],
-    "article_topics_prepared": 11,
-    "article_pages_prepared": 11
+    "article_topics_prepared": 12,
+    "article_pages_prepared": 12
   },
   "items": [
     {
@@ -4401,6 +4401,17 @@
       "status": "published",
       "modified_at": "2026-12-08T09:34:36+09:00",
       "section": "경제 체온계"
+    },
+    {
+      "id": "2026-12-08-company-treasury-share-cancel-1262-zero-ko",
+      "date": "2026-12-08",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-08-company-treasury-share-cancel-1262-zero-ko.html",
+      "published_at": "2026-12-08T09:36:11+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-08T09:36:11+09:00",
+      "section": "재벌집의 도박판"
     }
   ],
   "release_state": "published_verified",
@@ -4412,11 +4423,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 367,
-    "article_pages": 367,
+    "article_topics": 368,
+    "article_pages": 368,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-08T09:34:36+09:00",
+  "last_content_modified_at": "2026-12-08T09:36:11+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
