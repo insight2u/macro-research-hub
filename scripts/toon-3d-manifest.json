@@ -1,6 +1,27 @@
 {
-  "journal-monday/assets/toon-20261130.jpg": {"render": "three.js", "scene": "sharewheel", "note": "지분 서류 더미·빈 의자·투표함·운전대 상징 3D (2D 애니 원본 대체, 2026-12-08)"},
-  "journal-monday/assets/toon-20261201.jpg": {"render": "three.js", "scene": "lockbox", "note": "서류 트레이·자물쇠 투표함 상징 3D (2D 애니 원본 대체, 2026-12-08)"},
-  "journal-monday/assets/toon-20261205.jpg": {"render": "three.js", "scene": "signmagni", "note": "경고 간판·돋보기·얇은 문서 상징 3D (2D 시네마틱 원본 대체, 2026-12-08)"},
-  "journal-monday/assets/toon-20261208.jpg": {"render": "three.js", "scene": "catpress", "note": "빈 연단·발바닥 배지·마이크·카메라 상징 3D"}
+  "journal-monday/assets/toon-20261130.jpg": {
+    "render": "three.js",
+    "scene": "sharewheel",
+    "note": "지분 서류 더미·빈 의자·투표함·운전대 상징 3D (2D 애니 원본 대체, 2026-12-08)"
+  },
+  "journal-monday/assets/toon-20261201.jpg": {
+    "render": "three.js",
+    "scene": "lockbox",
+    "note": "서류 트레이·자물쇠 투표함 상징 3D (2D 애니 원본 대체, 2026-12-08)"
+  },
+  "journal-monday/assets/toon-20261205.jpg": {
+    "render": "three.js",
+    "scene": "signmagni",
+    "note": "경고 간판·돋보기·얇은 문서 상징 3D (2D 시네마틱 원본 대체, 2026-12-08)"
+  },
+  "journal-monday/assets/toon-20261208.jpg": {
+    "render": "three.js",
+    "scene": "catpress",
+    "note": "빈 연단·발바닥 배지·마이크·카메라 상징 3D"
+  },
+  "assets/graphics/cartoon-20261209.jpg": {
+    "render": "three.js",
+    "scene": "springball",
+    "note": "용수철·붉은 공·황동 저울 상징 3D (12/9 만평)"
+  }
 }
