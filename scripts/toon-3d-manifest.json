@@ -21,8 +21,8 @@
   },
   "assets/graphics/cartoon-20261209.jpg": {
     "render": "three.js",
-    "scene": "springball",
-    "note": "용수철·붉은 공·황동 저울 상징 3D (12/9 만평)"
+    "scene": "springcat",
+    "note": "황동 용수철·튀어 오른 붉은 공·수평 저울·저울 위 검은 고양이 상징 3D (12/9 품질 재작업 v2)"
   },
   "assets/graphics/cartoon-20261129.jpg": {
     "render": "three.js",
@@ -66,7 +66,7 @@
   },
   "journal-monday/assets/toon-20261209.jpg": {
     "render": "three.js",
-    "scene": "scaleclock",
-    "note": "황동 저울·녹색 돔 의사당 미니어처·법봉·무숫자 벽시계·투표용지 상징 3D (12/9 만평)"
+    "scene": "scalecat",
+    "note": "기울어진 황동 저울·의사당 미니어처·숫자 없는 벽시계·바늘에 매달린 검은 고양이·흩어진 빈 번호표 상징 3D (12/9 품질 재작업 v2)"
   }
 }
