@@ -36338,21 +36338,7 @@
    "urls": {
     "ko": "2026-12-09-data-econ-youtube-30-landscape-ko.html"
    }
-  }
- ],
- "intros": {
-  "economy": {
-   "ko": "경제지표·금리·물가",
-   "en": "Economic indicators, interest rates and prices",
-   "ja": "経済指標・金利・物価",
-   "zh": "经济指标、利率与物价",
-   "es": "Indicadores económicos, tipos de interés y precios",
-   "ru": "Экономические показатели, ставки и цены",
-   "ar": "المؤشرات الاقتصادية والفائدة والأسعار",
-   "sw": "Viashiria vya uchumi, riba na bei",
-   "fr": "Indicateurs économiques, taux et prix",
-   "de": "Wirtschaftsdaten, Zinsen und Preise",
-   "it": "Indicatori economici, tassi e prezzi"
+  },
   {
    "id": "report-2026-12-09-data-econ-youtube-awards-rules",
    "title": "2026 올해의 경제 유튜버 어워즈: 부문과 심사기준, 정량 후보 발표",
@@ -36368,7 +36354,21 @@
    "urls": {
     "ko": "2026-12-09-data-econ-youtube-awards-rules-candidates-ko.html"
    }
-  },
+  }
+ ],
+ "intros": {
+  "economy": {
+   "ko": "경제지표·금리·물가",
+   "en": "Economic indicators, interest rates and prices",
+   "ja": "経済指標・金利・物価",
+   "zh": "经济指标、利率与物价",
+   "es": "Indicadores económicos, tipos de interés y precios",
+   "ru": "Экономические показатели, ставки и цены",
+   "ar": "المؤشرات الاقتصادية والفائدة والأسعار",
+   "sw": "Viashiria vya uchumi, riba na bei",
+   "fr": "Indicateurs économiques, taux et prix",
+   "de": "Wirtschaftsdaten, Zinsen und Preise",
+   "it": "Indicatori economici, tassi e prezzi"
   },
   "industry": {
    "ko": "산업·ICT·생산과 기술",
