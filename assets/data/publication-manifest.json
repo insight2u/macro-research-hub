@@ -7,13 +7,7 @@
     "article_topics_minimum": 10,
     "article_topics_published": 17,
     "article_pages_published": 17,
-    "languages": [
-      "ko",
-      "en",
-      "ja",
-      "zh",
-      "es"
-    ],
+    "languages": ["ko"],
     "article_topics_prepared": 23,
     "article_pages_prepared": 23
   },

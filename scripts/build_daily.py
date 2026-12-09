@@ -12,6 +12,8 @@ def page(a,tpl_html):
     head=re.sub(r'(<meta property="og:title" content=")[^"]*',lambda m:m.group(1)+E(a['title']),head)
     head=re.sub(r'(<meta name="twitter:title" content=")[^"]*',lambda m:m.group(1)+E(a['title']),head)
     head=re.sub(r'(article:published_time" content=")[^"]*',r'\g<1>'+ISO+'T07:00:00+09:00',head)
+    if 'article:published_time' not in head:
+        head=head.replace('</head>',f'  <meta property="article:published_time" content="{ISO}T07:00:00+09:00">\n</head>',1)
     head=re.sub(r'(<meta property="og:url" content=")[^"]*',lambda m:m.group(1)+'https://insight2u.github.io/macro-research-hub/'+fn,head)
     B=[]
     for kind,val in a['body']:
