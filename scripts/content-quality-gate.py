@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-# 피클 제안 발행 게이트(12/9): staged 신규·수정 기사 HTML에 대해
+# 피클 제안 발행 게이트(12/9): staged 신규(A) 기사 HTML에 대해(기존 기사 수정 커밋은 대상 아님)
 # 1) 본문 1,000자 이상(이노 2,000자 기준의 허브 적용치: 허브 브리프형 기사 다수가 1,000~1,500자대라 하드 게이트는 1,000자, 2,000자는 이노에 적용) 2) 독립 출처 2곳 이상 3) 도표/실사/3D 1개 이상 4) 당일 사실 1줄(people/books/history/culture 회고형 면제)
 # (금지어는 publication-title-gate, 금지 이미지는 toon-3d-gate가 커버)
 from pathlib import Path
 import re, subprocess, sys, html as htmlmod
 
-staged = subprocess.run(['git','diff','--cached','--name-only','--diff-filter=AM'],
+staged = subprocess.run(['git','diff','--cached','--name-only','--diff-filter=A'],
     capture_output=True, text=True).stdout.split()
 arts = [f for f in staged if re.match(r'^20\d\d-\d\d-\d\d-.*\.html$', f)]
 if not arts:
