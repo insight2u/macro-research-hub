@@ -1876,7 +1876,7 @@
     "tag": "#월드뮤직도슨트 #탱고 #보사노바 #문명사",
     "accent_type": "music",
     "color": "#10B981",
-    "url": "https://app.notion.com/p/138e42c8c5e2801abffdc6af10d33236",
+    "url": "",
     "insight": "연구소 『월드뮤직 도슨트』 연계: 음악은 인류가 국경과 역사의 상처를 건너 소통해 온 가장 아름다운 언어."
   },
   {
@@ -1909,7 +1909,7 @@
     "tag": "#기생충 #봉준호 #공간경제학 #PSB #자본주의",
     "accent_type": "movie",
     "color": "#8B5CF6",
-    "url": "https://app.notion.com/p/F-128-PSB-173e42c8c5e28029a52aff1e498ad1e8",
+    "url": "",
     "insight": "연구소 『F+128 #PSB #작심삼일』 및 도시공간론 연계: 공간의 배치가 곧 인간의 운명을 규정한다는 영화적 통찰."
   },
   {
@@ -1920,7 +1920,7 @@
     "tag": "#문화콘텐츠 #스토리텔링 #영화미학 #영웅의여정",
     "accent_type": "movie",
     "color": "#06B6D4",
-    "url": "https://app.notion.com/p/263e42c8c5e28059b49fef618af94474",
+    "url": "",
     "insight": "연구소 지식 아카이브 『참고자료(🔠문화콘텐츠)』 연계: 소비자는 상품이 아니라 그 안에 담긴 서사를 구매한다."
   },
   {
