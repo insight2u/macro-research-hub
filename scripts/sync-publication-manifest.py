@@ -9,12 +9,22 @@ class Meta(HTMLParser):
  def handle_starttag(self,tag,attrs):
   a=dict(attrs)
   if tag=='meta':self.meta[a.get('property',a.get('name',''))]=a.get('content','')
+_STAMP_CACHE={}
+def _fill_cache():
+ # One batched git log pass: newest commit time per file (and oldest via full scan).
+ out=subprocess.check_output(['git','log','--format=__C__%cI','--name-only'],cwd=ROOT,text=True)
+ cur=None
+ for line in out.splitlines():
+  if line.startswith('__C__'):cur=line[5:];continue
+  if not line.strip():continue
+  e=_STAMP_CACHE.setdefault(line,[None,None])
+  if e[0] is None:e[0]=cur  # first seen = newest (log order)
+  e[1]=cur  # last seen = oldest
 def stamp(path,first=False):
- args=['git','log','--format=%cI']
- if first:args+=['--reverse']
- args+=['--',str(path)]
- out=subprocess.check_output(args,cwd=ROOT,text=True).splitlines()
- return out[0] if out else None
+ if not _STAMP_CACHE:_fill_cache()
+ e=_STAMP_CACHE.get(str(path))
+ if not e:return None
+ return e[1] if first else e[0]
 
 def section_resolver(folder,kind):
  """Return fn(item)->section name from existing site data only; None when not verifiable."""
@@ -56,9 +66,12 @@ def sync(folder,base,journal=False):
    if not re.match(r'\d{4}-\d{2}-\d{2}-.+\.html',f.name):continue
    date=f.name[:10];url=base+f.name
   else:
-   if mta.meta.get('og:type')!='article' or not mta.meta.get('article:published_time'):continue
+   if mta.meta.get('og:type')!='article':continue
    if re.search(r'<html[^>]*lang=["\'](?!ko)',s):continue
-   date=mta.meta['article:published_time'][:10];url=base+f.name
+   fdm=re.match(r'(\d{4}-\d{2}-\d{2})-',f.name)
+   date=(mta.meta.get('article:published_time') or '')[:10] or (fdm.group(1) if fdm else None)
+   if not date:continue
+   url=base+f.name
   if url not in by:
    item={'id':f.stem,'date':date,'url':url,'published_at':mta.meta.get('article:published_time') or stamp(rel,True),'channel':'web','language':'ko','status':'published'}
    items.append(item);by[url]=item
