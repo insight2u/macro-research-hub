@@ -1,72 +1,77 @@
 {
-  "journal-monday/assets/toon-20261130.jpg": {
-    "render": "three.js",
-    "scene": "sharewheel",
-    "note": "지분 서류 더미·빈 의자·투표함·운전대 상징 3D (2D 애니 원본 대체, 2026-12-08)"
-  },
-  "journal-monday/assets/toon-20261201.jpg": {
-    "render": "three.js",
-    "scene": "lockbox",
-    "note": "서류 트레이·자물쇠 투표함 상징 3D (2D 애니 원본 대체, 2026-12-08)"
-  },
-  "journal-monday/assets/toon-20261205.jpg": {
-    "render": "three.js",
-    "scene": "signmagni",
-    "note": "경고 간판·돋보기·얇은 문서 상징 3D (2D 시네마틱 원본 대체, 2026-12-08)"
-  },
-  "journal-monday/assets/toon-20261208.jpg": {
-    "render": "three.js",
-    "scene": "catpress",
-    "note": "빈 연단·발바닥 배지·마이크·카메라 상징 3D"
-  },
-  "assets/graphics/cartoon-20261209.jpg": {
-    "render": "three.js",
-    "scene": "springcat",
-    "note": "황동 용수철·튀어 오른 붉은 공·수평 저울·저울 위 검은 고양이 상징 3D (12/9 품질 재작업 v2)"
-  },
-  "assets/graphics/cartoon-20261129.jpg": {
-    "render": "three.js",
-    "scene": "t1129",
-    "note": "미완성 다리·연단 메가폰·금괴·집 상징 3D (2D 애니 원본 대체, 2026-12-08)"
-  },
-  "assets/graphics/cartoon-20261202.jpg": {
-    "render": "three.js",
-    "scene": "t1202",
-    "note": "달력·오르는 덩굴·아침 해·마이크 두 자루 상징 3D (2D 일러스트 원본 대체, 2026-12-08)"
-  },
-  "assets/graphics/cartoon-20261203.jpg": {
-    "render": "three.js",
-    "scene": "t1203",
-    "note": "밤의 돔·장부·자정 넘긴 시계·빈 의자·별·마주 선 기관차 상징 3D (2D 일러스트 원본 대체, 2026-12-08)"
-  },
-  "assets/graphics/cartoon-20261204.jpg": {
-    "render": "three.js",
-    "scene": "t1204",
-    "note": "기운 저울·보석함·금고·금화 깔때기·법복 상징 3D (2D 일러스트 원본 대체, 2026-12-08)"
-  },
-  "assets/graphics/cartoon-20261205.jpg": {
-    "render": "three.js",
-    "scene": "t1205",
-    "note": "시상대 로봇 가수·주인 없는 트로피·빈 마이크 상징 3D (AI 가수 1위 만평, 원본 대체, 2026-12-08)"
-  },
-  "assets/graphics/cartoon-20261206.jpg": {
-    "render": "three.js",
-    "scene": "t1206",
-    "note": "매듭진 선로·멈춘 막차·9시 시계·빨간 신호 상징 3D (실사풍 원본 대체, 2026-12-08)"
-  },
-  "assets/graphics/cartoon-20261207.jpg": {
-    "render": "three.js",
-    "scene": "t1207",
-    "note": "최고점에 멈춘 금빛 진자·화살표 그림자·거래소 홀 기둥 상징 3D (전광판 글자·동물 캐릭터 제거 재제작, 2026-12-08)"
-  },
-  "assets/img/hero-20261208-economy-bok-survey-middle-class-verify.jpg": {
-    "render": "three.js",
-    "scene": "tasset",
-    "note": "금화 탑 양극화 상징 3D (한은 가계금융복지조사 검증 기사 히어로, 2026-12-08)"
-  },
-  "journal-monday/assets/toon-20261209.jpg": {
-    "render": "three.js",
-    "scene": "scalecat",
-    "note": "기울어진 황동 저울·의사당 미니어처·숫자 없는 벽시계·바늘에 매달린 검은 고양이·흩어진 빈 번호표 상징 3D (12/9 품질 재작업 v2)"
-  }
+ "journal-monday/assets/toon-20261130.jpg": {
+  "render": "three.js",
+  "scene": "sharewheel",
+  "note": "지분 서류 더미·빈 의자·투표함·운전대 상징 3D (2D 애니 원본 대체, 2026-12-08)"
+ },
+ "journal-monday/assets/toon-20261201.jpg": {
+  "render": "three.js",
+  "scene": "lockbox",
+  "note": "서류 트레이·자물쇠 투표함 상징 3D (2D 애니 원본 대체, 2026-12-08)"
+ },
+ "journal-monday/assets/toon-20261205.jpg": {
+  "render": "three.js",
+  "scene": "signmagni",
+  "note": "경고 간판·돋보기·얇은 문서 상징 3D (2D 시네마틱 원본 대체, 2026-12-08)"
+ },
+ "journal-monday/assets/toon-20261208.jpg": {
+  "render": "three.js",
+  "scene": "catpress",
+  "note": "빈 연단·발바닥 배지·마이크·카메라 상징 3D"
+ },
+ "assets/graphics/cartoon-20261209.jpg": {
+  "render": "three.js",
+  "scene": "springcat",
+  "note": "황동 용수철·튀어 오른 붉은 공·수평 저울·저울 위 검은 고양이 상징 3D (12/9 품질 재작업 v2)"
+ },
+ "assets/graphics/cartoon-20261129.jpg": {
+  "render": "three.js",
+  "scene": "t1129",
+  "note": "미완성 다리·연단 메가폰·금괴·집 상징 3D (2D 애니 원본 대체, 2026-12-08)"
+ },
+ "assets/graphics/cartoon-20261202.jpg": {
+  "render": "three.js",
+  "scene": "t1202",
+  "note": "달력·오르는 덩굴·아침 해·마이크 두 자루 상징 3D (2D 일러스트 원본 대체, 2026-12-08)"
+ },
+ "assets/graphics/cartoon-20261203.jpg": {
+  "render": "three.js",
+  "scene": "t1203",
+  "note": "밤의 돔·장부·자정 넘긴 시계·빈 의자·별·마주 선 기관차 상징 3D (2D 일러스트 원본 대체, 2026-12-08)"
+ },
+ "assets/graphics/cartoon-20261204.jpg": {
+  "render": "three.js",
+  "scene": "t1204",
+  "note": "기운 저울·보석함·금고·금화 깔때기·법복 상징 3D (2D 일러스트 원본 대체, 2026-12-08)"
+ },
+ "assets/graphics/cartoon-20261205.jpg": {
+  "render": "three.js",
+  "scene": "t1205",
+  "note": "시상대 로봇 가수·주인 없는 트로피·빈 마이크 상징 3D (AI 가수 1위 만평, 원본 대체, 2026-12-08)"
+ },
+ "assets/graphics/cartoon-20261206.jpg": {
+  "render": "three.js",
+  "scene": "t1206",
+  "note": "매듭진 선로·멈춘 막차·9시 시계·빨간 신호 상징 3D (실사풍 원본 대체, 2026-12-08)"
+ },
+ "assets/graphics/cartoon-20261207.jpg": {
+  "render": "three.js",
+  "scene": "t1207",
+  "note": "최고점에 멈춘 금빛 진자·화살표 그림자·거래소 홀 기둥 상징 3D (전광판 글자·동물 캐릭터 제거 재제작, 2026-12-08)"
+ },
+ "assets/img/hero-20261208-economy-bok-survey-middle-class-verify.jpg": {
+  "render": "three.js",
+  "scene": "tasset",
+  "note": "금화 탑 양극화 상징 3D (한은 가계금융복지조사 검증 기사 히어로, 2026-12-08)"
+ },
+ "journal-monday/assets/toon-20261209.jpg": {
+  "render": "three.js",
+  "scene": "scalecat",
+  "note": "기울어진 황동 저울·의사당 미니어처·숫자 없는 벽시계·바늘에 매달린 검은 고양이·흩어진 빈 번호표 상징 3D (12/9 품질 재작업 v2)"
+ },
+ "journal-monday/assets/toon-20261210.jpg": {
+  "render": "three.js",
+  "scene": "ribbonspeech",
+  "note": "연단·끝없는 종이 리본·빈 의자 셋·벽시계·리본 위 검은 고양이 상징 3D"
+ }
 }
