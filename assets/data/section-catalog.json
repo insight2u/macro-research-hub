@@ -36353,6 +36353,22 @@
    "fr": "Indicateurs économiques, taux et prix",
    "de": "Wirtschaftsdaten, Zinsen und Preise",
    "it": "Indicatori economici, tassi e prezzi"
+  {
+   "id": "report-2026-12-09-data-econ-youtube-awards-rules",
+   "title": "2026 올해의 경제 유튜버 어워즈: 부문과 심사기준, 정량 후보 발표",
+   "subtitle": "'2026 올해의 경제 유튜버 어워즈'의 부문 7개(대상·경제금융·부동산·미국주식해외·성장·꾸준함·특별)와 2단 심사기준(정량 60점+정성 40점)을 공개하고, 30인 데이터 분석 기반 부문별 정량 후보 17개 채널을 발표한다. 김경민의 노트는 본인 미확인 표기를 유지한 채 후보에 포함한다.",
+   "category": "경제 체온계",
+   "section": "economy",
+   "local": {
+    "ko": {
+     "title": "2026 올해의 경제 유튜버 어워즈: 부문과 심사기준, 정량 후보 발표",
+     "summary": "'2026 올해의 경제 유튜버 어워즈'의 부문 7개(대상·경제금융·부동산·미국주식해외·성장·꾸준함·특별)와 2단 심사기준(정량 60점+정성 40점)을 공개하고, 30인 데이터 분석 기반 부문별 정량 후보 17개 채널을 발표한다. 김경민의 노트는 본인 미확인 표기를 유지한 채 후보에 포함한다."
+    }
+   },
+   "urls": {
+    "ko": "2026-12-09-data-econ-youtube-awards-rules-candidates-ko.html"
+   }
+  },
   },
   "industry": {
    "ko": "산업·ICT·생산과 기술",
