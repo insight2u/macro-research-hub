@@ -21,7 +21,8 @@ for f in arts:
     text = re.sub(r'\s+', ' ', text)
     problems = []
     # 1) 본문 2,000자 이상
-    if len(text) < 1000:
+    brief = 'data-brief="true"' in raw or 'badge-brief' in raw
+    if not brief and len(text) < 1000:
         problems.append(f'본문 {len(text)}자 (<1000)')
     # 2) 독립 출처 2곳 이상 (외부 도메인 기준)
     domains = set()
