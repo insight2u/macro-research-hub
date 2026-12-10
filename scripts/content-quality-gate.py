@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # 피클 제안 발행 게이트(12/9): staged 신규(A) 기사 HTML에 대해(기존 기사 수정 커밋은 대상 아님)
-# 1) 본문 1,000자 이상(이노 2,000자 기준의 허브 적용치: 허브 브리프형 기사 다수가 1,000~1,500자대라 하드 게이트는 1,000자, 2,000자는 이노에 적용) 2) 독립 출처 2곳 이상 3) 도표/실사/3D 1개 이상 4) 당일 사실 1줄(people/books/history/culture 회고형 면제)
+# 1) 본문 2,000자 이상(공백 제외·캡션 제외 — 12/10 감사 기준으로 허브도 2,000자로 상향, 12/11 발행분부터) 2) 독립 출처 2곳 이상 3) 도표/실사/3D 1개 이상 4) 당일 사실 1줄(people/books/history/culture 회고형 면제)
 # (금지어는 publication-title-gate, 금지 이미지는 toon-3d-gate가 커버)
 from pathlib import Path
 import re, subprocess, sys, html as htmlmod
@@ -17,13 +17,14 @@ for f in arts:
     if not p.exists(): continue
     raw = p.read_text(encoding='utf-8')
     body = re.sub(r'<(script|style)[^>]*>.*?</\1>', ' ', raw, flags=re.S|re.I)
+    body = re.sub(r'<figcaption[^>]*>.*?</figcaption>', ' ', body, flags=re.S|re.I)
     text = htmlmod.unescape(re.sub(r'<[^>]+>', ' ', body))
     text = re.sub(r'\s+', ' ', text)
     problems = []
-    # 1) 본문 2,000자 이상
-    brief = 'data-brief="true"' in raw or 'badge-brief' in raw
-    if not brief and len(text) < 1000:
-        problems.append(f'본문 {len(text)}자 (<1000)')
+    # 1) 본문 2,000자 이상 (공백 제외, 단신 면제 없음 — 12/10 감사 기준)
+    nospace = re.sub(r'\s+', '', text)
+    if len(nospace) < 2000:
+        problems.append(f'본문 {len(nospace)}자 (공백제외 <2000)')
     # 2) 독립 출처 2곳 이상 (피클 확정 정의 12/9, 셋톡 #249): 출처 블록의 서로 다른 매체·기관을 1곳으로 카운트(같은 언론사 2건=1곳).
     #    당사자(정당·정부·기업) 자체 보도자료만 단독 인용이면 독립 출처 불인정; 언론 보도·제3기관 1곳 이상과 함께면 합산.
     src = raw
