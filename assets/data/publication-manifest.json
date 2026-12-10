@@ -5,8 +5,8 @@
   "updated_at": "2026-12-11T07:46:35+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 7,
-    "article_pages_published": 7,
+    "article_topics_published": 8,
+    "article_pages_published": 8,
     "languages": [
       "ko"
     ],
@@ -5417,6 +5417,17 @@
       "status": "published",
       "modified_at": "2026-12-11T07:20:01+09:00",
       "section": "재벌집의 도박판"
+    },
+    {
+      "id": "2026-12-11-global-nvidia-ceo-one-dollar-salary-ko",
+      "date": "2026-12-11",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-11-global-nvidia-ceo-one-dollar-salary-ko.html",
+      "published_at": "2026-12-11T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": null,
+      "section": "돈 벌러 세계속으로"
     }
   ],
   "release_state": "published_verified",
@@ -5428,8 +5439,8 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 463,
-    "article_pages": 463,
+    "article_topics": 464,
+    "article_pages": 464,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
   "last_content_modified_at": "2026-12-11T07:46:35+09:00",
