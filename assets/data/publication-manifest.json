@@ -2,12 +2,14 @@
   "schema_version": "1.0",
   "date": "2026-12-10",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-10T06:23:18+09:00",
+  "updated_at": "2026-12-10T23:08:02+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 17,
-    "article_pages_published": 17,
-    "languages": ["ko"],
+    "article_topics_published": 18,
+    "article_pages_published": 18,
+    "languages": [
+      "ko"
+    ],
     "article_topics_prepared": 23,
     "article_pages_prepared": 23
   },
@@ -4832,7 +4834,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-10T06:23:18+09:00",
+      "modified_at": "2026-12-10T21:29:22+09:00",
       "section": "경제 체온계"
     },
     {
@@ -5128,7 +5130,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-10T06:23:18+09:00",
+      "modified_at": "2026-12-10T21:29:22+09:00",
       "section": "부동산 300"
     },
     {
@@ -5259,7 +5261,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-10T06:23:18+09:00",
+      "modified_at": "2026-12-10T21:29:22+09:00",
       "section": "Daily News Briefing"
     },
     {
@@ -5327,6 +5329,17 @@
       "status": "published",
       "modified_at": "2026-12-05T20:20:35+09:00",
       "section": "라이프人정글"
+    },
+    {
+      "id": "2026-12-10-history-kimsabok-hotel-taxi-ko",
+      "date": "2026-12-10",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-10-history-kimsabok-hotel-taxi-ko.html",
+      "published_at": "2026-12-10T23:07:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-10T23:08:02+09:00",
+      "section": "역사로 오늘을 읽다"
     }
   ],
   "release_state": "published_verified",
@@ -5338,11 +5351,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 455,
-    "article_pages": 455,
+    "article_topics": 456,
+    "article_pages": 456,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-10T06:23:18+09:00",
+  "last_content_modified_at": "2026-12-10T23:08:02+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
