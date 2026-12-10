@@ -5,7 +5,7 @@ import urllib.request,xml.etree.ElementTree as ET,json,re,datetime
 ROOT=Path(__file__).resolve().parents[1]
 URL='https://www.youtube.com/feeds/videos.xml?channel_id=UCQLg57KWFEweA6IiXJPteLA'
 NS={'a':'http://www.w3.org/2005/Atom','yt':'http://www.youtube.com/xml/schemas/2015'}
-INNOVATION={'오늘의 혁신','정책을 읽다','국회와 제도','쟁점과 검증','사람과 기록','지역과 역사'}
+INNOVATION={'혁신 매거진','오늘의 혁신','정책을 읽다','국회와 제도','쟁점과 검증','사람과 기록','지역과 역사'}
 feed=ET.fromstring(urllib.request.urlopen(URL,timeout=30).read());items=[]
 for e in feed.findall('a:entry',NS):
  title=e.findtext('a:title',namespaces=NS) or '';parts=[x.strip() for x in title.split('|')]
