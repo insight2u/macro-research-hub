@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-10T23:08:02+09:00",
+  "updated_at": "2026-12-11T06:06:28+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 18,
-    "article_pages_published": 18,
+    "article_topics_published": 4,
+    "article_pages_published": 4,
     "languages": [
       "ko"
     ],
@@ -5338,8 +5338,52 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-10T23:08:02+09:00",
+      "modified_at": "2026-12-10T23:12:01+09:00",
       "section": "역사로 오늘을 읽다"
+    },
+    {
+      "id": "2026-12-11-opinion-fed-dot-plot-rate-promises-ko",
+      "date": "2026-12-11",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-11-opinion-fed-dot-plot-rate-promises-ko.html",
+      "published_at": "2026-12-11T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-11T03:57:30+09:00",
+      "section": "네 생각, 내 생각, 우리 생각"
+    },
+    {
+      "id": "2026-12-11-economy-us-cpi-november-gas-food-ko",
+      "date": "2026-12-11",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-11-economy-us-cpi-november-gas-food-ko.html",
+      "published_at": "2026-12-11T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-11T03:54:42+09:00",
+      "section": "경제 체온계"
+    },
+    {
+      "id": "2026-12-11-people-shin-taebeom-1928-2026-planned-shipbuilding-sinyang-ko",
+      "date": "2026-12-11",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-11-people-shin-taebeom-1928-2026-planned-shipbuilding-sinyang-ko.html",
+      "published_at": "2026-12-11T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-11T03:46:14+09:00",
+      "section": "마이다스의 Z-Tech"
+    },
+    {
+      "id": "2026-12-11-company-hyundai-q3-sales-down-profit-up-ko",
+      "date": "2026-12-11",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-11-company-hyundai-q3-sales-down-profit-up-ko.html",
+      "published_at": "2026-12-11T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-11T03:43:15+09:00",
+      "section": "재벌집의 도박판"
     }
   ],
   "release_state": "published_verified",
@@ -5351,11 +5395,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 456,
-    "article_pages": 456,
+    "article_topics": 460,
+    "article_pages": 460,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-10T23:08:02+09:00",
+  "last_content_modified_at": "2026-12-11T06:06:28+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
