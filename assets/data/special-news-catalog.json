@@ -631,6 +631,20 @@
     "ko": "special-weekly-20261207-hri-ko.html"
    },
    "status": "published"
+  },
+  {
+   "id": "report-2026-12-11-history-us-comics-01-ko",
+   "group": "us-comics-history",
+   "desk": "history",
+   "category": "역사로 오늘을 읽다",
+   "date": "2026.12.11",
+   "titles": {
+    "ko": "닥터 둠을 보기 전에, 슈퍼맨이 처음 팔린 곳으로"
+   },
+   "urls": {
+    "ko": "2026-12-11-history-us-comics-01-ko.html"
+   },
+   "status": "published"
   }
  ]
 }
