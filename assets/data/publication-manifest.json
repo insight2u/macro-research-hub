@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-11",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-11T08:46:50+09:00",
+  "updated_at": "2026-12-11T11:48:29+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 10,
-    "article_pages_published": 10,
+    "article_topics_published": 11,
+    "article_pages_published": 11,
     "languages": [
       "ko"
     ],
@@ -5450,6 +5450,17 @@
       "status": "published",
       "modified_at": "2026-12-11T08:46:50+09:00",
       "section": "공장장 보고"
+    },
+    {
+      "id": "2026-12-11-economy-semiconductor-record-kospi-536-plunge-ko",
+      "date": "2026-12-11",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-11-economy-semiconductor-record-kospi-536-plunge-ko.html",
+      "published_at": "2026-12-11T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": null,
+      "section": "경제 체온계"
     }
   ],
   "release_state": "published_verified",
@@ -5461,11 +5472,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 466,
-    "article_pages": 466,
+    "article_topics": 467,
+    "article_pages": 467,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-11T08:46:50+09:00",
+  "last_content_modified_at": "2026-12-11T11:48:29+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
