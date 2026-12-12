@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-11",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-11T19:26:09+09:00",
+  "updated_at": "2026-12-12T21:16:50+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 12,
@@ -4560,7 +4560,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-09T16:35:07+09:00",
+      "modified_at": "2026-12-12T21:16:50+09:00",
       "section": "경제 체온계"
     },
     {
@@ -4779,7 +4779,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-09T11:08:33+09:00",
+      "modified_at": "2026-12-12T21:16:50+09:00",
       "section": "경제 체온계"
     },
     {
