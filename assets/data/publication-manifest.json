@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-12T21:16:50+09:00",
+  "updated_at": "2026-12-14T11:46:05+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 12,
-    "article_pages_published": 12,
+    "article_topics_published": 18,
+    "article_pages_published": 18,
     "languages": [
       "ko"
     ],
@@ -4560,7 +4560,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-12T21:16:50+09:00",
+      "modified_at": "2026-12-12T21:16:51+09:00",
       "section": "경제 체온계"
     },
     {
@@ -4779,7 +4779,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-12T21:16:50+09:00",
+      "modified_at": "2026-12-12T21:16:51+09:00",
       "section": "경제 체온계"
     },
     {
@@ -5470,8 +5470,206 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": null,
+      "modified_at": "2026-12-11T20:50:01+09:00",
       "section": "경제 체온계"
+    },
+    {
+      "id": "2026-12-14-opinion-gallup-dec-week2-35-lowest-ko",
+      "date": "2026-12-14",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-14-opinion-gallup-dec-week2-35-lowest-ko.html",
+      "published_at": "2026-12-14T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-14T11:46:05+09:00",
+      "section": "네 생각, 내 생각, 우리 생각"
+    },
+    {
+      "id": "2026-12-14-morning-briefing-ko",
+      "date": "2026-12-14",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-14-morning-briefing-ko.html",
+      "published_at": "2026-12-14T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-14T11:46:05+09:00",
+      "section": "Daily News Briefing"
+    },
+    {
+      "id": "2026-12-14-industry-datacenter-labor-39gw-semianalysis-ko",
+      "date": "2026-12-14",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-14-industry-datacenter-labor-39gw-semianalysis-ko.html",
+      "published_at": "2026-12-14T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-14T11:46:05+09:00",
+      "section": "공장장 보고"
+    },
+    {
+      "id": "2026-12-14-entertainment-lee-majors-87-six-million-ko",
+      "date": "2026-12-14",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-14-entertainment-lee-majors-87-six-million-ko.html",
+      "published_at": "2026-12-14T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-14T11:46:05+09:00",
+      "section": "어울렁더울렁(엔터테인먼트)"
+    },
+    {
+      "id": "2026-12-14-housing-jeonse-measures-yearend-rebuild-ko",
+      "date": "2026-12-14",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-14-housing-jeonse-measures-yearend-rebuild-ko.html",
+      "published_at": "2026-12-14T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-14T11:46:05+09:00",
+      "section": "의식주 솔루션(소득 투자)"
+    },
+    {
+      "id": "2026-12-14-economy-black-friday-aftermath-ai-funding-ko",
+      "date": "2026-12-14",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-14-economy-black-friday-aftermath-ai-funding-ko.html",
+      "published_at": "2026-12-14T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-14T11:46:05+09:00",
+      "section": "경제 체온계"
+    },
+    {
+      "id": "2026-12-14-global-netanyahu-out-eisenkot-government-ko",
+      "date": "2026-12-14",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-14-global-netanyahu-out-eisenkot-government-ko.html",
+      "published_at": "2026-12-14T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-14T11:46:05+09:00",
+      "section": "돈 벌러 세계속으로"
+    },
+    {
+      "id": "2026-12-14-company-samsung-modexus-145b-cooling-ko",
+      "date": "2026-12-14",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-14-company-samsung-modexus-145b-cooling-ko.html",
+      "published_at": "2026-12-14T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-14T11:46:05+09:00",
+      "section": "재벌집의 도박판"
+    },
+    {
+      "id": "2026-12-14-history-dec14-kimgoo-un-candlelight-ko",
+      "date": "2026-12-14",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-14-history-dec14-kimgoo-un-candlelight-ko.html",
+      "published_at": "2026-12-14T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-14T11:46:05+09:00",
+      "section": "역사로 오늘을 읽다"
+    },
+    {
+      "id": "2026-12-14-consumer-glp1-carry-in-one-month-safety-ko",
+      "date": "2026-12-14",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-14-consumer-glp1-carry-in-one-month-safety-ko.html",
+      "published_at": "2026-12-14T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-14T11:46:05+09:00",
+      "section": "트렌드人체크카드"
+    },
+    {
+      "id": "2026-12-14-health-flu-inpatients-7yr-high-vaccine-ko",
+      "date": "2026-12-14",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-14-health-flu-inpatients-7yr-high-vaccine-ko.html",
+      "published_at": "2026-12-14T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-14T11:46:05+09:00",
+      "section": "나 오래 살래!"
+    },
+    {
+      "id": "2026-12-14-politics-constitution-court-first-meeting-cho-ko",
+      "date": "2026-12-14",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-14-politics-constitution-court-first-meeting-cho-ko.html",
+      "published_at": "2026-12-14T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-14T11:46:05+09:00",
+      "section": "여의도 한 입, 외교 한 접시"
+    },
+    {
+      "id": "2026-12-14-culture-dunesday-dune3-avengers-boxoffice-ko",
+      "date": "2026-12-14",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-14-culture-dunesday-dune3-avengers-boxoffice-ko.html",
+      "published_at": "2026-12-14T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-14T11:46:05+09:00",
+      "section": "도파민성애자"
+    },
+    {
+      "id": "2026-12-14-sports-sk-woni-club-alltime-scorer-kbl-ko",
+      "date": "2026-12-14",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-14-sports-sk-woni-club-alltime-scorer-kbl-ko.html",
+      "published_at": "2026-12-14T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-14T11:46:05+09:00",
+      "section": "스포츠의 계산대"
+    },
+    {
+      "id": "2026-12-14-finance-wall-street-chip-rebound-neocloud-ko",
+      "date": "2026-12-14",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-14-finance-wall-street-chip-rebound-neocloud-ko.html",
+      "published_at": "2026-12-14T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-14T11:46:05+09:00",
+      "section": "마이다스의 Z-Tech"
+    },
+    {
+      "id": "2026-12-14-superrobot-the-one-piece-netflix-feb4-wit-ko",
+      "date": "2026-12-14",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-14-superrobot-the-one-piece-netflix-feb4-wit-ko.html",
+      "published_at": "2026-12-14T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-14T11:46:05+09:00",
+      "section": "초합금의 변신은 무죄 / 드래곤볼을 삼킨 요술공주 (망가/특촬)"
+    },
+    {
+      "id": "2026-12-14-society-gangwon-heavy-snow-40cm-monday-ko",
+      "date": "2026-12-14",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-14-society-gangwon-heavy-snow-40cm-monday-ko.html",
+      "published_at": "2026-12-14T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-14T11:46:05+09:00",
+      "section": "라이프人정글"
+    },
+    {
+      "id": "2026-12-14-books-haruki-kaho-7weeks-animal-farm-surge-ko",
+      "date": "2026-12-14",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-14-books-haruki-kaho-7weeks-animal-farm-surge-ko.html",
+      "published_at": "2026-12-14T07:00:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-14T11:46:05+09:00",
+      "section": "Today's Bookz (책소개)"
     }
   ],
   "release_state": "published_verified",
@@ -5483,11 +5681,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 468,
-    "article_pages": 468,
+    "article_topics": 486,
+    "article_pages": 486,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-11T19:26:09+09:00",
+  "last_content_modified_at": "2026-12-14T11:46:05+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
