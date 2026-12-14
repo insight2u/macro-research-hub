@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-12",
+  "date": "2026-12-14",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-12T21:15:00+09:00",
+  "updated_at": "2026-12-14T12:09:26+09:00",
   "targets": {
-    "article_topics": 102,
-    "article_topics_published": 102,
-    "article_pages_published": 78
+    "article_topics": 109,
+    "article_topics_published": 109,
+    "article_pages_published": 85
   },
   "items": [
     {
@@ -1079,6 +1079,76 @@
       "language": "ko",
       "status": "published",
       "modified_at": "2026-12-12T07:19:38+09:00"
+    },
+    {
+      "id": "2026-12-14-special-bok-oecd-growth-outlook",
+      "date": "2026-12-14",
+      "url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-14-special-bok-oecd-growth-outlook.html",
+      "published_at": "2026-12-14T12:07:30+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-14T12:07:30+09:00"
+    },
+    {
+      "id": "2026-12-14-governance-affiliate-sales",
+      "date": "2026-12-14",
+      "url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-14-governance-affiliate-sales.html",
+      "published_at": "2026-12-14T12:07:30+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-14T12:07:30+09:00"
+    },
+    {
+      "id": "2026-12-14-history-un-membership-1955-1991",
+      "date": "2026-12-14",
+      "url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-14-history-un-membership-1955-1991.html",
+      "published_at": "2026-12-14T12:07:30+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-14T12:07:30+09:00"
+    },
+    {
+      "id": "2026-12-14-wedding-newlywed-statistics",
+      "date": "2026-12-14",
+      "url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-14-wedding-newlywed-statistics.html",
+      "published_at": "2026-12-14T12:09:26+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-14T12:09:26+09:00"
+    },
+    {
+      "id": "2026-12-14-politics-legislative-deadlines",
+      "date": "2026-12-14",
+      "url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-14-politics-legislative-deadlines.html",
+      "published_at": "2026-12-14T12:09:26+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-14T12:09:26+09:00"
+    },
+    {
+      "id": "2026-12-14-entertainment-kbs-open-concert",
+      "date": "2026-12-14",
+      "url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-14-entertainment-kbs-open-concert.html",
+      "published_at": "2026-12-14T12:09:26+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-14T12:09:26+09:00"
+    },
+    {
+      "id": "2026-12-14-special-school-phone-rules",
+      "date": "2026-12-14",
+      "url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-14-special-school-phone-rules.html",
+      "published_at": "2026-12-14T12:09:26+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-14T12:09:26+09:00"
     }
   ],
   "last_content_modified_at": "2026-12-12T21:15:00+09:00",
