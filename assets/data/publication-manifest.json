@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-16",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-16T08:03:12+09:00",
+  "updated_at": "2026-12-16T08:33:21+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 6,
-    "article_pages_published": 6,
+    "article_topics_published": 7,
+    "article_pages_published": 7,
     "languages": [
       "ko"
     ],
@@ -5899,7 +5899,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-15T21:09:43+09:00",
+      "modified_at": "2026-12-15T21:12:03+09:00",
       "section": "공장장 보고"
     },
     {
@@ -5967,6 +5967,17 @@
       "status": "published",
       "modified_at": "2026-12-16T08:03:12+09:00",
       "section": "스포츠의 계산대"
+    },
+    {
+      "id": "2026-12-16-industry-ai-assistant-platform-access-ko",
+      "date": "2026-12-16",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-16-industry-ai-assistant-platform-access-ko.html",
+      "published_at": "2026-12-16T08:35:35+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-16T08:33:21+09:00",
+      "section": "공장장 보고"
     }
   ],
   "release_state": "published_verified",
@@ -5978,11 +5989,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 513,
-    "article_pages": 513,
+    "article_topics": 514,
+    "article_pages": 514,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-16T08:03:12+09:00",
+  "last_content_modified_at": "2026-12-16T08:33:21+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
