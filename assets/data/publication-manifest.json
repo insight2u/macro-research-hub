@@ -5,8 +5,8 @@
   "updated_at": "2026-12-15T16:32:27+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 7,
-    "article_pages_published": 7,
+    "article_topics_published": 8,
+    "article_pages_published": 8,
     "languages": [
       "ko"
     ],
@@ -5758,6 +5758,17 @@
       "status": "published",
       "modified_at": "2026-12-15T16:32:27+09:00",
       "section": "여의도 한 입, 외교 한 접시"
+    },
+    {
+      "id": "2026-12-15-history-namyeongho-sinking-1970-ko",
+      "date": "2026-12-15",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-15-history-namyeongho-sinking-1970-ko.html",
+      "published_at": null,
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": null,
+      "section": "역사로 오늘을 읽다"
     }
   ],
   "release_state": "published_verified",
@@ -5769,8 +5780,8 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 494,
-    "article_pages": 494,
+    "article_topics": 495,
+    "article_pages": 495,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
   "last_content_modified_at": "2026-12-15T16:32:27+09:00",
