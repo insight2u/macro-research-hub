@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-15",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-15T16:47:45+09:00",
+  "updated_at": "2026-12-15T16:47:47+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 12,
-    "article_pages_published": 12,
+    "article_topics_published": 13,
+    "article_pages_published": 13,
     "languages": [
       "ko"
     ],
@@ -5813,6 +5813,17 @@
       "status": "published",
       "modified_at": "2026-12-15T16:47:45+09:00",
       "section": "초합금의 변신은 무죄 / 드래곤볼을 삼킨 요술공주 (망가/특촬)"
+    },
+    {
+      "id": "2026-12-15-culture-mmca-artists-paris-ko",
+      "date": "2026-12-15",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-15-culture-mmca-artists-paris-ko.html",
+      "published_at": "2026-12-15T16:47:47+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-15T16:47:47+09:00",
+      "section": "도파민성애자"
     }
   ],
   "release_state": "published_verified",
@@ -5824,11 +5835,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 499,
-    "article_pages": 499,
+    "article_topics": 500,
+    "article_pages": 500,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-15T16:47:45+09:00",
+  "last_content_modified_at": "2026-12-15T16:47:47+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
