@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-15",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-15T16:53:41+09:00",
+  "updated_at": "2026-12-15T20:50:28+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 18,
-    "article_pages_published": 18,
+    "article_topics_published": 19,
+    "article_pages_published": 19,
     "languages": [
       "ko"
     ],
@@ -5879,6 +5879,17 @@
       "status": "published",
       "modified_at": "2026-12-15T16:53:41+09:00",
       "section": "선데이저널 (저널e먼데이?)"
+    },
+    {
+      "id": "2026-12-15-economy-friedman-rates-kospi-ko",
+      "date": "2026-12-15",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-15-economy-friedman-rates-kospi-ko.html",
+      "published_at": "2026-12-15T20:50:11+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-15T20:50:28+09:00",
+      "section": "경제 체온계"
     }
   ],
   "release_state": "published_verified",
@@ -5890,11 +5901,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 505,
-    "article_pages": 505,
+    "article_topics": 506,
+    "article_pages": 506,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-15T16:53:41+09:00",
+  "last_content_modified_at": "2026-12-15T20:50:28+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
