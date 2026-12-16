@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-17",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-17T04:41:18+09:00",
+  "updated_at": "2026-12-17T04:43:31+09:00",
   "targets": {
     "article_topics": 131,
     "article_topics_published": 131,
@@ -1371,7 +1371,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-17T04:37:44+09:00",
+      "modified_at": "2026-12-17T04:43:31+09:00",
       "section": "음모론 검증소"
     },
     {
@@ -1387,7 +1387,7 @@
       "edition": "extra"
     }
   ],
-  "last_content_modified_at": "2026-12-17T04:41:18+09:00",
+  "last_content_modified_at": "2026-12-17T04:43:31+09:00",
   "cartoon": {
     "date": "2026-11-30",
     "url": "https://insight2u.github.io/macro-research-hub/journal-monday/cartoons.html#toon-20261130",
