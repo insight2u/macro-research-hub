@@ -645,6 +645,20 @@
     "ko": "2026-12-11-history-us-comics-01-ko.html"
    },
    "status": "published"
+  },
+  {
+   "id": "report-2026-12-16-history-us-comics-02-ko",
+   "group": "us-comics-history",
+   "desk": "history",
+   "category": "역사로 오늘을 읽다",
+   "date": "2026.12.16",
+   "titles": {
+    "ko": "전쟁이 끝나자 영웅 말고도 팔리는 만화가 있었다"
+   },
+   "urls": {
+    "ko": "2026-12-16-history-us-comics-02-ko.html"
+   },
+   "status": "published"
   }
  ]
 }
