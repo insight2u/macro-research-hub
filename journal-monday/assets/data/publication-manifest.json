@@ -1378,11 +1378,13 @@
       "id": "2026-12-17-entertainment-dune-part-three-projection-formats",
       "date": "2026-12-17",
       "url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-17-entertainment-dune-part-three-projection-formats.html",
-      "published_at": "2026-12-17T04:39:48+09:00",
+      "published_at": "2026-12-17T04:41:08+09:00",
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-17T04:39:48+09:00"
+      "modified_at": "2026-12-17T04:39:48+09:00",
+      "section": "연예계 뒷모습",
+      "edition": "extra"
     }
   ],
   "last_content_modified_at": "2026-12-17T04:39:48+09:00",
@@ -1406,5 +1408,11 @@
       "wording_occurrences_removed": 43,
       "taxonomy_changed": false
     }
-  ]
+  ],
+  "daily_reader_coverage": {
+    "date": "2026-12-17",
+    "regular": 7,
+    "extra": 1,
+    "briefing": 0
+  }
 }
