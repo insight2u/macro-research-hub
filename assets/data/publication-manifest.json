@@ -2,16 +2,16 @@
   "schema_version": "1.0",
   "date": "2026-12-17",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-17T23:03:19+09:00",
+  "updated_at": "2026-12-17T23:41:06+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 31,
-    "article_pages_published": 31,
+    "article_topics_published": 32,
+    "article_pages_published": 32,
     "languages": [
       "ko"
     ],
-    "article_topics_prepared": 31,
-    "article_pages_prepared": 31
+    "article_topics_prepared": 32,
+    "article_pages_prepared": 32
   },
   "items": [
     {
@@ -6197,9 +6197,11 @@
       "published_at": "2026-12-17T04:38:54+09:00",
       "channel": "web",
       "language": "ko",
-      "status": "published",
-      "modified_at": "2026-12-17T04:37:44+09:00",
-      "section": "나 오래 살래!"
+      "status": "published_verified",
+      "modified_at": "2026-12-17T23:41:06+09:00",
+      "section": "나 오래 살래!",
+      "verified_at": "2026-12-17T23:41:06+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-17-health-flu-weekly-admissions-ko.html"
     },
     {
       "id": "2026-12-17-morning-briefing",
@@ -6383,6 +6385,20 @@
       "verified_at": "2026-12-17T23:03:19+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-17-finance-bond-cash-date-after-tax-checklist-ko.html",
       "edition": "extra"
+    },
+    {
+      "id": "2026-12-17-economy-ai-cloud-cashflow-after-capex-ko",
+      "date": "2026-12-17",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-17-economy-ai-cloud-cashflow-after-capex-ko.html",
+      "published_at": "2026-12-17T23:41:05+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "modified_at": "2026-12-17T23:41:05+09:00",
+      "section": "경제 체온계",
+      "verified_at": "2026-12-17T23:41:05+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-17-economy-ai-cloud-cashflow-after-capex-ko.html",
+      "edition": "extra"
     }
   ],
   "release_state": "published_verified",
@@ -6394,11 +6410,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 548,
-    "article_pages": 548,
+    "article_topics": 549,
+    "article_pages": 549,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-17T23:03:19+09:00",
+  "last_content_modified_at": "2026-12-17T23:41:06+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
@@ -6418,6 +6434,6 @@
     "regular": 18,
     "extra": 2,
     "briefing": 1,
-    "after_cutoff_extra": 11
+    "after_cutoff_extra": 12
   }
 }
