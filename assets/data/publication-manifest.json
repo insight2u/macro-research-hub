@@ -2,16 +2,16 @@
   "schema_version": "1.0",
   "date": "2026-12-17",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-17T22:01:52+09:00",
+  "updated_at": "2026-12-17T23:03:19+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 30,
-    "article_pages_published": 30,
+    "article_topics_published": 31,
+    "article_pages_published": 31,
     "languages": [
       "ko"
     ],
-    "article_topics_prepared": 30,
-    "article_pages_prepared": 30
+    "article_topics_prepared": 31,
+    "article_pages_prepared": 31
   },
   "items": [
     {
@@ -6369,6 +6369,20 @@
       "verified_at": "2026-12-17T22:01:52+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-17-global-peru-fujimori-two-election-records-ko.html",
       "edition": "extra"
+    },
+    {
+      "id": "2026-12-17-finance-bond-cash-date-after-tax-checklist-ko",
+      "date": "2026-12-17",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-17-finance-bond-cash-date-after-tax-checklist-ko.html",
+      "published_at": "2026-12-17T23:03:19+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "modified_at": "2026-12-17T23:03:19+09:00",
+      "section": "마이다스의 Z-Tech",
+      "verified_at": "2026-12-17T23:03:19+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-17-finance-bond-cash-date-after-tax-checklist-ko.html",
+      "edition": "extra"
     }
   ],
   "release_state": "published_verified",
@@ -6380,11 +6394,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 547,
-    "article_pages": 547,
+    "article_topics": 548,
+    "article_pages": 548,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-17T22:01:52+09:00",
+  "last_content_modified_at": "2026-12-17T23:03:19+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
@@ -6404,6 +6418,6 @@
     "regular": 18,
     "extra": 2,
     "briefing": 1,
-    "after_cutoff_extra": 10
+    "after_cutoff_extra": 11
   }
 }
