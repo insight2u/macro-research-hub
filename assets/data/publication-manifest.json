@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-18",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-18T05:08:31+09:00",
+  "updated_at": "2026-12-18T05:13:26+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 19,
@@ -6674,10 +6674,10 @@
       "channel": "web",
       "language": "ko",
       "status": "published_verified",
-      "modified_at": "2026-12-18T05:08:31+09:00",
+      "modified_at": "2026-12-18T05:13:26+09:00",
       "section": "Daily News Briefing",
       "edition": "briefing",
-      "verified_at": "2026-12-18T05:08:31+09:00",
+      "verified_at": "2026-12-18T05:13:26+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/briefing/2026-12-18.html"
     }
   ],
@@ -6694,7 +6694,7 @@
     "article_pages": 569,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-18T05:08:31+09:00",
+  "last_content_modified_at": "2026-12-18T05:13:26+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
