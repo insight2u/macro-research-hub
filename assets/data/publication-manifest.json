@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-18",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-18T05:13:26+09:00",
+  "updated_at": "2026-12-18T08:42:25+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 19,
@@ -6187,7 +6187,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-17T04:37:44+09:00",
+      "modified_at": "2026-12-18T08:42:25+09:00",
       "section": "초합금의 변신은 무죄 / 드래곤볼을 삼킨 요술공주 (망가/특촬)"
     },
     {
@@ -6694,7 +6694,7 @@
     "article_pages": 569,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-18T05:13:26+09:00",
+  "last_content_modified_at": "2026-12-18T08:42:25+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
