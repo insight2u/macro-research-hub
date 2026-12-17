@@ -2,16 +2,16 @@
   "schema_version": "1.0",
   "date": "2026-12-17",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-17T20:25:40+09:00",
+  "updated_at": "2026-12-17T21:13:41+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 26,
-    "article_pages_published": 26,
+    "article_topics_published": 27,
+    "article_pages_published": 27,
     "languages": [
       "ko"
     ],
-    "article_topics_prepared": 26,
-    "article_pages_prepared": 26
+    "article_topics_prepared": 27,
+    "article_pages_prepared": 27
   },
   "items": [
     {
@@ -6313,6 +6313,20 @@
       "verified_at": "2026-12-17T20:25:40+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-17-global-asean-ai-datacenter-water-jobs-ko.html",
       "edition": "extra"
+    },
+    {
+      "id": "2026-12-17-finance-bond-curve-kim-youngik-two-spreads-ko",
+      "date": "2026-12-17",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-17-finance-bond-curve-kim-youngik-two-spreads-ko.html",
+      "published_at": "2026-12-17T21:13:41+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "modified_at": "2026-12-17T21:13:41+09:00",
+      "section": "마이다스의 Z-Tech",
+      "verified_at": "2026-12-17T21:13:41+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-17-finance-bond-curve-kim-youngik-two-spreads-ko.html",
+      "edition": "extra"
     }
   ],
   "release_state": "published_verified",
@@ -6324,11 +6338,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 543,
-    "article_pages": 543,
+    "article_topics": 544,
+    "article_pages": 544,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-17T20:25:40+09:00",
+  "last_content_modified_at": "2026-12-17T21:13:41+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
@@ -6348,6 +6362,6 @@
     "regular": 18,
     "extra": 2,
     "briefing": 1,
-    "after_cutoff_extra": 6
+    "after_cutoff_extra": 7
   }
 }
