@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-17T12:23:57+09:00",
+  "updated_at": "2026-12-18T02:37:03+09:00",
   "targets": {
-    "article_topics": 132,
-    "article_topics_published": 132,
-    "article_pages_published": 108
+    "article_topics": 133,
+    "article_topics_published": 133,
+    "article_pages_published": 109
   },
   "items": [
     {
@@ -1397,9 +1397,20 @@
       "modified_at": "2026-12-17T12:23:57+09:00",
       "section": "풍자 코너",
       "edition": "late_section_catchup"
+    },
+    {
+      "id": "2026-12-18-special-parental-leave-two-denominators",
+      "date": "2026-12-18",
+      "url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-18-special-parental-leave-two-denominators.html",
+      "published_at": "2026-12-18T02:37:03+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-18T02:37:03+09:00",
+      "section": "심층 기획"
     }
   ],
-  "last_content_modified_at": "2026-12-17T12:23:57+09:00",
+  "last_content_modified_at": "2026-12-18T02:37:03+09:00",
   "cartoon": {
     "date": "2026-11-30",
     "url": "https://insight2u.github.io/macro-research-hub/journal-monday/cartoons.html#toon-20261130",
@@ -1409,8 +1420,8 @@
   },
   "manifest_policy": "Rebuilt from published HTML and content commit times before every checked push; revisions do not count as new articles.",
   "indexed_totals": {
-    "article_topics": 132,
-    "article_pages": 108,
+    "article_topics": 133,
+    "article_pages": 109,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
   "revision_history": [
