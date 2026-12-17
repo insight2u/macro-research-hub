@@ -2,16 +2,16 @@
   "schema_version": "1.0",
   "date": "2026-12-17",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-18T02:34:46+09:00",
+  "updated_at": "2026-12-18T02:40:07+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 17,
-    "article_pages_published": 17,
+    "article_topics_published": 19,
+    "article_pages_published": 19,
     "languages": [
       "ko"
     ],
-    "article_topics_prepared": 17,
-    "article_pages_prepared": 17
+    "article_topics_prepared": 19,
+    "article_pages_prepared": 19
   },
   "items": [
     {
@@ -6637,6 +6637,34 @@
       "verified_at": "2026-12-18T02:34:46+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-18-superrobot-fuchikoma-30mp-kit-ko.html",
       "edition": "daily"
+    },
+    {
+      "id": "2026-12-18-finance-kospi-rebound-net-flows-ko",
+      "date": "2026-12-18",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-18-finance-kospi-rebound-net-flows-ko.html",
+      "published_at": "2026-12-18T02:40:07+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "modified_at": "2026-12-18T02:40:07+09:00",
+      "section": "마이다스의 Z-Tech",
+      "verified_at": "2026-12-18T02:40:07+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-18-finance-kospi-rebound-net-flows-ko.html",
+      "edition": "daily"
+    },
+    {
+      "id": "2026-12-18-politics-dec22-dec29-bills-steps-ko",
+      "date": "2026-12-18",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-18-politics-dec22-dec29-bills-steps-ko.html",
+      "published_at": "2026-12-18T02:40:07+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "modified_at": "2026-12-18T02:40:07+09:00",
+      "section": "여의도 한 입, 외교 한 접시",
+      "verified_at": "2026-12-18T02:40:07+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-18-politics-dec22-dec29-bills-steps-ko.html",
+      "edition": "daily"
     }
   ],
   "release_state": "published_verified",
@@ -6648,11 +6676,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 566,
-    "article_pages": 566,
+    "article_topics": 568,
+    "article_pages": 568,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-18T02:34:46+09:00",
+  "last_content_modified_at": "2026-12-18T02:40:07+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
@@ -6669,7 +6697,7 @@
   "article_pages_published": 7,
   "daily_reader_coverage": {
     "date": "2026-12-18",
-    "regular": 17,
+    "regular": 19,
     "extra": 0,
     "briefing": 0,
     "after_cutoff_extra": 0
