@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-18",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-18T02:52:05+09:00",
+  "updated_at": "2026-12-18T07:35:02+09:00",
   "targets": {
-    "article_topics": 139,
-    "article_topics_published": 139,
-    "article_pages_published": 115
+    "article_topics": 140,
+    "article_topics_published": 140,
+    "article_pages_published": 116
   },
   "items": [
     {
@@ -1488,9 +1488,21 @@
       "section": "혼맥·결혼비용",
       "verified_at": "2026-12-18T02:52:05+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-18-wedding-venue-cancellation-three-dates.html"
+    },
+    {
+      "id": "2026-12-18-satire-library-checkouts",
+      "date": "2026-12-18",
+      "url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-18-satire-library-checkouts.html",
+      "published_at": "2026-12-18T07:35:02+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-18T07:35:02+09:00",
+      "section": "풍자 코너",
+      "edition": "late_section_catchup"
     }
   ],
-  "last_content_modified_at": "2026-12-18T02:52:05+09:00",
+  "last_content_modified_at": "2026-12-18T07:35:02+09:00",
   "cartoon": {
     "date": "2026-11-30",
     "url": "https://insight2u.github.io/macro-research-hub/journal-monday/cartoons.html#toon-20261130",
@@ -1500,8 +1512,8 @@
   },
   "manifest_policy": "Rebuilt from published HTML and content commit times before every checked push; revisions do not count as new articles.",
   "indexed_totals": {
-    "article_topics": 139,
-    "article_pages": 115,
+    "article_topics": 140,
+    "article_pages": 116,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
   "revision_history": [
