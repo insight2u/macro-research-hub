@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-17",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-17T04:39:48+09:00",
+  "updated_at": "2026-12-17T18:17:05+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 20,
-    "article_pages_published": 20,
+    "article_topics_published": 21,
+    "article_pages_published": 21,
     "languages": [
       "ko"
     ],
@@ -6165,7 +6165,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-17T04:37:44+09:00",
+      "modified_at": "2026-12-17T18:17:04+09:00",
       "section": "돈 벌러 세계속으로"
     },
     {
@@ -6235,6 +6235,18 @@
       "status": "published",
       "modified_at": "2026-12-17T04:39:48+09:00",
       "section": "선데이저널 (저널e먼데이?)"
+    },
+    {
+      "id": "2026-12-17-company-kumho-asiana-ground-contracts-ko",
+      "date": "2026-12-17",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-17-company-kumho-asiana-ground-contracts-ko.html",
+      "published_at": "2026-12-17T18:17:05+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-17T18:17:05+09:00",
+      "section": "재벌집의 도박판",
+      "edition": "extra"
     }
   ],
   "release_state": "published_verified",
@@ -6246,11 +6258,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 537,
-    "article_pages": 537,
+    "article_topics": 538,
+    "article_pages": 538,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-17T04:39:48+09:00",
+  "last_content_modified_at": "2026-12-17T18:17:05+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
@@ -6269,6 +6281,7 @@
     "date": "2026-12-17",
     "regular": 18,
     "extra": 2,
-    "briefing": 1
+    "briefing": 1,
+    "after_cutoff_extra": 1
   }
 }
