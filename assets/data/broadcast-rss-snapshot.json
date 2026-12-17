@@ -1,7 +1,29 @@
 {
   "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQLg57KWFEweA6IiXJPteLA",
-  "updated_at": "2026-12-17T15:19:08+09:00",
+  "updated_at": "2026-12-17T16:00:21+09:00",
   "items": [
+    {
+      "id": "Jm0-6_oZdUA",
+      "title": "영국 물가 3.6%가 두 번 나왔다, 하나는 그대로이고 하나는 둔화했다",
+      "url": "https://www.youtube.com/watch?v=Jm0-6_oZdUA",
+      "date": "2026.12.17",
+      "published_at": null,
+      "article": "2026-12-17-global-uk-cpi-cpih-diverge",
+      "order": 0,
+      "public_channel_observed_at": "2026-12-17T16:00:21+09:00",
+      "public_channel_listing_url": "https://www.youtube.com/@youngsun1976/videos"
+    },
+    {
+      "id": "KtXXFdKSF9U",
+      "title": "코스피는 5,039.69, 코스닥은 732.52, 16일 종가가 갈린 장",
+      "url": "https://www.youtube.com/watch?v=KtXXFdKSF9U",
+      "date": "2026.12.17",
+      "published_at": null,
+      "article": "2026-12-17-finance-kospi-kosdaq-divergent-close-ko",
+      "order": 1,
+      "public_channel_observed_at": "2026-12-17T15:41:20+09:00",
+      "public_channel_listing_url": "https://www.youtube.com/@youngsun1976/videos"
+    },
     {
       "id": "FffXLNZuA5M",
       "title": "2026.12.11 | 종합 | 12월 11일 종합, 물가와 금리부터 가판대와 터미널까지",
