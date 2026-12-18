@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-18",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-18T15:04:59+09:00",
+  "updated_at": "2026-12-18T15:38:10+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 21,
@@ -6698,13 +6698,15 @@
       "id": "2026-12-18-entertainment-doomsday-crossover-review-ko",
       "date": "2026-12-18",
       "url": "https://insight2u.github.io/macro-research-hub/2026-12-18-entertainment-doomsday-crossover-review-ko.html",
-      "published_at": "2026-12-18T15:04:59+09:00",
+      "published_at": "2026-12-18T15:38:10+09:00",
       "channel": "web",
       "language": "ko",
-      "status": "published",
+      "status": "published_verified",
       "modified_at": "2026-12-18T15:04:59+09:00",
       "section": "어울렁더울렁(엔터테인먼트)",
-      "edition": "extra"
+      "edition": "extra",
+      "verified_at": "2026-12-18T15:38:10+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-18-entertainment-doomsday-crossover-review-ko.html"
     }
   ],
   "release_state": "published_verified",
