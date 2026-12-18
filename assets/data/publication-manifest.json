@@ -2,16 +2,16 @@
   "schema_version": "1.0",
   "date": "2026-12-18",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-18T08:42:25+09:00",
+  "updated_at": "2026-12-18T13:49:04+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 19,
-    "article_pages_published": 19,
+    "article_topics_published": 20,
+    "article_pages_published": 20,
     "languages": [
       "ko"
     ],
-    "article_topics_prepared": 19,
-    "article_pages_prepared": 19
+    "article_topics_prepared": 20,
+    "article_pages_prepared": 20
   },
   "items": [
     {
@@ -6679,6 +6679,18 @@
       "edition": "briefing",
       "verified_at": "2026-12-18T05:13:26+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/briefing/2026-12-18.html"
+    },
+    {
+      "id": "2026-12-18-consumer-retro-iphone-camera-search-ko",
+      "date": "2026-12-18",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-18-consumer-retro-iphone-camera-search-ko.html",
+      "published_at": "2026-12-18T13:49:04+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-18T13:49:04+09:00",
+      "section": "트렌드人체크카드",
+      "edition": "extra"
     }
   ],
   "release_state": "published_verified",
@@ -6690,11 +6702,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 569,
-    "article_pages": 569,
+    "article_topics": 570,
+    "article_pages": 570,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-18T08:42:25+09:00",
+  "last_content_modified_at": "2026-12-18T13:49:04+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
@@ -6714,6 +6726,6 @@
     "regular": 19,
     "extra": 0,
     "briefing": 1,
-    "after_cutoff_extra": 0
+    "after_cutoff_extra": 1
   }
 }
