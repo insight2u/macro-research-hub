@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-19",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-19T01:30:55+09:00",
+  "updated_at": "2026-12-19T01:35:27+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 1,
@@ -6712,13 +6712,15 @@
       "id": "2026-12-19-global-japan-wages-real-pay-1995-2025-ko",
       "date": "2026-12-19",
       "url": "https://insight2u.github.io/macro-research-hub/2026-12-19-global-japan-wages-real-pay-1995-2025-ko.html",
-      "published_at": "2026-12-19T01:30:55+09:00",
+      "published_at": "2026-12-19T01:35:27+09:00",
       "channel": "web",
       "language": "ko",
-      "status": "published",
+      "status": "published_verified",
       "modified_at": "2026-12-19T01:30:55+09:00",
       "section": "돈 벌러 세계속으로",
-      "edition": "extra"
+      "edition": "extra",
+      "verified_at": "2026-12-19T01:35:27+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-19-global-japan-wages-real-pay-1995-2025-ko.html"
     }
   ],
   "release_state": "published_verified",
