@@ -1,17 +1,17 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-18T15:38:10+09:00",
+  "updated_at": "2026-12-19T01:30:55+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 21,
-    "article_pages_published": 21,
+    "article_topics_published": 1,
+    "article_pages_published": 1,
     "languages": [
       "ko"
     ],
-    "article_topics_prepared": 21,
-    "article_pages_prepared": 21
+    "article_topics_prepared": 1,
+    "article_pages_prepared": 1
   },
   "items": [
     {
@@ -6707,6 +6707,18 @@
       "edition": "extra",
       "verified_at": "2026-12-18T15:38:10+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-18-entertainment-doomsday-crossover-review-ko.html"
+    },
+    {
+      "id": "2026-12-19-global-japan-wages-real-pay-1995-2025-ko",
+      "date": "2026-12-19",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-19-global-japan-wages-real-pay-1995-2025-ko.html",
+      "published_at": "2026-12-19T01:30:55+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-19T01:30:55+09:00",
+      "section": "돈 벌러 세계속으로",
+      "edition": "extra"
     }
   ],
   "release_state": "published_verified",
@@ -6718,11 +6730,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 571,
-    "article_pages": 571,
+    "article_topics": 572,
+    "article_pages": 572,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-18T15:04:59+09:00",
+  "last_content_modified_at": "2026-12-19T01:30:55+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
@@ -6738,10 +6750,10 @@
   "article_topics_published": 7,
   "article_pages_published": 7,
   "daily_reader_coverage": {
-    "date": "2026-12-18",
-    "regular": 19,
-    "extra": 0,
-    "briefing": 1,
-    "after_cutoff_extra": 2
+    "date": "2026-12-19",
+    "regular": 0,
+    "extra": 1,
+    "briefing": 0,
+    "after_cutoff_extra": 0
   }
 }
