@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-19",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-19T02:33:51+09:00",
+  "updated_at": "2026-12-19T04:28:32+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 21,
@@ -6772,7 +6772,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published_verified",
-      "modified_at": "2026-12-19T02:31:50+09:00",
+      "modified_at": "2026-12-19T04:28:32+09:00",
       "edition": "daily",
       "published_at": "2026-12-19T02:33:51+09:00",
       "verified_at": "2026-12-19T02:33:51+09:00",
@@ -7016,13 +7016,20 @@
     "article_pages": 592,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-19T02:31:50+09:00",
+  "last_content_modified_at": "2026-12-19T04:28:32+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
       "kind": "approved_editorial_figure_refinement",
       "article_pages_covered": 32,
       "listing_pages_covered": 7,
+      "new_articles_from_revision": 0
+    },
+    {
+      "modified_at": "2026-12-19T04:28:32+09:00",
+      "kind": "performance_schedule_correction",
+      "article_id": "2026-12-19-culture-jeongjo-court-music-stage-ko",
+      "details": "National Gugak Center December 19 performance end 18:40 KST; official duration 100 minutes. Original publication and first reader observation unchanged.",
       "new_articles_from_revision": 0
     }
   ],
