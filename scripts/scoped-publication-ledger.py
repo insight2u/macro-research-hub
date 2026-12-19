@@ -85,6 +85,30 @@ if 'regular_issue' in scope:
  assert after['updated_at']==max(r['modified_at' if stage else 'published_at'] for r in rr.values())
  print(f'PASS: regular issue {phase}, {n-briefings} regular and {briefings} briefing, unrelated rows and previous issue history preserved')
  sys.exit(0)
+if 'journal_regular_batch' in scope:
+ assert set(scope)=={'base','journal_regular_batch'}
+ p=scope['journal_regular_batch']; assert set(p)=={'day','phase','pages'} and p['phase'] in ('stage','verify'); day=p['day']; stage=p['phase']=='stage'; plan=p['pages']; n=len(plan); assert 1<=n<=7 and datetime.fromisoformat(day).date().isoformat()==day
+ f='journal-monday/assets/data/publication-manifest.json'; ds='assets/data/publication-manifest.json'; before=json.loads(subprocess.check_output(['git','show',rev+':'+f])); after=json.loads(Path(f).read_text()); assert Path(ds).read_bytes()==subprocess.check_output(['git','show',rev+':'+ds]); assert before['date']<=day and after['date']==day and (stage or before['date']==day)
+ protected=set(before)-{'items','date','updated_at','last_content_modified_at','targets','indexed_totals','daily_reader_coverage'}; assert set(before)==set(after) and all(before[k]==after[k] for k in protected)
+ allowed={'음모론 검증소','역사·기록','연예계 뒷모습','재벌 가계도·지배구조','정치권 막후','혼맥·결혼비용','심층 기획'}
+ keys={z['url'] for z in plan.values()}; assert len(keys)==n and [a for a in before['items'] if a['url'] not in keys]==[a for a in after['items'] if a['url'] not in keys] and len(after['items'])==len(before['items'])+(n if stage else 0)
+ old={x['url']:x for x in before['items'] if x['url'] in keys}; new={x['url']:x for x in after['items'] if x['url'] in keys}; assert set(new)==keys and (not old if stage else set(old)==keys)
+ from hashlib import sha256
+ times=[]
+ for filename,a in plan.items():
+  assert filename.startswith(day+'-') and filename.endswith('.html') and '/' not in filename and a['url']=='https://insight2u.github.io/macro-research-hub/journal-monday/'+filename and a['section'] in allowed
+  c=Path('journal-monday')/filename; h=BeautifulSoup(c.read_bytes(),'html.parser'); assert sha256(c.read_bytes()).hexdigest()==a['sha'] and h.select_one('link[rel=canonical]')['href']==a['url'] and h.select_one('main .sns-copy')
+  r=new[a['url']]; assert r['id']==filename.removesuffix('.html') and r['date']==day and r['section']==a['section'] and (r['channel'],r['language'],r['edition'])==('web','ko','daily'); assert datetime.fromisoformat(r['modified_at']).tzinfo is not None
+  if stage:assert r['status']=='published' and not {'published_at','verified_at','evidence_url'}&set(r);times.append(r['modified_at'])
+  else:
+   t=datetime.fromisoformat(r['published_at']); assert t.tzinfo is not None and t.date().isoformat()==day and old[a['url']]['status']=='published'; assert dict(old[a['url']],status='published_verified',published_at=r['published_at'],verified_at=r['published_at'],evidence_url=a['url'])==r;times.append(r['published_at'])
+ k=n if stage else 0
+ for key in ('targets','indexed_totals'):
+  num=('article_topics','article_topics_published','article_pages_published') if key=='targets' else ('article_topics','article_pages'); assert after[key]=={a:v+k if a in num else v for a,v in before[key].items()}
+ oldc=before['daily_reader_coverage']; expected=(dict(oldc,regular=oldc['regular']+k) if oldc['date']==day else dict(date=day,regular=k,extra=0,briefing=0,after_cutoff_extra=0)); assert after['daily_reader_coverage']==expected
+ assert after['last_content_modified_at']==(max(times) if stage else before['last_content_modified_at']) and after['updated_at']==max(times)
+ print('PASS Journal Monday regular batch',p['phase'],n,'exact articles; unrelated and DailyShot ledger rows preserved')
+ sys.exit(0)
 if not 1<=len(scope['manifests'])<=2 or set(scope['manifests'])-base_paths:raise SystemExit('invalid ledger scope')
 for f,plan in scope['manifests'].items():
  before=json.loads(subprocess.check_output(['git','show',rev+':'+f])); after=json.loads(Path(f).read_text()); url=plan['url']; a=[x for x in before['items'] if x['url']==url];b=[x for x in after['items'] if x['url']==url];
