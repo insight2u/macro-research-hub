@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-19",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-19T10:10:29+09:00",
+  "updated_at": "2026-12-19T10:12:50+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 22,
@@ -7009,12 +7009,15 @@
       "section": "경제 체온계",
       "channel": "web",
       "language": "ko",
-      "status": "published",
+      "status": "published_verified",
       "modified_at": "2026-12-19T10:10:29+09:00",
-      "edition": "extra"
+      "edition": "extra",
+      "published_at": "2026-12-19T10:12:50+09:00",
+      "verified_at": "2026-12-19T10:12:50+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-19-economy-ai-datacenter-grid-credit-ko.html"
     }
   ],
-  "release_state": "published_pending_reader_verification",
+  "release_state": "published_verified",
   "verification": {
     "verified_at": "2026-11-29T07:03:52+09:00",
     "verified_page_count": 80,
