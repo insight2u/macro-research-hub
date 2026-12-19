@@ -45,6 +45,46 @@ if 'supplemental_batch' in scope:
  expected_content=max(new[u]['modified_at'] for u in plans) if stage else before['last_content_modified_at']; assert after['last_content_modified_at']==expected_content
  print(f'PASS: supplemental batch {phase}; {len(plans)} articles, prior {len(old)} current {len(new)}, unrelated rows and morning counts preserved')
  sys.exit(0)
+# Add immediately before the legacy single-scope validation, only at the release checkpoint.
+if 'regular_issue' in scope:
+ assert set(scope)=={'base','regular_issue'}
+ q=scope['regular_issue']; assert set(q)=={'phase','day','articles'} and q['phase'] in {'stage','verify'}
+ phase=q['phase']; day=q['day']; stage=phase=='stage'; datetime.fromisoformat(day)
+ f='assets/data/publication-manifest.json'; before=json.loads(subprocess.check_output(['git','show',rev+':'+f])); after=json.loads(Path(f).read_text()); plan=q['articles']; assert after['date']==day and (before['date']<day if stage else before['date']==day)
+ assert set(before)==set(after)
+ assert all(before[k]==after[k] for k in before if k not in {'items','date','targets','indexed_totals','daily_reader_coverage','release_state','last_content_modified_at','updated_at'})
+ jm='journal-monday/assets/data/publication-manifest.json'; assert Path(jm).read_bytes()==subprocess.check_output(['git','show',rev+':'+jm])
+ prefix='https://insight2u.github.io/macro-research-hub/'; urls=set(plan); n=len(urls)
+ briefings=sum(x['edition']=='briefing' for x in plan.values()); assert briefings in (0,1) and n-briefings==19
+ assert [x for x in before['items'] if x['url'] not in urls]==[x for x in after['items'] if x['url'] not in urls]
+ assert len(after['items'])==len(before['items'])+(n if stage else 0)
+ assert {x['url'] for x in after['items'] if x['date']==day}==urls
+ old={x['url']:x for x in before['items'] if x['url'] in urls}; rr={x['url']:x for x in after['items'] if x['url'] in urls}
+ assert len(rr)==n and (not old if stage else set(old)==urls)
+ from hashlib import sha256
+ for u,a in plan.items():
+  assert set(a)=={'filename','section','edition','sha256'} and a['edition'] in {'daily','briefing'}
+  path=a['filename']; assert u==prefix+path and (path==f'briefing/{day}.html' if a['edition']=='briefing' else path.startswith(day+'-') and path.endswith('-ko.html') and '/' not in path)
+  row=rr[u]; k=f'{day}-morning-briefing' if a['edition']=='briefing' else Path(path).stem
+  assert row['id']==k and row['section']==a['section'] and row['edition']==a['edition'] and row['date']==day and row['language']=='ko' and row['channel']=='web'
+  assert sha256(Path(path).read_bytes()).hexdigest()==a['sha256']; d=BeautifulSoup(Path(path).read_bytes(),'html.parser'); assert d.select_one('link[rel=canonical]')['href']==u and d.select_one('.sns-copy')
+  meta=d.select('meta[property="article:published_time"]'); assert len(meta)==1
+  ts=datetime.fromisoformat(meta[0]['content']); assert ts.tzinfo is not None and str(ts.date())==day
+  assert not d.select_one('meta[name="dailyshot-preview"], meta[name="dailyshot-preview-only"]') and not any('noindex' in (r.get('content') or '').lower() for r in d.select('meta[name="robots"]')) and '비공개 편집 시안' not in d.get_text()
+  mod=datetime.fromisoformat(row['modified_at']); assert mod.tzinfo is not None
+  if stage:
+   assert row['status']=='published' and not {'published_at','verified_at','evidence_url'}&set(row)
+  else:
+   t=datetime.fromisoformat(row['published_at']); assert t.tzinfo is not None and str(t.date())==day and old[u]['status']=='published'
+   assert row==dict(old[u],status='published_verified',published_at=row['published_at'],verified_at=row['published_at'],evidence_url=u)
+ assert after['targets']==dict(before['targets'],article_topics_published=n,article_pages_published=n,article_topics_prepared=n,article_pages_prepared=n)
+ assert after['indexed_totals']==dict(before['indexed_totals'],article_topics=len(after['items']),article_pages=len({x['url'].split('#')[0] for x in after['items']}))
+ assert after['daily_reader_coverage']==dict(date=day,regular=n-briefings,extra=0,briefing=briefings,after_cutoff_extra=0)
+ assert after['last_content_modified_at']==max(r['modified_at'] for r in rr.values())
+ assert after['release_state']==('published_pending_reader_verification' if stage else 'published_verified')
+ assert after['updated_at']==max(r['modified_at' if stage else 'published_at'] for r in rr.values())
+ print(f'PASS: regular issue {phase}, {n-briefings} regular and {briefings} briefing, unrelated rows and previous issue history preserved')
+ sys.exit(0)
 if not 1<=len(scope['manifests'])<=2 or set(scope['manifests'])-base_paths:raise SystemExit('invalid ledger scope')
 for f,plan in scope['manifests'].items():
  before=json.loads(subprocess.check_output(['git','show',rev+':'+f])); after=json.loads(Path(f).read_text()); url=plan['url']; a=[x for x in before['items'] if x['url']==url];b=[x for x in after['items'] if x['url']==url];
