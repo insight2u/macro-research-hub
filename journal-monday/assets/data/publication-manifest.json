@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-20",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-20T02:45:29+09:00",
+  "updated_at": "2026-12-20T02:46:42+09:00",
   "targets": {
     "article_topics": 156,
     "article_topics_published": 156,
@@ -1745,9 +1745,12 @@
       "section": "연예계 뒷모습",
       "channel": "web",
       "language": "ko",
-      "status": "published",
+      "status": "published_verified",
       "modified_at": "2026-12-20T02:45:29+09:00",
-      "edition": "daily"
+      "edition": "daily",
+      "published_at": "2026-12-20T02:46:42+09:00",
+      "verified_at": "2026-12-20T02:46:42+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-20-entertainment-dajeong-access-backstage.html"
     },
     {
       "id": "2026-12-20-wedding-ceremony-and-registration",
@@ -1756,9 +1759,12 @@
       "section": "혼맥·결혼비용",
       "channel": "web",
       "language": "ko",
-      "status": "published",
+      "status": "published_verified",
       "modified_at": "2026-12-20T02:45:29+09:00",
-      "edition": "daily"
+      "edition": "daily",
+      "published_at": "2026-12-20T02:46:42+09:00",
+      "verified_at": "2026-12-20T02:46:42+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-20-wedding-ceremony-and-registration.html"
     },
     {
       "id": "2026-12-20-deep-dive-one-person-households-denominators",
@@ -1767,9 +1773,12 @@
       "section": "심층 기획",
       "channel": "web",
       "language": "ko",
-      "status": "published",
+      "status": "published_verified",
       "modified_at": "2026-12-20T02:45:29+09:00",
-      "edition": "daily"
+      "edition": "daily",
+      "published_at": "2026-12-20T02:46:42+09:00",
+      "verified_at": "2026-12-20T02:46:42+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-20-deep-dive-one-person-households-denominators.html"
     },
     {
       "id": "2026-12-20-governance-hyundai-two-holdcos",
@@ -1778,9 +1787,12 @@
       "section": "재벌 가계도·지배구조",
       "channel": "web",
       "language": "ko",
-      "status": "published",
+      "status": "published_verified",
       "modified_at": "2026-12-20T02:45:29+09:00",
-      "edition": "daily"
+      "edition": "daily",
+      "published_at": "2026-12-20T02:46:42+09:00",
+      "verified_at": "2026-12-20T02:46:42+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-20-governance-hyundai-two-holdcos.html"
     },
     {
       "id": "2026-12-20-politics-copyright-single-door",
@@ -1789,9 +1801,12 @@
       "section": "정치권 막후",
       "channel": "web",
       "language": "ko",
-      "status": "published",
+      "status": "published_verified",
       "modified_at": "2026-12-20T02:45:29+09:00",
-      "edition": "daily"
+      "edition": "daily",
+      "published_at": "2026-12-20T02:46:42+09:00",
+      "verified_at": "2026-12-20T02:46:42+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-20-politics-copyright-single-door.html"
     }
   ],
   "last_content_modified_at": "2026-12-20T02:45:29+09:00",
