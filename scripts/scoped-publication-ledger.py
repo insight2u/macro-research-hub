@@ -38,8 +38,8 @@ if 'supplemental_batch' in scope:
  n=len(plans) if stage else 0; totals={'article_topics','article_pages'}; counters={'article_topics','article_topics_published','article_pages_published'}
  assert set(before)==set(after)
  assert all(before[k]==after[k] for k in before if k not in {'items','indexed_totals','updated_at','last_content_modified_at','daily_reader_coverage','targets'})
- assert after['indexed_totals']=={k:v+(n if k in totals else 0) for k,v in before['indexed_totals'].items()}
- assert after['targets']=={k:v+(n if k in counters else 0) for k,v in before['targets'].items()}
+ assert after['indexed_totals']=={k:v+n if k in totals else v for k,v in before['indexed_totals'].items()}
+ assert after['targets']=={k:v+n if k in counters else v for k,v in before['targets'].items()}
  coverage=before['daily_reader_coverage']; assert after['daily_reader_coverage']==dict(coverage,after_cutoff_extra=coverage['after_cutoff_extra']+n)
  assert datetime.fromisoformat(after['updated_at']).tzinfo is not None
  expected_content=max(new[u]['modified_at'] for u in plans) if stage else before['last_content_modified_at']; assert after['last_content_modified_at']==expected_content

@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-19",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-19T22:16:42+09:00",
+  "updated_at": "2026-12-19T22:18:40+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 30,
-    "article_pages_published": 30,
+    "article_topics_published": 33,
+    "article_pages_published": 33,
     "languages": [
       "ko"
     ],
@@ -7131,6 +7131,42 @@
       "published_at": "2026-12-19T22:16:42+09:00",
       "verified_at": "2026-12-19T22:16:42+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-19-finance-softbank-openai-bond-debt-service-ko.html"
+    },
+    {
+      "id": "2026-12-19-finance-retirement-assets-cashflow-fifties-ko",
+      "date": "2026-12-19",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-19-finance-retirement-assets-cashflow-fifties-ko.html",
+      "section": "마이다스의 Z-Tech",
+      "channel": "web",
+      "language": "ko",
+      "status": "publish_in_progress",
+      "modified_at": "2026-12-19T22:18:40+09:00",
+      "edition": "extra",
+      "publish_bucket": "after_cutoff_extra"
+    },
+    {
+      "id": "2026-12-19-global-korea-imf-yen-foreign-debt-maturity-ko",
+      "date": "2026-12-19",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-19-global-korea-imf-yen-foreign-debt-maturity-ko.html",
+      "section": "돈 벌러 세계속으로",
+      "channel": "web",
+      "language": "ko",
+      "status": "publish_in_progress",
+      "modified_at": "2026-12-19T22:18:40+09:00",
+      "edition": "extra",
+      "publish_bucket": "after_cutoff_extra"
+    },
+    {
+      "id": "2026-12-19-housing-mortgage-eight-percent-cofix-dsr-ko",
+      "date": "2026-12-19",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-19-housing-mortgage-eight-percent-cofix-dsr-ko.html",
+      "section": "의식주 솔루션(소득 투자)",
+      "channel": "web",
+      "language": "ko",
+      "status": "publish_in_progress",
+      "modified_at": "2026-12-19T22:18:40+09:00",
+      "edition": "extra",
+      "publish_bucket": "after_cutoff_extra"
     }
   ],
   "release_state": "published_verified",
@@ -7142,11 +7178,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 601,
-    "article_pages": 601,
+    "article_topics": 604,
+    "article_pages": 604,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-19T22:14:48+09:00",
+  "last_content_modified_at": "2026-12-19T22:18:40+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
@@ -7186,6 +7222,6 @@
     "regular": 19,
     "extra": 1,
     "briefing": 1,
-    "after_cutoff_extra": 9
+    "after_cutoff_extra": 12
   }
 }
