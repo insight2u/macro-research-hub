@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-19",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-19T22:18:40+09:00",
+  "updated_at": "2026-12-19T22:20:20+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 33,
@@ -7152,7 +7152,7 @@
       "channel": "web",
       "language": "ko",
       "status": "publish_in_progress",
-      "modified_at": "2026-12-19T22:18:40+09:00",
+      "modified_at": "2026-12-19T22:20:20+09:00",
       "edition": "extra",
       "publish_bucket": "after_cutoff_extra"
     },
@@ -7182,7 +7182,7 @@
     "article_pages": 604,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-19T22:18:40+09:00",
+  "last_content_modified_at": "2026-12-19T22:20:20+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
