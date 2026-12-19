@@ -14,6 +14,14 @@ scope=json.loads(Path(sys.argv[1]).read_text());rev=scope['base']
 if len(rev)!=40 or any(c not in '0123456789abcdef' for c in rev):raise SystemExit('invalid comparison commit')
 subprocess.run(['git','merge-base','--is-ancestor',rev,'HEAD'],check=True)
 base_paths={'assets/data/publication-manifest.json','journal-monday/assets/data/publication-manifest.json'}
+if 'ds_brief_refresh' in scope:
+ assert set(scope)=={'base','ds_brief_refresh'}; q=scope['ds_brief_refresh']; assert set(q)=={'url','modified_at','hashes'}; u=q['url']; t=q['modified_at']; prefix='https://insight2u.github.io/macro-research-hub/'; f='briefing/2026-12-20.html'; l='assets/data/publication-manifest.json'; j='journal-monday/assets/data/publication-manifest.json'; assert u==prefix+f and datetime.fromisoformat(t).tzinfo is not None
+ paths={f,l,j,'index.html','section.html','assets/data/section-catalog.json','assets/data/knowledge-items.js','assets/data/section-home.js','assets/data/section-navigation.js'}; assert set(q['hashes'])==paths
+ from hashlib import sha256
+ assert all(sha256(Path(x).read_bytes()).hexdigest()==q['hashes'][x] for x in paths)
+ expected=(paths-{j})|{'scripts/scoped-publication-ledger.py'}; diff=set(subprocess.check_output(['git','diff','--name-only',rev,'--'],text=True).splitlines()); assert diff==expected,(diff,expected)
+ prior=json.loads(subprocess.check_output(['git','show',rev+':'+l])); a=next(x for x in prior['items'] if x['url']==u); assert a['status']=='published_verified' and a['edition']=='briefing' and a['published_at']==a['verified_at']=='2026-12-20T02:37:01+09:00'; a['modified_at']=t; prior['updated_at']=prior['last_content_modified_at']=t; assert json.loads(Path(l).read_text())==prior; assert Path(j).read_bytes()==subprocess.check_output(['git','show',rev+':'+j]); doc=BeautifulSoup(Path(f).read_text(),'html.parser'); assert doc.select_one('link[rel=canonical]')['href']==u and not doc.select('main img,main iframe,main video') and doc.select_one('meta[property="article:modified_time"]')['content']==t
+ print('PASS: December 20 briefing weather refresh only, first-public timestamp, all other ledger rows and counts kept');sys.exit(0)
 if 'supplemental_batch' in scope:
  assert set(scope)=={'base','supplemental_batch'}
  batch=scope['supplemental_batch']; assert set(batch)=={'manifest','phase','articles'} and batch['manifest']=='assets/data/publication-manifest.json' and batch['phase'] in ('stage','verify')
