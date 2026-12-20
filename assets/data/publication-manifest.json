@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-21",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-21T02:41:14+09:00",
+  "updated_at": "2026-12-21T02:44:15+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 20,
@@ -7681,9 +7681,12 @@
       "section": "Today's Bookz (책소개)",
       "channel": "web",
       "language": "ko",
-      "status": "published",
+      "status": "published_verified",
       "modified_at": "2026-12-21T02:41:14+09:00",
-      "edition": "daily"
+      "edition": "daily",
+      "published_at": "2026-12-21T02:44:15+09:00",
+      "verified_at": "2026-12-21T02:44:15+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-21-books-baskervilles-watson-evidence-edition-ko.html"
     },
     {
       "id": "2026-12-21-company-governance-six-weeks-shareholder-proposal-ko",
@@ -7692,9 +7695,12 @@
       "section": "재벌집의 도박판",
       "channel": "web",
       "language": "ko",
-      "status": "published",
+      "status": "published_verified",
       "modified_at": "2026-12-21T02:41:14+09:00",
-      "edition": "daily"
+      "edition": "daily",
+      "published_at": "2026-12-21T02:44:15+09:00",
+      "verified_at": "2026-12-21T02:44:15+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-21-company-governance-six-weeks-shareholder-proposal-ko.html"
     },
     {
       "id": "2026-12-21-consumer-subscription-consent-conversion-window-ko",
@@ -7703,9 +7709,12 @@
       "section": "트렌드人체크카드",
       "channel": "web",
       "language": "ko",
-      "status": "published",
+      "status": "published_verified",
       "modified_at": "2026-12-21T02:41:14+09:00",
-      "edition": "daily"
+      "edition": "daily",
+      "published_at": "2026-12-21T02:44:15+09:00",
+      "verified_at": "2026-12-21T02:44:15+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-21-consumer-subscription-consent-conversion-window-ko.html"
     },
     {
       "id": "2026-12-21-culture-the-housemaid-film-subtitle-restoration-ko",
@@ -7714,9 +7723,12 @@
       "section": "도파민성애자",
       "channel": "web",
       "language": "ko",
-      "status": "published",
+      "status": "published_verified",
       "modified_at": "2026-12-21T02:41:14+09:00",
-      "edition": "daily"
+      "edition": "daily",
+      "published_at": "2026-12-21T02:44:15+09:00",
+      "verified_at": "2026-12-21T02:44:15+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-21-culture-the-housemaid-film-subtitle-restoration-ko.html"
     },
     {
       "id": "2026-12-21-economy-november-cpi-two-bases-rebase-ko",
@@ -7725,9 +7737,12 @@
       "section": "경제 체온계",
       "channel": "web",
       "language": "ko",
-      "status": "published",
+      "status": "published_verified",
       "modified_at": "2026-12-21T02:41:14+09:00",
-      "edition": "daily"
+      "edition": "daily",
+      "published_at": "2026-12-21T02:44:15+09:00",
+      "verified_at": "2026-12-21T02:44:15+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-21-economy-november-cpi-two-bases-rebase-ko.html"
     },
     {
       "id": "2026-12-21-entertainment-ciel-quintets-franck-brahms-chamberhall-ko",
@@ -7736,9 +7751,12 @@
       "section": "어울렁더울렁(엔터테인먼트)",
       "channel": "web",
       "language": "ko",
-      "status": "published",
+      "status": "published_verified",
       "modified_at": "2026-12-21T02:41:14+09:00",
-      "edition": "daily"
+      "edition": "daily",
+      "published_at": "2026-12-21T02:44:15+09:00",
+      "verified_at": "2026-12-21T02:44:15+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-21-entertainment-ciel-quintets-franck-brahms-chamberhall-ko.html"
     },
     {
       "id": "2026-12-21-finance-deposit-protection-one-institution-ko",
@@ -7747,9 +7765,12 @@
       "section": "마이다스의 Z-Tech",
       "channel": "web",
       "language": "ko",
-      "status": "published",
+      "status": "published_verified",
       "modified_at": "2026-12-21T02:41:14+09:00",
-      "edition": "daily"
+      "edition": "daily",
+      "published_at": "2026-12-21T02:44:15+09:00",
+      "verified_at": "2026-12-21T02:44:15+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-21-finance-deposit-protection-one-institution-ko.html"
     },
     {
       "id": "2026-12-21-global-imo-mepc85-cii-existing-new-negotiations-ko",
@@ -7758,9 +7779,12 @@
       "section": "돈 벌러 세계속으로",
       "channel": "web",
       "language": "ko",
-      "status": "published",
+      "status": "published_verified",
       "modified_at": "2026-12-21T02:41:14+09:00",
-      "edition": "daily"
+      "edition": "daily",
+      "published_at": "2026-12-21T02:44:15+09:00",
+      "verified_at": "2026-12-21T02:44:15+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-21-global-imo-mepc85-cii-existing-new-negotiations-ko.html"
     },
     {
       "id": "2026-12-21-health-boiler-carbon-monoxide-exhaust-detector-ko",
@@ -7769,9 +7793,12 @@
       "section": "나 오래 살래!",
       "channel": "web",
       "language": "ko",
-      "status": "published",
+      "status": "published_verified",
       "modified_at": "2026-12-21T02:41:14+09:00",
-      "edition": "daily"
+      "edition": "daily",
+      "published_at": "2026-12-21T02:44:15+09:00",
+      "verified_at": "2026-12-21T02:44:15+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-21-health-boiler-carbon-monoxide-exhaust-detector-ko.html"
     },
     {
       "id": "2026-12-21-history-seoul-line-one-7-8km-opening-ko",
@@ -7780,9 +7807,12 @@
       "section": "역사로 오늘을 읽다",
       "channel": "web",
       "language": "ko",
-      "status": "published",
+      "status": "published_verified",
       "modified_at": "2026-12-21T02:41:14+09:00",
-      "edition": "daily"
+      "edition": "daily",
+      "published_at": "2026-12-21T02:44:15+09:00",
+      "verified_at": "2026-12-21T02:44:15+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-21-history-seoul-line-one-7-8km-opening-ko.html"
     },
     {
       "id": "2026-12-21-housing-gangdong-godeok-84-two-reported-sales-ko",
@@ -7791,9 +7821,12 @@
       "section": "의식주 솔루션(소득 투자)",
       "channel": "web",
       "language": "ko",
-      "status": "published",
+      "status": "published_verified",
       "modified_at": "2026-12-21T02:41:14+09:00",
-      "edition": "daily"
+      "edition": "daily",
+      "published_at": "2026-12-21T02:44:15+09:00",
+      "verified_at": "2026-12-21T02:44:15+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-21-housing-gangdong-godeok-84-two-reported-sales-ko.html"
     },
     {
       "id": "2026-12-21-industry-data-center-grid-score-not-connection-ko",
@@ -7802,9 +7835,12 @@
       "section": "공장장 보고",
       "channel": "web",
       "language": "ko",
-      "status": "published",
+      "status": "published_verified",
       "modified_at": "2026-12-21T02:41:14+09:00",
-      "edition": "daily"
+      "edition": "daily",
+      "published_at": "2026-12-21T02:44:15+09:00",
+      "verified_at": "2026-12-21T02:44:15+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-21-industry-data-center-grid-score-not-connection-ko.html"
     },
     {
       "id": "2026-12-21-nonrobot-dialga-63-model-kit-165mm-ko",
@@ -7813,9 +7849,12 @@
       "section": "드래곤볼을 삼킨 요술공주",
       "channel": "web",
       "language": "ko",
-      "status": "published",
+      "status": "published_verified",
       "modified_at": "2026-12-21T02:41:14+09:00",
-      "edition": "daily"
+      "edition": "daily",
+      "published_at": "2026-12-21T02:44:15+09:00",
+      "verified_at": "2026-12-21T02:44:15+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-21-nonrobot-dialga-63-model-kit-165mm-ko.html"
     },
     {
       "id": "2026-12-21-opinion-seoul-hourly-living-population-count-ko",
@@ -7824,9 +7863,12 @@
       "section": "네 생각, 내 생각, 우리 생각",
       "channel": "web",
       "language": "ko",
-      "status": "published",
+      "status": "published_verified",
       "modified_at": "2026-12-21T02:41:14+09:00",
-      "edition": "daily"
+      "edition": "daily",
+      "published_at": "2026-12-21T02:44:15+09:00",
+      "verified_at": "2026-12-21T02:44:15+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-21-opinion-seoul-hourly-living-population-count-ko.html"
     },
     {
       "id": "2026-12-21-politics-assembly-legislative-notice-10-15-days-ko",
@@ -7835,9 +7877,12 @@
       "section": "여의도 한 입, 외교 한 접시",
       "channel": "web",
       "language": "ko",
-      "status": "published",
+      "status": "published_verified",
       "modified_at": "2026-12-21T02:41:14+09:00",
-      "edition": "daily"
+      "edition": "daily",
+      "published_at": "2026-12-21T02:44:15+09:00",
+      "verified_at": "2026-12-21T02:44:15+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-21-politics-assembly-legislative-notice-10-15-days-ko.html"
     },
     {
       "id": "2026-12-21-society-library-chaekbada-chaeknarae-different-delivery-ko",
@@ -7846,9 +7891,12 @@
       "section": "라이프人정글",
       "channel": "web",
       "language": "ko",
-      "status": "published",
+      "status": "published_verified",
       "modified_at": "2026-12-21T02:41:14+09:00",
-      "edition": "daily"
+      "edition": "daily",
+      "published_at": "2026-12-21T02:44:15+09:00",
+      "verified_at": "2026-12-21T02:44:15+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-21-society-library-chaekbada-chaeknarae-different-delivery-ko.html"
     },
     {
       "id": "2026-12-21-sports-fivb-video-challenge-score-first-fault-ko",
@@ -7857,9 +7905,12 @@
       "section": "스포츠의 계산대",
       "channel": "web",
       "language": "ko",
-      "status": "published",
+      "status": "published_verified",
       "modified_at": "2026-12-21T02:41:14+09:00",
-      "edition": "daily"
+      "edition": "daily",
+      "published_at": "2026-12-21T02:44:15+09:00",
+      "verified_at": "2026-12-21T02:44:15+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-21-sports-fivb-video-challenge-score-first-fault-ko.html"
     },
     {
       "id": "2026-12-21-sunday-journal-seoul-solstice-earliest-sunset-clock-ko",
@@ -7868,9 +7919,12 @@
       "section": "선데이저널 (저널e먼데이?)",
       "channel": "web",
       "language": "ko",
-      "status": "published",
+      "status": "published_verified",
       "modified_at": "2026-12-21T02:41:14+09:00",
-      "edition": "daily"
+      "edition": "daily",
+      "published_at": "2026-12-21T02:44:15+09:00",
+      "verified_at": "2026-12-21T02:44:15+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-21-sunday-journal-seoul-solstice-earliest-sunset-clock-ko.html"
     },
     {
       "id": "2026-12-21-superrobot-mazinger-z-1974-diecast-brand-ko",
@@ -7879,9 +7933,12 @@
       "section": "초합금의 변신은 무죄 / 드래곤볼을 삼킨 요술공주 (망가/특촬)",
       "channel": "web",
       "language": "ko",
-      "status": "published",
+      "status": "published_verified",
       "modified_at": "2026-12-21T02:41:14+09:00",
-      "edition": "daily"
+      "edition": "daily",
+      "published_at": "2026-12-21T02:44:15+09:00",
+      "verified_at": "2026-12-21T02:44:15+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-21-superrobot-mazinger-z-1974-diecast-brand-ko.html"
     },
     {
       "id": "2026-12-21-morning-briefing",
@@ -7890,12 +7947,15 @@
       "section": "Daily News Briefing",
       "channel": "web",
       "language": "ko",
-      "status": "published",
+      "status": "published_verified",
       "modified_at": "2026-12-21T02:41:14+09:00",
-      "edition": "briefing"
+      "edition": "briefing",
+      "published_at": "2026-12-21T02:44:15+09:00",
+      "verified_at": "2026-12-21T02:44:15+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/briefing/2026-12-21.html"
     }
   ],
-  "release_state": "published_pending_reader_verification",
+  "release_state": "published_verified",
   "verification": {
     "verified_at": "2026-11-29T07:03:52+09:00",
     "verified_page_count": 80,
