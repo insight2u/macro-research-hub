@@ -14,6 +14,17 @@ scope=json.loads(Path(sys.argv[1]).read_text());rev=scope['base']
 if len(rev)!=40 or any(c not in '0123456789abcdef' for c in rev):raise SystemExit('invalid comparison commit')
 subprocess.run(['git','merge-base','--is-ancestor',rev,'HEAD'],check=True)
 base_paths={'assets/data/publication-manifest.json','journal-monday/assets/data/publication-manifest.json'}
+if 'briefing_share_correction' in scope:
+ from hashlib import sha256
+ assert set(scope)=={'base','briefing_share_correction'}
+ q=scope['briefing_share_correction']; t=q['modified_at']; assert datetime.fromisoformat(t).tzinfo is not None
+ f='briefing/2026-12-21.html'; u='https://insight2u.github.io/macro-research-hub/'+f; l='assets/data/publication-manifest.json'
+ expected={f,l,'scripts/share-row-gate.py','scripts/scoped-publication-ledger.py'}
+ diff=set(subprocess.check_output(['git','diff','--name-only',rev,'--'],text=True).splitlines()); assert diff==expected and set(q['sha'])==expected
+ assert all(sha256(Path(p).read_bytes()).hexdigest()==q['sha'][p] for p in expected)
+ old=lambda p:subprocess.check_output(['git','show',rev+':'+p]); before=json.loads(old(l)); a=next(r for r in before['items'] if r['url']==u); assert a['published_at']==a['verified_at']=='2026-12-21T02:44:15+09:00' and a['evidence_url']==u; a['modified_at']=before['updated_at']=before['last_content_modified_at']=t; assert before==json.loads(Path(l).read_text())
+ oldpage=BeautifulSoup(old(f),'html.parser'); page=BeautifulSoup(Path(f).read_bytes(),'html.parser'); [z.decompose() for z in oldpage.select('.sns-copy')]; assert str(oldpage.main)==str(page.main) and not page.select('.sns-copy'); assert page.select_one('meta[property="article:modified_time"]')['content']==t
+ print('PASS briefing-only sharing removal, unchanged editorial text, first public times, and all other ledger rows');sys.exit(0)
 if 'ds_brief_refresh' in scope:
  assert set(scope)=={'base','ds_brief_refresh'}; q=scope['ds_brief_refresh']; assert set(q)=={'url','modified_at','hashes'}; u=q['url']; t=q['modified_at']; prefix='https://insight2u.github.io/macro-research-hub/'; f='briefing/2026-12-20.html'; l='assets/data/publication-manifest.json'; j='journal-monday/assets/data/publication-manifest.json'; assert u==prefix+f and datetime.fromisoformat(t).tzinfo is not None
  paths={f,l,j,'index.html','section.html','assets/data/section-catalog.json','assets/data/knowledge-items.js','assets/data/section-home.js','assets/data/section-navigation.js'}; assert set(q['hashes'])==paths
