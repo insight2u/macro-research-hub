@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-21",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-21T05:31:03+09:00",
+  "updated_at": "2026-12-21T05:33:02+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 22,
@@ -7961,10 +7961,13 @@
       "section": "경제 체온계",
       "channel": "web",
       "language": "ko",
-      "status": "publish_in_progress",
+      "status": "published_verified",
       "modified_at": "2026-12-21T05:31:03+09:00",
       "edition": "special",
-      "publish_bucket": "weekly_research_special"
+      "publish_bucket": "weekly_research_special",
+      "published_at": "2026-12-21T05:33:02+09:00",
+      "verified_at": "2026-12-21T05:33:02+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-21-economy-weekly-kcmi-financial-ai-common-models-ko.html"
     },
     {
       "id": "2026-12-21-global-weekly-csis-us-household-food-insecurity-ko",
@@ -7973,10 +7976,13 @@
       "section": "돈 벌러 세계속으로",
       "channel": "web",
       "language": "ko",
-      "status": "publish_in_progress",
+      "status": "published_verified",
       "modified_at": "2026-12-21T05:31:03+09:00",
       "edition": "special",
-      "publish_bucket": "weekly_research_special"
+      "publish_bucket": "weekly_research_special",
+      "published_at": "2026-12-21T05:33:02+09:00",
+      "verified_at": "2026-12-21T05:33:02+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-21-global-weekly-csis-us-household-food-insecurity-ko.html"
     }
   ],
   "release_state": "published_verified",
