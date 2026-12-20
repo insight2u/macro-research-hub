@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-20",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-20T14:27:37+09:00",
+  "updated_at": "2026-12-20T14:36:38+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 28,
-    "article_pages_published": 28,
+    "article_topics_published": 29,
+    "article_pages_published": 29,
     "languages": [
       "ko"
     ],
@@ -7606,6 +7606,18 @@
       "published_at": "2026-12-20T14:27:37+09:00",
       "verified_at": "2026-12-20T14:27:37+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-20-industry-japan-maglev-chuo-opening-budget-ko.html"
+    },
+    {
+      "id": "2026-12-20-society-eumseong-migrant-residents-local-life-ko",
+      "date": "2026-12-20",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-20-society-eumseong-migrant-residents-local-life-ko.html",
+      "section": "라이프人정글",
+      "channel": "web",
+      "language": "ko",
+      "status": "publish_in_progress",
+      "modified_at": "2026-12-20T14:36:38+09:00",
+      "edition": "extra",
+      "publish_bucket": "after_cutoff_extra"
     }
   ],
   "release_state": "published_verified",
@@ -7617,11 +7629,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 634,
-    "article_pages": 634,
+    "article_topics": 635,
+    "article_pages": 635,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-20T14:25:57+09:00",
+  "last_content_modified_at": "2026-12-20T14:36:38+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
@@ -7661,6 +7673,6 @@
     "regular": 19,
     "extra": 0,
     "briefing": 1,
-    "after_cutoff_extra": 8
+    "after_cutoff_extra": 9
   }
 }
