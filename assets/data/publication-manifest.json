@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-20",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-20T21:20:59+09:00",
+  "updated_at": "2026-12-20T21:25:36+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 31,
@@ -7651,6 +7651,25 @@
       "published_at": "2026-12-20T15:22:09+09:00",
       "verified_at": "2026-12-20T15:22:09+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-20-history-bis-czech-gold-bretton-woods-liquidation-ko.html"
+    },
+    {
+      "id": "2026-12-20-cartoon",
+      "date": "2026-12-20",
+      "production_date": "2026-12-20",
+      "url": "https://insight2u.github.io/macro-research-hub/archive/2026-12-20-cartoon.html",
+      "section": "만평",
+      "status": "publish_in_progress",
+      "modified_at": "2026-12-20T21:25:36+09:00",
+      "channel": "web",
+      "language": "ko",
+      "edition": "cartoon_post_cutoff",
+      "publish_bucket": "cartoon_post_cutoff",
+      "available_languages": [
+        "ko",
+        "en",
+        "zh-CN",
+        "ja"
+      ]
     }
   ],
   "release_state": "published_verified",
@@ -7663,10 +7682,10 @@
   },
   "indexed_totals": {
     "article_topics": 637,
-    "article_pages": 637,
+    "article_pages": 638,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-20T21:20:59+09:00",
+  "last_content_modified_at": "2026-12-20T21:25:36+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
