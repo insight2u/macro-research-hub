@@ -91,7 +91,8 @@ def sync(folder,base,journal=False):
  if journal:
   m['targets']['article_topics']=len(items)
   cp=ROOT/folder/'cartoons.html'
-  if cp.exists():
+  # Leave a separately verified web publication intact; this fallback is only for legacy metadata.
+  if cp.exists() and not m.get('cartoon', {}).get('published_at'):
    m['cartoon']={'date':'2026-11-30','url':base+'cartoons.html#toon-20261130','image_host':'Google Drive','status':'published','modified_at':stamp(cp.relative_to(ROOT))}
   m.setdefault('revision_history',[])
   revision={'modified_at':'2026-11-30T01:09:13+09:00','kind':'approved_cartoon_and_satire_wording','wording_occurrences_removed':43,'taxonomy_changed':False}
