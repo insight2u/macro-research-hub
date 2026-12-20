@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-20",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-20T21:25:36+09:00",
+  "updated_at": "2026-12-20T21:28:24+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 31,
@@ -7658,7 +7658,7 @@
       "production_date": "2026-12-20",
       "url": "https://insight2u.github.io/macro-research-hub/archive/2026-12-20-cartoon.html",
       "section": "만평",
-      "status": "publish_in_progress",
+      "status": "published_verified",
       "modified_at": "2026-12-20T21:25:36+09:00",
       "channel": "web",
       "language": "ko",
@@ -7669,7 +7669,10 @@
         "en",
         "zh-CN",
         "ja"
-      ]
+      ],
+      "published_at": "2026-12-20T21:28:24+09:00",
+      "verified_at": "2026-12-20T21:28:24+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/archive/2026-12-20-cartoon.html"
     }
   ],
   "release_state": "published_verified",
