@@ -76,8 +76,12 @@ if 'regular_issue' in scope:
   row=rr[u]; k=f'{day}-morning-briefing' if a['edition']=='briefing' else Path(path).stem
   assert row['id']==k and row['section']==a['section'] and row['edition']==a['edition'] and row['date']==day and row['language']=='ko' and row['channel']=='web'
   assert sha256(Path(path).read_bytes()).hexdigest()==a['sha256']; d=BeautifulSoup(Path(path).read_bytes(),'html.parser'); assert d.select_one('link[rel=canonical]')['href']==u and d.select_one('.sns-copy')
-  meta=d.select('meta[property="article:published_time"]'); assert len(meta)==1
-  ts=datetime.fromisoformat(meta[0]['content']); assert ts.tzinfo is not None and str(ts.date())==day
+  meta=d.select('meta[property="article:published_time"]')
+  if day=="2026-12-21":
+   assert not meta, "Dec21: first reader observation lives only in the publication ledger"
+  else:
+   assert len(meta)==1
+   ts=datetime.fromisoformat(meta[0]['content']); assert ts.tzinfo is not None and str(ts.date())==day
   assert not d.select_one('meta[name="dailyshot-preview"], meta[name="dailyshot-preview-only"]') and not any('noindex' in (r.get('content') or '').lower() for r in d.select('meta[name="robots"]')) and '비공개 편집 시안' not in d.get_text()
   mod=datetime.fromisoformat(row['modified_at']); assert mod.tzinfo is not None
   if stage:
