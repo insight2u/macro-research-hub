@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-21",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-21T20:31:20+09:00",
+  "updated_at": "2026-12-21T21:21:02+09:00",
   "targets": {
-    "article_topics": 168,
-    "article_topics_published": 168,
-    "article_pages_published": 144
+    "article_topics": 169,
+    "article_topics_published": 169,
+    "article_pages_published": 145
   },
   "items": [
     {
@@ -1980,9 +1980,21 @@
       "published_at": "2026-12-21T20:31:20+09:00",
       "verified_at": "2026-12-21T20:31:20+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-21-deep-dive-us-yields-fomc-comparison-window.html"
+    },
+    {
+      "id": "2026-12-21-factcheck-us-middle-class-housing-medical-costs",
+      "date": "2026-12-21",
+      "url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-21-factcheck-us-middle-class-housing-medical-costs.html",
+      "section": "음모론 검증소",
+      "channel": "web",
+      "language": "ko",
+      "status": "publish_in_progress",
+      "modified_at": "2026-12-21T21:21:02+09:00",
+      "edition": "extra",
+      "publish_bucket": "after_cutoff_extra"
     }
   ],
-  "last_content_modified_at": "2026-12-21T20:28:13+09:00",
+  "last_content_modified_at": "2026-12-21T21:21:02+09:00",
   "cartoon": {
     "date": "2026-12-20",
     "title": "해의 출퇴근표",
@@ -1997,8 +2009,8 @@
   },
   "manifest_policy": "Rebuilt from published HTML and content commit times before every checked push; revisions do not count as new articles.",
   "indexed_totals": {
-    "article_topics": 168,
-    "article_pages": 144,
+    "article_topics": 169,
+    "article_pages": 145,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
   "revision_history": [
@@ -2012,9 +2024,9 @@
   "daily_reader_coverage": {
     "date": "2026-12-21",
     "regular": 7,
-    "extra": 5,
+    "extra": 6,
     "briefing": 0,
-    "after_cutoff_extra": 5
+    "after_cutoff_extra": 6
   },
   "late_reviewed_archive_coverage": {
     "edition_date": "2026-12-13",
