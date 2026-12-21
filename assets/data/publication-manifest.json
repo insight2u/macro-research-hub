@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-21",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-21T12:19:24+09:00",
+  "updated_at": "2026-12-21T12:21:05+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 24,
-    "article_pages_published": 24,
+    "article_topics_published": 25,
+    "article_pages_published": 25,
     "languages": [
       "ko"
     ],
@@ -8013,6 +8013,18 @@
       "published_at": "2026-12-21T12:19:24+09:00",
       "verified_at": "2026-12-21T12:19:24+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-21-industry-ai-five-turning-points-ko.html"
+    },
+    {
+      "id": "2026-12-21-global-kita-exporters-2027-cost-pressure-ko",
+      "date": "2026-12-21",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-21-global-kita-exporters-2027-cost-pressure-ko.html",
+      "section": "돈 벌러 세계속으로",
+      "channel": "web",
+      "language": "ko",
+      "status": "publish_in_progress",
+      "modified_at": "2026-12-21T12:21:05+09:00",
+      "edition": "extra",
+      "publish_bucket": "after_cutoff_extra"
     }
   ],
   "release_state": "published_verified",
@@ -8024,11 +8036,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 662,
-    "article_pages": 662,
+    "article_topics": 663,
+    "article_pages": 663,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-21T11:40:55+09:00",
+  "last_content_modified_at": "2026-12-21T12:21:05+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
@@ -8066,8 +8078,8 @@
   "daily_reader_coverage": {
     "date": "2026-12-21",
     "regular": 19,
-    "extra": 4,
+    "extra": 5,
     "briefing": 1,
-    "after_cutoff_extra": 1
+    "after_cutoff_extra": 2
   }
 }
