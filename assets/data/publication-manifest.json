@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-21",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-21T21:28:02+09:00",
+  "updated_at": "2026-12-21T21:36:28+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 34,
-    "article_pages_published": 34,
+    "article_topics_published": 35,
+    "article_pages_published": 35,
     "languages": [
       "ko"
     ],
@@ -8181,6 +8181,18 @@
         "precision": "second",
         "basis": "warroom_direct_observation"
       }
+    },
+    {
+      "id": "2026-12-21-entertainment-tantara-childhood-six-episodes-ko",
+      "date": "2026-12-21",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-21-entertainment-tantara-childhood-six-episodes-ko.html",
+      "section": "어울렁더울렁(엔터테인먼트)",
+      "channel": "web",
+      "language": "ko",
+      "status": "publish_in_progress",
+      "modified_at": "2026-12-21T21:36:28+09:00",
+      "edition": "extra",
+      "publish_bucket": "after_cutoff_extra"
     }
   ],
   "release_state": "published_verified",
@@ -8192,11 +8204,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 672,
-    "article_pages": 672,
+    "article_topics": 673,
+    "article_pages": 673,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-21T21:27:12+09:00",
+  "last_content_modified_at": "2026-12-21T21:36:28+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
@@ -8234,8 +8246,8 @@
   "daily_reader_coverage": {
     "date": "2026-12-21",
     "regular": 19,
-    "extra": 14,
+    "extra": 15,
     "briefing": 1,
-    "after_cutoff_extra": 10
+    "after_cutoff_extra": 11
   }
 }
