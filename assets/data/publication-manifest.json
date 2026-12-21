@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-21",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-21T19:03:46+09:00",
+  "updated_at": "2026-12-21T19:16:11+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 29,
-    "article_pages_published": 29,
+    "article_topics_published": 30,
+    "article_pages_published": 30,
     "languages": [
       "ko"
     ],
@@ -8089,6 +8089,18 @@
       "published_at": "2026-12-21T19:03:46+09:00",
       "verified_at": "2026-12-21T19:03:46+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-21-finance-kim-young-ik-ai-credit-dialogue-3-ko.html"
+    },
+    {
+      "id": "2026-12-21-finance-bank-of-korea-relocation-payments-cost-ko",
+      "date": "2026-12-21",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-21-finance-bank-of-korea-relocation-payments-cost-ko.html",
+      "section": "마이다스의 Z-Tech",
+      "channel": "web",
+      "language": "ko",
+      "status": "publish_in_progress",
+      "modified_at": "2026-12-21T19:16:11+09:00",
+      "edition": "extra",
+      "publish_bucket": "after_cutoff_extra"
     }
   ],
   "release_state": "published_verified",
@@ -8100,11 +8112,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 667,
-    "article_pages": 667,
+    "article_topics": 668,
+    "article_pages": 668,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-21T19:01:20+09:00",
+  "last_content_modified_at": "2026-12-21T19:16:11+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
@@ -8142,8 +8154,8 @@
   "daily_reader_coverage": {
     "date": "2026-12-21",
     "regular": 19,
-    "extra": 9,
+    "extra": 10,
     "briefing": 1,
-    "after_cutoff_extra": 5
+    "after_cutoff_extra": 6
   }
 }
