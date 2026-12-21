@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-21",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-21T20:31:20+09:00",
+  "updated_at": "2026-12-21T21:28:02+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 31,
-    "article_pages_published": 31,
+    "article_topics_published": 34,
+    "article_pages_published": 34,
     "languages": [
       "ko"
     ],
@@ -8119,6 +8119,68 @@
       "published_at": "2026-12-21T20:31:20+09:00",
       "verified_at": "2026-12-21T20:31:20+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-21-finance-korea-yield-spread-futures-flow-ko.html"
+    },
+    {
+      "id": "2026-12-21-economy-us-middle-class-fixed-costs-ko",
+      "date": "2026-12-21",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-21-economy-us-middle-class-fixed-costs-ko.html",
+      "section": "경제 체온계",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "edition": "extra",
+      "publish_bucket": "after_cutoff_extra",
+      "verified_at": "2026-12-21T21:24:53+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-21-economy-us-middle-class-fixed-costs-ko.html",
+      "publication_time_basis": "observed_publicly_by_not_first_release",
+      "publicly_observed_by": "2026-12-21T21:24:53+09:00",
+      "earliest_evidence": {
+        "time": "2026-12-21T21:20:01+09:00",
+        "precision": "second",
+        "basis": "qa_report_already_public"
+      },
+      "revision_publicly_verified_at": "2026-12-21T21:24:02+09:00"
+    },
+    {
+      "id": "2026-12-21-economy-bad-rate-fall-recession-signal-ko",
+      "date": "2026-12-21",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-21-economy-bad-rate-fall-recession-signal-ko.html",
+      "section": "경제 체온계",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "edition": "extra",
+      "publish_bucket": "after_cutoff_extra",
+      "verified_at": "2026-12-21T21:25:13+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-21-economy-bad-rate-fall-recession-signal-ko.html",
+      "publication_time_basis": "observed_publicly_by_not_first_release",
+      "publicly_observed_by": "2026-12-21T21:25:13+09:00",
+      "earliest_evidence": {
+        "time": "2026-12-21T21:15+09:00",
+        "precision": "minute",
+        "basis": "qa_direct_observation"
+      },
+      "revision_publicly_verified_at": "2026-12-21T21:27:12+09:00"
+    },
+    {
+      "id": "2026-12-21-books-intricate-america-kim-sangjo-ko",
+      "date": "2026-12-21",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-21-books-intricate-america-kim-sangjo-ko.html",
+      "section": "Today's Bookz (책소개)",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "edition": "extra",
+      "publish_bucket": "after_cutoff_extra",
+      "verified_at": "2026-12-21T21:25:13+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-21-books-intricate-america-kim-sangjo-ko.html",
+      "publication_time_basis": "observed_publicly_by_not_first_release",
+      "publicly_observed_by": "2026-12-21T21:25:13+09:00",
+      "earliest_evidence": {
+        "time": "2026-12-21T21:25:13+09:00",
+        "precision": "second",
+        "basis": "warroom_direct_observation"
+      }
     }
   ],
   "release_state": "published_verified",
@@ -8130,11 +8192,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 669,
-    "article_pages": 669,
+    "article_topics": 672,
+    "article_pages": 672,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-21T20:28:13+09:00",
+  "last_content_modified_at": "2026-12-21T21:27:12+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
@@ -8172,8 +8234,8 @@
   "daily_reader_coverage": {
     "date": "2026-12-21",
     "regular": 19,
-    "extra": 11,
+    "extra": 14,
     "briefing": 1,
-    "after_cutoff_extra": 7
+    "after_cutoff_extra": 10
   }
 }
