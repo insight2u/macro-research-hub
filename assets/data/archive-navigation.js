@@ -36,7 +36,7 @@ function dailyEdition(){
  const l=lang(),all=typeof reports!=='undefined'?reports:[],eligible=all.filter(r=>/^report-\d{4}-\d{2}-\d{2}-/.test(r.id)&&(l==='ko'||((window.BODY_I18N||{})[r.id]||{})[l]||(r.publication_urls&&r.publication_urls[l])));
  const dates=[...new Set(eligible.map(r=>r.date))].sort().reverse();
  const date=dates.find(d=>eligible.filter(r=>r.date===d).length>=1);if(!date)return;
- const selected=eligible.filter(r=>r.date===date&&!/-morning-briefing$/.test(r.id)&&(String(date).replace(/\./g,'-')!=='2026-12-21'||!['special','extra'].includes(r.edition))),grid=document.getElementById('nr-article-grid');if(!grid)return;
+ const selected=eligible.filter(r=>r.date===date&&!/-morning-briefing$/.test(r.id)&&(!['2026-12-21','2026-12-22'].includes(String(date).replace(/\./g,'-'))||!['special','extra'].includes(r.edition))),grid=document.getElementById('nr-article-grid');if(!grid)return;
  const signature=l+':'+date+':'+selected.map(r=>r.id).join(',');if(grid.dataset.editionSignature===signature)return;grid.dataset.editionSignature=signature;grid.replaceChildren();
  const heading=document.querySelector('#nr-recent h2'),stamp=document.querySelector('#nr-recent small');
  const titles={ko:'오늘의 기사',en:'Latest articles',ja:'今日の記事',zh:'今日文章',es:'Artículos de hoy',ru:'Последний выпуск · Топ-10',ar:'أحدث إصدار · أهم 10',sw:'Toleo la karibuni · 10 bora',fr:'Dernière édition · Top 10',de:'Neueste Ausgabe · Top 10',it:'Ultima edizione · Top 10'};
