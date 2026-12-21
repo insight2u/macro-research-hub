@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-21",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-21T12:19:24+09:00",
+  "updated_at": "2026-12-21T12:27:46+09:00",
   "targets": {
     "article_topics": 164,
     "article_topics_published": 164,
@@ -1914,7 +1914,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published_verified",
-      "modified_at": "2026-12-21T11:40:55+09:00",
+      "modified_at": "2026-12-21T12:27:46+09:00",
       "edition": "extra",
       "publish_bucket": "after_cutoff_extra",
       "published_at": "2026-12-21T12:19:24+09:00",
@@ -1922,7 +1922,7 @@
       "evidence_url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-21-deep-dive-ai-five-turning-points.html"
     }
   ],
-  "last_content_modified_at": "2026-12-21T11:40:55+09:00",
+  "last_content_modified_at": "2026-12-21T12:27:46+09:00",
   "cartoon": {
     "date": "2026-12-20",
     "title": "해의 출퇴근표",

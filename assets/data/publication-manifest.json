@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-21",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-21T12:25:05+09:00",
+  "updated_at": "2026-12-21T12:27:46+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 26,
@@ -8007,7 +8007,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published_verified",
-      "modified_at": "2026-12-21T11:40:55+09:00",
+      "modified_at": "2026-12-21T12:27:46+09:00",
       "edition": "extra",
       "publish_bucket": "after_cutoff_extra",
       "published_at": "2026-12-21T12:19:24+09:00",
@@ -8022,7 +8022,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published_verified",
-      "modified_at": "2026-12-21T12:21:05+09:00",
+      "modified_at": "2026-12-21T12:27:46+09:00",
       "edition": "extra",
       "publish_bucket": "after_cutoff_extra",
       "published_at": "2026-12-21T12:22:23+09:00",
@@ -8037,7 +8037,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published_verified",
-      "modified_at": "2026-12-21T12:23:43+09:00",
+      "modified_at": "2026-12-21T12:27:46+09:00",
       "edition": "extra",
       "publish_bucket": "after_cutoff_extra",
       "published_at": "2026-12-21T12:25:04+09:00",
@@ -8058,7 +8058,7 @@
     "article_pages": 664,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-21T12:23:43+09:00",
+  "last_content_modified_at": "2026-12-21T12:27:46+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
