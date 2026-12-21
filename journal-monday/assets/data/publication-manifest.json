@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-21",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-21T21:36:28+09:00",
+  "updated_at": "2026-12-21T21:39:41+09:00",
   "targets": {
     "article_topics": 170,
     "article_topics_published": 170,
@@ -2003,10 +2003,13 @@
       "section": "역사·기록",
       "channel": "web",
       "language": "ko",
-      "status": "publish_in_progress",
+      "status": "published_verified",
       "modified_at": "2026-12-21T21:36:28+09:00",
       "edition": "extra",
-      "publish_bucket": "after_cutoff_extra"
+      "publish_bucket": "after_cutoff_extra",
+      "published_at": "2026-12-21T21:39:41+09:00",
+      "verified_at": "2026-12-21T21:39:41+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-21-history-noh-hee-kyung-early-broadcast-record.html"
     }
   ],
   "last_content_modified_at": "2026-12-21T21:36:28+09:00",
