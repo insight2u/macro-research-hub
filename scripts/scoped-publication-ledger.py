@@ -14,6 +14,22 @@ scope=json.loads(Path(sys.argv[1]).read_text());rev=scope['base']
 if len(rev)!=40 or any(c not in '0123456789abcdef' for c in rev):raise SystemExit('invalid comparison commit')
 subprocess.run(['git','merge-base','--is-ancestor',rev,'HEAD'],check=True)
 base_paths={'assets/data/publication-manifest.json','journal-monday/assets/data/publication-manifest.json'}
+if 'ds_brief_same_slot_refresh' in scope:
+ from hashlib import sha256
+ assert set(scope)=={'base','ds_brief_same_slot_refresh'}
+ q=scope['ds_brief_same_slot_refresh']; assert set(q)=={'day','modified_at','paths'}; day=q['day']; stamp=q['modified_at']; dt=datetime.fromisoformat(stamp); assert dt.tzinfo and dt.date().isoformat()==day
+ f=f'briefing/{day}.html'; l='assets/data/publication-manifest.json'; jm='journal-monday/assets/data/publication-manifest.json'; url='https://insight2u.github.io/macro-research-hub/'+f
+ paths={f,l,'index.html','section.html','assets/data/section-catalog.json','assets/data/knowledge-items.js','assets/data/section-home.js','assets/data/section-navigation.js','scripts/scoped-publication-ledger.py'}
+ assert set(q['paths'])==paths and set(subprocess.check_output(['git','diff','--name-only',rev,'--'],text=True).splitlines())==paths
+ assert all(sha256(Path(p).read_bytes()).hexdigest()==q['paths'][p] for p in paths)
+ prev=lambda p:subprocess.check_output(['git','show',rev+':'+p]); old=json.loads(prev(l)); new=json.loads(Path(l).read_bytes()); assert old['date']==day and Path(jm).read_bytes()==prev(jm)
+ r=next(a for a in old['items'] if a['url']==url); assert r['edition']=='briefing' and r['status']=='published_verified' and r['verified_at']==r['published_at'] and r['evidence_url']==url
+ r['modified_at']=stamp; old['updated_at']=max(old['updated_at'],stamp); old['last_content_modified_at']=max(old['last_content_modified_at'],stamp); assert new==old
+ pre=BeautifulSoup(prev(f),'html.parser'); post=BeautifulSoup(Path(f).read_bytes(),'html.parser'); assert post.select_one('link[rel=canonical]')['href']==url and post.h1.get_text()==pre.h1.get_text() and not post.select('main img,main iframe,main video,.sns-copy')
+ assert post.select_one('meta[property="article:modified_time"]')['content']==stamp
+ for s in ('#nr-daily-cartoon','#macro-article-board','.nr-ribbon-page-top'):
+  assert str(BeautifulSoup(prev('index.html'),'html.parser').select_one(s))==str(BeautifulSoup(Path('index.html').read_bytes(),'html.parser').select_one(s))
+ print('PASS same-slot DailyShot briefing refresh, original first-public time, unrelated rows and coverage, Journal Monday, cartoon and ribbon unchanged');sys.exit(0)
 if 'briefing_share_correction' in scope:
  from hashlib import sha256
  assert set(scope)=={'base','briefing_share_correction'}
