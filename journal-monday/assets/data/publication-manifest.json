@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-21",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-21T02:51:39+09:00",
+  "updated_at": "2026-12-21T11:40:55+09:00",
   "targets": {
-    "article_topics": 163,
-    "article_topics_published": 163,
-    "article_pages_published": 139
+    "article_topics": 164,
+    "article_topics_published": 164,
+    "article_pages_published": 140
   },
   "items": [
     {
@@ -1905,9 +1905,21 @@
       "published_at": "2026-12-21T02:51:39+09:00",
       "verified_at": "2026-12-21T02:51:39+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-21-wedding-event-cancellation-contract-dates.html"
+    },
+    {
+      "id": "2026-12-21-deep-dive-ai-five-turning-points",
+      "date": "2026-12-21",
+      "url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-21-deep-dive-ai-five-turning-points.html",
+      "section": "심층 기획",
+      "channel": "web",
+      "language": "ko",
+      "status": "publish_in_progress",
+      "modified_at": "2026-12-21T11:40:55+09:00",
+      "edition": "extra",
+      "publish_bucket": "after_cutoff_extra"
     }
   ],
-  "last_content_modified_at": "2026-12-21T02:50:26+09:00",
+  "last_content_modified_at": "2026-12-21T11:40:55+09:00",
   "cartoon": {
     "date": "2026-12-20",
     "title": "해의 출퇴근표",
@@ -1922,8 +1934,8 @@
   },
   "manifest_policy": "Rebuilt from published HTML and content commit times before every checked push; revisions do not count as new articles.",
   "indexed_totals": {
-    "article_topics": 163,
-    "article_pages": 139,
+    "article_topics": 164,
+    "article_pages": 140,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
   "revision_history": [
@@ -1937,9 +1949,9 @@
   "daily_reader_coverage": {
     "date": "2026-12-21",
     "regular": 7,
-    "extra": 0,
+    "extra": 1,
     "briefing": 0,
-    "after_cutoff_extra": 0
+    "after_cutoff_extra": 1
   },
   "late_reviewed_archive_coverage": {
     "edition_date": "2026-12-13",
