@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-23",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-23T07:41:15+09:00",
+  "updated_at": "2026-12-23T07:49:08+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 2,
@@ -8582,14 +8582,14 @@
       "channel": "web",
       "language": "ko",
       "status": "published_verified",
-      "modified_at": "2026-12-23T07:36:22+09:00",
+      "modified_at": "2026-12-23T07:49:08+09:00",
       "edition": "daily",
       "published_at": "2026-12-23T07:41:15+09:00",
       "verified_at": "2026-12-23T07:41:15+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-23-economy-growth-39-feeling-gap-ko.html",
       "publication_commit": "0219dd8c2657f359224c9d05ce8ee0824175b7f8",
       "publication_route_note": "승인 카드 경로로 먼저 공개되어 비로그인 확인 후 사후 기록.",
-      "published_sha256": "84639a0abf672bc14e4b326ca78c2b1cb064fd6541dea28a250d26adc8a13003"
+      "published_sha256": "e8c1b2942fb08d55b5bc0f899ae397fa0e4a4cf24cc452e6e2e9cdd4782c2ea2"
     },
     {
       "id": "2026-12-23-morning-briefing",
@@ -8622,7 +8622,7 @@
     "article_pages": 701,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-23T07:36:22+09:00",
+  "last_content_modified_at": "2026-12-23T07:49:08+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
@@ -8650,6 +8650,15 @@
       "kind": "existing_kumho_article_source_expansion",
       "article_id": "2026-12-17-company-kumho-asiana-ground-contracts-ko",
       "new_articles_from_revision": 0
+    },
+    {
+      "modified_at": "2026-12-23T07:49:08+09:00",
+      "kind": "employment_forecast_year_labels",
+      "article_id": "2026-12-23-economy-growth-39-feeling-gap-ko",
+      "new_articles_from_revision": 0,
+      "original_sha256": "84639a0abf672bc14e4b326ca78c2b1cb064fd6541dea28a250d26adc8a13003",
+      "revised_sha256": "e8c1b2942fb08d55b5bc0f899ae397fa0e4a4cf24cc452e6e2e9cdd4782c2ea2",
+      "notes": "2026년 +12만 명, 2027년 +22만 명이라는 전망 기간을 리드·홈 카드·요약표·메타데이터 등에 명시. 수치와 첫 공개 확인 시각은 그대로 유지."
     }
   ],
   "manifest_policy": "Rebuilt from published HTML and content commit times before every checked push; revisions do not count as new articles.",
