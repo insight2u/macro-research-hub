@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-23",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-23T07:49:08+09:00",
+  "updated_at": "2026-12-23T07:57:04+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 2,
@@ -8659,6 +8659,14 @@
       "original_sha256": "84639a0abf672bc14e4b326ca78c2b1cb064fd6541dea28a250d26adc8a13003",
       "revised_sha256": "e8c1b2942fb08d55b5bc0f899ae397fa0e4a4cf24cc452e6e2e9cdd4782c2ea2",
       "notes": "2026년 +12만 명, 2027년 +22만 명이라는 전망 기간을 리드·홈 카드·요약표·메타데이터 등에 명시. 수치와 첫 공개 확인 시각은 그대로 유지."
+    },
+    {
+      "modified_at": "2026-12-23T07:57:04+09:00",
+      "kind": "homepage_employment_label_restored_after_reversion",
+      "article_id": "2026-12-23-economy-growth-39-feeling-gap-ko",
+      "new_articles_from_revision": 0,
+      "notes": "후속 개장 기사 배치에서 경제 체온계 홈 카드의 연도 표시가 되돌아가 복구함. 2026년 +12만 명 / 2027년 +22만 명. 기사 본문, 최초 확인 시각 및 신규 카드 3편은 그대로 유지.",
+      "reverted_by_commit": "bc28962f9d90a2cb69b48a5afe998f2d17ddef29"
     }
   ],
   "manifest_policy": "Rebuilt from published HTML and content commit times before every checked push; revisions do not count as new articles.",
