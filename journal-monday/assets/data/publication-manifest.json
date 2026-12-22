@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-23",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-23T03:31:08+09:00",
+  "updated_at": "2026-12-23T03:32:37+09:00",
   "targets": {
     "article_topics": 189,
     "article_topics_published": 189,
@@ -2261,9 +2261,12 @@
       "section": "재벌 가계도·지배구조",
       "channel": "web",
       "language": "ko",
-      "status": "published",
+      "status": "published_verified",
       "modified_at": "2026-12-23T03:31:08+09:00",
-      "edition": "daily"
+      "edition": "daily",
+      "published_at": "2026-12-23T03:32:37+09:00",
+      "verified_at": "2026-12-23T03:32:37+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-23-governance-holding-company-counts.html"
     },
     {
       "id": "2026-12-23-marriage-domestic-matchmaking-first-introduction",
@@ -2272,9 +2275,12 @@
       "section": "혼맥·결혼비용",
       "channel": "web",
       "language": "ko",
-      "status": "published",
+      "status": "published_verified",
       "modified_at": "2026-12-23T03:31:08+09:00",
-      "edition": "daily"
+      "edition": "daily",
+      "published_at": "2026-12-23T03:32:37+09:00",
+      "verified_at": "2026-12-23T03:32:37+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-23-marriage-domestic-matchmaking-first-introduction.html"
     }
   ],
   "last_content_modified_at": "2026-12-23T03:31:08+09:00",
