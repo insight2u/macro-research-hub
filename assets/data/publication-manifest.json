@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-22",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-22T20:27:25+09:00",
+  "updated_at": "2026-12-22T20:54:50+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 21,
@@ -8558,6 +8558,18 @@
       "published_at": "2026-12-22T20:24:59+09:00",
       "verified_at": "2026-12-22T20:24:59+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-22-opinion-one-person-unicorn-firm-boundary-ko.html"
+    },
+    {
+      "id": "2026-12-22-housing-seoul-transaction-cliff-demographics-ko",
+      "date": "2026-12-22",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-22-housing-seoul-transaction-cliff-demographics-ko.html",
+      "section": "의식주 솔루션",
+      "channel": "web",
+      "language": "ko",
+      "status": "publish_in_progress",
+      "modified_at": "2026-12-22T20:54:50+09:00",
+      "edition": "extra",
+      "publish_bucket": "after_cutoff_extra"
     }
   ],
   "release_state": "published_verified",
@@ -8569,11 +8581,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 697,
-    "article_pages": 698,
+    "article_topics": 698,
+    "article_pages": 699,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-22T20:27:25+09:00",
+  "last_content_modified_at": "2026-12-22T20:54:50+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
@@ -8613,6 +8625,6 @@
     "regular": 19,
     "extra": 0,
     "briefing": 1,
-    "after_cutoff_extra": 2
+    "after_cutoff_extra": 3
   }
 }
