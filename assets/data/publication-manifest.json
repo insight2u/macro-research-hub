@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-23",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-23T07:58:19+09:00",
+  "updated_at": "2026-12-23T08:03:06+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 2,
@@ -8622,7 +8622,7 @@
     "article_pages": 701,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-23T07:58:19+09:00",
+  "last_content_modified_at": "2026-12-23T08:03:06+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
@@ -8694,6 +8694,15 @@
       "original_sha256": "78776924fb1b3ca4d1b05b87d1ca91af10cb854893fbe58bd0c56ef42aece730",
       "revised_sha256": "a37e6127c65c67b92b43c016e8f749ad9801b1b17dc95c8ceef2b5eeef71de87",
       "notes": "무선 RDD, ARS 100%, 응답률 1.82%, 단순무작위 가정의 95% 신뢰수준 ±3.1%p를 명시하고 출처·공유 설명을 보완."
+    },
+    {
+      "modified_at": "2026-12-23T08:03:06+09:00",
+      "kind": "sk_merger_contract_disclosure_wording_clarification",
+      "article_id": "2026-12-23-company-sk-innovation-skiet-merger-3500-ko",
+      "new_articles_from_revision": 0,
+      "original_sha256": "2dcae11a52fcb14bd8ae071345da1e278dcca46c8b5e07bce9443446edbad06f",
+      "revised_sha256": "a31a12ce7ac334420686dfb47c96e40f24c2fc526cdd04663379d68cc71d069c",
+      "notes": "금액 산식과 3,500억 원 초과 조건 확인. 공시 요약 표와 인용 계약 제15조 제3항의 해제 절차 표기 차이를 설명하고 자동·일방 해제를 단정하지 않음."
     }
   ],
   "manifest_policy": "Rebuilt from published HTML and content commit times before every checked push; revisions do not count as new articles.",
