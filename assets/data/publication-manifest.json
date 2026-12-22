@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-23",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-23T07:57:04+09:00",
+  "updated_at": "2026-12-23T07:58:19+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 2,
@@ -8622,7 +8622,7 @@
     "article_pages": 701,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-23T07:49:08+09:00",
+  "last_content_modified_at": "2026-12-23T07:58:19+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
@@ -8667,6 +8667,33 @@
       "new_articles_from_revision": 0,
       "notes": "후속 개장 기사 배치에서 경제 체온계 홈 카드의 연도 표시가 되돌아가 복구함. 2026년 +12만 명 / 2027년 +22만 명. 기사 본문, 최초 확인 시각 및 신규 카드 3편은 그대로 유지.",
       "reverted_by_commit": "bc28962f9d90a2cb69b48a5afe998f2d17ddef29"
+    },
+    {
+      "modified_at": "2026-12-23T07:58:19+09:00",
+      "kind": "post_publication_source_and_method_check",
+      "article_id": "2026-12-23-industry-auto-production-base-281-410-ko",
+      "new_articles_from_revision": 0,
+      "original_sha256": "6f5ece47ca875ba3c680d3e0e2bf3f55fcc49bc0940985f144502133c7144a5e",
+      "revised_sha256": "bffa77e6022b6082b6a7ddfc0d16f7fa0836827248b2fb4580d63a98e67268bc",
+      "notes": "KAMA 전망 원문과 등록 통계 출처를 연결하고 공유 설명 메타데이터를 보완."
+    },
+    {
+      "modified_at": "2026-12-23T07:58:19+09:00",
+      "kind": "post_publication_source_and_method_check",
+      "article_id": "2026-12-23-company-sk-innovation-skiet-merger-3500-ko",
+      "new_articles_from_revision": 0,
+      "original_sha256": "2cf32de3b5ab47a14fcd7522fc81116fb814ba3470730dfe023357aac8e40cb6",
+      "revised_sha256": "2dcae11a52fcb14bd8ae071345da1e278dcca46c8b5e07bce9443446edbad06f",
+      "notes": "DART 공시(94.5%)와 회사 주총 결과(94.56%)의 표기 차이, SKIET 주주 매수청구액의 계약 조건을 명시하고 출처·공유 설명을 보완."
+    },
+    {
+      "modified_at": "2026-12-23T07:58:19+09:00",
+      "kind": "post_publication_source_and_method_check",
+      "article_id": "2026-12-23-opinion-national-dividend-poll-619-ko",
+      "new_articles_from_revision": 0,
+      "original_sha256": "78776924fb1b3ca4d1b05b87d1ca91af10cb854893fbe58bd0c56ef42aece730",
+      "revised_sha256": "a37e6127c65c67b92b43c016e8f749ad9801b1b17dc95c8ceef2b5eeef71de87",
+      "notes": "무선 RDD, ARS 100%, 응답률 1.82%, 단순무작위 가정의 95% 신뢰수준 ±3.1%p를 명시하고 출처·공유 설명을 보완."
     }
   ],
   "manifest_policy": "Rebuilt from published HTML and content commit times before every checked push; revisions do not count as new articles.",
