@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-22T07:08:26+09:00",
+  "updated_at": "2026-12-23T03:24:05+09:00",
   "targets": {
-    "article_topics": 182,
-    "article_topics_published": 182,
-    "article_pages_published": 158
+    "article_topics": 184,
+    "article_topics_published": 184,
+    "article_pages_published": 160
   },
   "items": [
     {
@@ -2183,9 +2183,31 @@
       "published_at": "2026-12-22T07:08:26+09:00",
       "verified_at": "2026-12-22T07:08:26+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-22-satire-department-of-simultaneous-midnight.html"
+    },
+    {
+      "id": "2026-12-23-deep-dive-japan-emperor-birthday-calendar",
+      "date": "2026-12-23",
+      "url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-23-deep-dive-japan-emperor-birthday-calendar.html",
+      "section": "심층 기획",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-23T03:24:05+09:00",
+      "edition": "daily"
+    },
+    {
+      "id": "2026-12-23-history-federal-reserve-act-eight-to-twelve",
+      "date": "2026-12-23",
+      "url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-23-history-federal-reserve-act-eight-to-twelve.html",
+      "section": "역사·기록",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-23T03:24:05+09:00",
+      "edition": "daily"
     }
   ],
-  "last_content_modified_at": "2026-12-22T07:07:03+09:00",
+  "last_content_modified_at": "2026-12-23T03:24:05+09:00",
   "cartoon": {
     "date": "2026-12-22",
     "title": "번호표는 5번, 첫 손님은 6번",
@@ -2200,8 +2222,8 @@
   },
   "manifest_policy": "Rebuilt from published HTML and content commit times before every checked push; revisions do not count as new articles.",
   "indexed_totals": {
-    "article_topics": 182,
-    "article_pages": 158,
+    "article_topics": 184,
+    "article_pages": 160,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
   "revision_history": [
@@ -2213,11 +2235,11 @@
     }
   ],
   "daily_reader_coverage": {
-    "date": "2026-12-22",
-    "regular": 7,
+    "date": "2026-12-23",
+    "regular": 2,
     "extra": 0,
     "briefing": 0,
-    "after_cutoff_extra": 2
+    "after_cutoff_extra": 0
   },
   "late_reviewed_archive_coverage": {
     "edition_date": "2026-12-13",
