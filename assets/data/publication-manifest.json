@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-23",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-23T15:12:29+09:00",
+  "updated_at": "2026-12-23T15:55:28+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 12,
-    "article_pages_published": 12,
+    "article_topics_published": 15,
+    "article_pages_published": 15,
     "languages": [
       "ko"
     ],
@@ -8811,6 +8811,60 @@
       "published_at": "2026-12-23T15:12:28+09:00",
       "verified_at": "2026-12-23T15:12:28+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-23-ztech-ai-chip-design-contracts-ko.html"
+    },
+    {
+      "id": "2026-12-23-culture-folk-museum-faces-36-countries-ko",
+      "date": "2026-12-23",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-23-culture-folk-museum-faces-36-countries-ko.html",
+      "section": "도파민성애자",
+      "language": "ko",
+      "channel": "web",
+      "edition": "extra",
+      "publish_bucket": "after_cutoff_extra",
+      "status": "publish_in_progress",
+      "modified_at": "2026-12-23T15:55:28+09:00",
+      "body_nonspace_characters": 2271,
+      "first_observed_at": "2026-12-23T15:50:53+09:00",
+      "first_observed_sha256": "d8dfe4329f60cd2f0c5afbee4400681e87bfb1ea720ff8189a3a672d8380830f",
+      "first_observed_commit": "e904f9d587ba77b82d568ed056a17a1e47a42be5",
+      "published_sha256": "68eb152f89e781b2980c99546b36eacdf61b1e0a5c107c65832a3639096dbf78",
+      "publication_route_note": "최초 공개본 확인 뒤 정정·보강. 기존 12편과 분리한 12/23 오후 추가 집계."
+    },
+    {
+      "id": "2026-12-23-books-money-trend-2027-55-flows-ko",
+      "date": "2026-12-23",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-23-books-money-trend-2027-55-flows-ko.html",
+      "section": "Today's Bookz (책소개)",
+      "language": "ko",
+      "channel": "web",
+      "edition": "extra",
+      "publish_bucket": "after_cutoff_extra",
+      "status": "publish_in_progress",
+      "modified_at": "2026-12-23T15:55:28+09:00",
+      "body_nonspace_characters": 2128,
+      "first_observed_at": "2026-12-23T15:50:53+09:00",
+      "first_observed_sha256": "268e1eda282c0e3e89309653ea7f8297bd9f8889fa344cd25b85bd6703323491",
+      "first_observed_commit": "e904f9d587ba77b82d568ed056a17a1e47a42be5",
+      "published_sha256": "51b6973832ab0858a026491adc0169e46e77dba8e32ccf154b58f25f85afe06d",
+      "publication_route_note": "최초 공개본 확인 뒤 정정·보강. 기존 12편과 분리한 12/23 오후 추가 집계."
+    },
+    {
+      "id": "2026-12-23-history-transistor-dec23-1947-ko",
+      "date": "2026-12-23",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-23-history-transistor-dec23-1947-ko.html",
+      "section": "역사로 오늘을 읽다",
+      "language": "ko",
+      "channel": "web",
+      "edition": "extra",
+      "publish_bucket": "after_cutoff_extra",
+      "status": "publish_in_progress",
+      "modified_at": "2026-12-23T15:55:28+09:00",
+      "body_nonspace_characters": 2193,
+      "first_observed_at": "2026-12-23T15:50:53+09:00",
+      "first_observed_sha256": "7fb9017ad3a4ed86e489b6e643749fac962e9e42fa0acc1d6096dbf837aafc89",
+      "first_observed_commit": "e904f9d587ba77b82d568ed056a17a1e47a42be5",
+      "published_sha256": "0e19151b80d4767f07da2390a7728cce396624dccdfbcf3c7852c0d76156f366",
+      "publication_route_note": "최초 공개본 확인 뒤 정정·보강. 기존 12편과 분리한 12/23 오후 추가 집계."
     }
   ],
   "release_state": "published_verified",
@@ -8822,11 +8876,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 710,
-    "article_pages": 711,
+    "article_topics": 713,
+    "article_pages": 714,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-23T15:09:44+09:00",
+  "last_content_modified_at": "2026-12-23T15:55:28+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
@@ -8980,6 +9034,6 @@
     "regular": 7,
     "extra": 0,
     "briefing": 1,
-    "after_cutoff_extra": 4
+    "after_cutoff_extra": 7
   }
 }
