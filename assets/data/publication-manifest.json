@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-23",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-23T13:06:39+09:00",
+  "updated_at": "2026-12-23T15:09:44+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 10,
-    "article_pages_published": 10,
+    "article_topics_published": 12,
+    "article_pages_published": 12,
     "languages": [
       "ko"
     ],
@@ -8769,6 +8769,42 @@
       "published_at": "2026-12-23T13:06:38+09:00",
       "verified_at": "2026-12-23T13:06:38+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-23-society-gov24-ai-secretary-ten-documents-five-lookups-ko.html"
+    },
+    {
+      "id": "2026-12-23-health-flu-486-elderly-ko",
+      "date": "2026-12-23",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-23-health-flu-486-elderly-ko.html",
+      "section": "나 오래 살래!",
+      "language": "ko",
+      "channel": "web",
+      "edition": "extra",
+      "publish_bucket": "after_cutoff_extra",
+      "status": "publish_in_progress",
+      "modified_at": "2026-12-23T15:09:44+09:00",
+      "body_nonspace_characters": 2007,
+      "first_observed_at": "2026-12-23T15:05:55+09:00",
+      "first_observed_sha256": "c0799c6e073f79d27ea0b5fa4c83712639c2ab9a93d4cd02e1d7011afcce8c98",
+      "first_observed_commit": "55272332aa09b9896bafb835c112d22741dffb57",
+      "published_sha256": "b72e074f54bae1a8256937de2939e7fb8065256c43d32119d13b05b5d2a20977",
+      "publication_route_note": "최초 공개본 비로그인 관찰 후 편집 정정·검증. 12/23 기존 일간 10편 별도, 오후 추가 집계."
+    },
+    {
+      "id": "2026-12-23-ztech-ai-chip-design-contracts-ko",
+      "date": "2026-12-23",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-23-ztech-ai-chip-design-contracts-ko.html",
+      "section": "마이다스의 Z-Tech",
+      "language": "ko",
+      "channel": "web",
+      "edition": "extra",
+      "publish_bucket": "after_cutoff_extra",
+      "status": "publish_in_progress",
+      "modified_at": "2026-12-23T15:09:44+09:00",
+      "body_nonspace_characters": 2070,
+      "first_observed_at": "2026-12-23T15:05:55+09:00",
+      "first_observed_sha256": "a57f77e4b5bd26d87a312e512bad201f679aa19f125ee0a967eb05a6ca635135",
+      "first_observed_commit": "55272332aa09b9896bafb835c112d22741dffb57",
+      "published_sha256": "9f777cda963d3e1a1f707bc2f7508ccad44c5a9a868f25f30b60f6f2f2e2c9b7",
+      "publication_route_note": "최초 공개본 비로그인 관찰 후 편집 정정·검증. 12/23 기존 일간 10편 별도, 오후 추가 집계."
     }
   ],
   "release_state": "published_verified",
@@ -8780,11 +8816,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 708,
-    "article_pages": 709,
+    "article_topics": 710,
+    "article_pages": 711,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-23T13:03:55+09:00",
+  "last_content_modified_at": "2026-12-23T15:09:44+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
@@ -8938,6 +8974,6 @@
     "regular": 7,
     "extra": 0,
     "briefing": 1,
-    "after_cutoff_extra": 2
+    "after_cutoff_extra": 4
   }
 }
