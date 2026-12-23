@@ -2,16 +2,16 @@
   "schema_version": "1.0",
   "date": "2026-12-23",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-23T08:05:31+09:00",
+  "updated_at": "2026-12-23T09:43:23+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 5,
-    "article_pages_published": 5,
+    "article_topics_published": 8,
+    "article_pages_published": 8,
     "languages": [
       "ko"
     ],
-    "article_topics_prepared": 5,
-    "article_pages_prepared": 5
+    "article_topics_prepared": 8,
+    "article_pages_prepared": 8
   },
   "items": [
     {
@@ -8664,6 +8664,63 @@
       "first_observed_sha256": "78776924fb1b3ca4d1b05b87d1ca91af10cb854893fbe58bd0c56ef42aece730",
       "published_sha256": "a37e6127c65c67b92b43c016e8f749ad9801b1b17dc95c8ceef2b5eeef71de87",
       "correction_verified_at": "2026-12-23T08:01:02+09:00"
+    },
+    {
+      "id": "2026-12-23-trend-card-sales-capital-gap-34-ko",
+      "date": "2026-12-23",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-23-trend-card-sales-capital-gap-34-ko.html",
+      "section": "트렌드人체크카드",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "modified_at": "2026-12-23T09:41:25+09:00",
+      "edition": "daily",
+      "published_at": "2026-12-23T09:36:53+09:00",
+      "verified_at": "2026-12-23T09:36:53+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-23-trend-card-sales-capital-gap-34-ko.html",
+      "publication_commit": "5d8d8f8e23e9e1538dee40b51c9479dc4dfdad6b",
+      "publication_route_note": "정상 인계 전 공개되어 비로그인 확인 후 사후 기록.",
+      "first_observed_sha256": "5b7e9895b232ed924316f3e468698b75f480677069692b6ebf3920dd63ecbef2",
+      "published_sha256": "4ec9d9a367cec1a88db153e8ddda97309666de1bf87101192fa7964b5d271632",
+      "correction_verified_at": "2026-12-23T09:43:07+09:00"
+    },
+    {
+      "id": "2026-12-23-politics-workout-law-1444-clock-ko",
+      "date": "2026-12-23",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-23-politics-workout-law-1444-clock-ko.html",
+      "section": "여의도 한 입, 외교 한 접시",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "modified_at": "2026-12-23T09:41:25+09:00",
+      "edition": "daily",
+      "published_at": "2026-12-23T09:36:53+09:00",
+      "verified_at": "2026-12-23T09:36:53+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-23-politics-workout-law-1444-clock-ko.html",
+      "publication_commit": "5d8d8f8e23e9e1538dee40b51c9479dc4dfdad6b",
+      "publication_route_note": "정상 인계 전 공개되어 비로그인 확인 후 사후 기록.",
+      "first_observed_sha256": "46e5e1c3625a5f38282f049d61dc2e32b122f336dc0b492889455536bd66d66d",
+      "published_sha256": "50734965fb9673d4330acd2a80b33dc8186e5ccec617763a5ee08d9750c3df7f",
+      "correction_verified_at": "2026-12-23T09:43:06+09:00"
+    },
+    {
+      "id": "2026-12-23-global-export-trillion-latin-america-ko",
+      "date": "2026-12-23",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-23-global-export-trillion-latin-america-ko.html",
+      "section": "돈 벌러 세계속으로",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "modified_at": "2026-12-23T09:41:25+09:00",
+      "edition": "daily",
+      "published_at": "2026-12-23T09:36:53+09:00",
+      "verified_at": "2026-12-23T09:36:53+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-23-global-export-trillion-latin-america-ko.html",
+      "publication_commit": "5d8d8f8e23e9e1538dee40b51c9479dc4dfdad6b",
+      "publication_route_note": "정상 인계 전 공개되어 비로그인 확인 후 사후 기록.",
+      "first_observed_sha256": "7420d43d2e72bed5b5e7ecb17f0267c08db05fff27278041aaf2db2cbb4d8259",
+      "published_sha256": "2bfacd434c65ca75bfd0835720cee4e121c4e2e235c5bf41b297c0f43ba363c1",
+      "correction_verified_at": "2026-12-23T09:43:07+09:00"
     }
   ],
   "release_state": "published_verified",
@@ -8675,11 +8732,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 703,
-    "article_pages": 704,
+    "article_topics": 706,
+    "article_pages": 707,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-23T08:03:06+09:00",
+  "last_content_modified_at": "2026-12-23T09:41:25+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
@@ -8769,7 +8826,7 @@
   "article_pages_published": 7,
   "daily_reader_coverage": {
     "date": "2026-12-23",
-    "regular": 4,
+    "regular": 7,
     "extra": 0,
     "briefing": 1,
     "after_cutoff_extra": 0
