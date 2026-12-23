@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-23",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-23T20:14:21+09:00",
+  "updated_at": "2026-12-23T20:16:44+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 22,
@@ -8968,11 +8968,14 @@
       "channel": "web",
       "edition": "extra",
       "publish_bucket": "after_cutoff_extra",
-      "status": "publish_in_progress",
+      "status": "published_verified",
       "modified_at": "2026-12-23T20:14:21+09:00",
       "body_nonspace_characters": 2184,
       "published_sha256": "ff573defb3ea652d8e5b550c13be6e9f46327f7ca387d490c1826feb90bebc5a",
-      "publication_route_note": "12/23 마감 후 추가."
+      "publication_route_note": "12/23 마감 후 추가.",
+      "published_at": "2026-12-23T20:16:43+09:00",
+      "verified_at": "2026-12-23T20:16:43+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-23-economy-fed-bok-boj-rate-transmission-ko.html"
     },
     {
       "id": "2026-12-23-global-cuba-fuel-electricity-water-ko",
@@ -8983,11 +8986,14 @@
       "channel": "web",
       "edition": "extra",
       "publish_bucket": "after_cutoff_extra",
-      "status": "publish_in_progress",
+      "status": "published_verified",
       "modified_at": "2026-12-23T20:14:21+09:00",
       "body_nonspace_characters": 2131,
       "published_sha256": "43365b0559070cd0f4f99f1c55951848836a2a5a2b2bf915063ee133e163f5d9",
-      "publication_route_note": "12/23 마감 후 추가."
+      "publication_route_note": "12/23 마감 후 추가.",
+      "published_at": "2026-12-23T20:16:43+09:00",
+      "verified_at": "2026-12-23T20:16:43+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-23-global-cuba-fuel-electricity-water-ko.html"
     },
     {
       "id": "2026-12-23-housing-completed-unsold-inventory-pf-ko",
@@ -8998,11 +9004,14 @@
       "channel": "web",
       "edition": "extra",
       "publish_bucket": "after_cutoff_extra",
-      "status": "publish_in_progress",
+      "status": "published_verified",
       "modified_at": "2026-12-23T20:14:21+09:00",
       "body_nonspace_characters": 2120,
       "published_sha256": "4354961b2ed795889755553bb88071c90aa33cf675be4a8ab4985f31275b41db",
-      "publication_route_note": "12/23 마감 후 추가."
+      "publication_route_note": "12/23 마감 후 추가.",
+      "published_at": "2026-12-23T20:16:43+09:00",
+      "verified_at": "2026-12-23T20:16:43+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-23-housing-completed-unsold-inventory-pf-ko.html"
     }
   ],
   "release_state": "published_verified",
