@@ -10,9 +10,10 @@ const L={ko:['이전 기사','다음 기사','일시정지','자동 순환 시�
 let i=0,paused=matchMedia('(prefers-reduced-motion:reduce)').matches,hover=false;
 const items=()=>[...col.querySelectorAll('a.mab-item')].map(a=>({href:a.getAttribute('href'),cat:(a.querySelector('small')||{}).textContent||'',title:[...a.childNodes].filter(n=>n.nodeType===3).map(n=>n.textContent).join(''),sum:(a.querySelector('em')||{}).textContent||''}));
 function labels(){const l=L[document.documentElement.dataset.lang||'ko']||L.en;prev.setAttribute('aria-label',l[0]);next.setAttribute('aria-label',l[1]);pb.textContent=paused?'\u25B6':'\u275A\u275A';pb.setAttribute('aria-label',paused?l[3]:l[2]);pb.title=paused?l[3]:l[2]}
-function show(){const it=items();if(!it.length)return;i=((i%it.length)+it.length)%it.length;const x=it[i];link.setAttribute('href',x.href);cat.textContent=x.cat;ttl.textContent=x.title;sum.textContent=x.sum?'\u2014 '+x.sum:'';cnt.textContent=String(i+1).padStart(2,'0')+' / '+String(it.length).padStart(2,'0');link.style.animation='none';void link.offsetWidth;link.style.animation=''}
+function show(){const it=items();if(!it.length){link.removeAttribute('href');cat.textContent='';ttl.textContent=board.dataset.editionNotice||'';sum.textContent='';cnt.textContent='00 / 00';prev.disabled=next.disabled=pb.disabled=true;return}prev.disabled=next.disabled=pb.disabled=false;i=((i%it.length)+it.length)%it.length;const x=it[i];link.setAttribute('href',x.href);cat.textContent=x.cat;ttl.textContent=x.title;sum.textContent=x.sum?'\u2014 '+x.sum:'';cnt.textContent=String(i+1).padStart(2,'0')+' / '+String(it.length).padStart(2,'0');link.style.animation='none';void link.offsetWidth;link.style.animation=''}
 prev.onclick=()=>{i--;show()};next.onclick=()=>{i++;show()};pb.onclick=()=>{paused=!paused;labels()};
 tk.addEventListener('mouseenter',()=>hover=true);tk.addEventListener('mouseleave',()=>hover=false);tk.addEventListener('focusin',()=>hover=true);tk.addEventListener('focusout',()=>hover=false);
 setInterval(()=>{if(!paused&&!hover&&!document.hidden){i++;show()}},5000);
 new MutationObserver(()=>{labels();setTimeout(show,150)}).observe(document.documentElement,{attributes:true,attributeFilter:['data-lang']});
+board.addEventListener('dailyshot-board-ready',()=>{i=0;show()});
 labels();show()})();
