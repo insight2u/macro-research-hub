@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-23",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-23T18:42:21+09:00",
+  "updated_at": "2026-12-23T18:44:10+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 19,
@@ -8884,14 +8884,17 @@
       "channel": "web",
       "edition": "extra",
       "publish_bucket": "after_cutoff_extra",
-      "status": "publish_in_progress",
+      "status": "published_verified",
       "modified_at": "2026-12-23T18:42:21+09:00",
       "body_nonspace_characters": 2070,
       "first_observed_at": "2026-12-23T18:37:06+09:00",
       "first_observed_sha256": "49cc934cf48b5e137e394e23a576be4d77290f3ffb5952fe449fb37f50bc1d24",
       "first_observed_commit": "a3bbf327e579987f046bf884795a6a4930269e80",
       "published_sha256": "1635fe1a2bc167870d50d0b741bad5187a79666284a78aaa52d47963dec632f5",
-      "publication_route_note": "최초 공개본 확인 뒤 정정·보강. 기존 15편과 분리한 12/23 오후 추가 집계."
+      "publication_route_note": "최초 공개본 확인 뒤 정정·보강. 기존 15편과 분리한 12/23 오후 추가 집계.",
+      "published_at": "2026-12-23T18:44:09+09:00",
+      "verified_at": "2026-12-23T18:44:09+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-23-housing-universal-rental-218000-ko.html"
     },
     {
       "id": "2026-12-23-sports-kbo-fa-998-kim-juwon-310-ko",
@@ -8902,14 +8905,17 @@
       "channel": "web",
       "edition": "extra",
       "publish_bucket": "after_cutoff_extra",
-      "status": "publish_in_progress",
+      "status": "published_verified",
       "modified_at": "2026-12-23T18:42:21+09:00",
       "body_nonspace_characters": 2151,
       "first_observed_at": "2026-12-23T18:37:06+09:00",
       "first_observed_sha256": "a9c07bba7c9ddedaea72269ff4509f21624eb067d8e03fa84d97cb5936eaf5f9",
       "first_observed_commit": "a3bbf327e579987f046bf884795a6a4930269e80",
       "published_sha256": "eb3ee7eed5d84a89444fa91b21c0e2bf677cf236ae59e89325235c98a1ded15c",
-      "publication_route_note": "최초 공개본 확인 뒤 정정·보강. 기존 15편과 분리한 12/23 오후 추가 집계."
+      "publication_route_note": "최초 공개본 확인 뒤 정정·보강. 기존 15편과 분리한 12/23 오후 추가 집계.",
+      "published_at": "2026-12-23T18:44:09+09:00",
+      "verified_at": "2026-12-23T18:44:09+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-23-sports-kbo-fa-998-kim-juwon-310-ko.html"
     },
     {
       "id": "2026-12-23-sunday-journal-christmas-home-party-431-ko",
@@ -8920,14 +8926,17 @@
       "channel": "web",
       "edition": "extra",
       "publish_bucket": "after_cutoff_extra",
-      "status": "publish_in_progress",
+      "status": "published_verified",
       "modified_at": "2026-12-23T18:42:21+09:00",
       "body_nonspace_characters": 2056,
       "first_observed_at": "2026-12-23T18:37:06+09:00",
       "first_observed_sha256": "53c6720100e1531709550d19a935e027335edbd0507d7d087293d0a4761842c2",
       "first_observed_commit": "a3bbf327e579987f046bf884795a6a4930269e80",
       "published_sha256": "b001b3f5c15c0a235a6aa14862767684a0d8d9a71e7c778281bc00f3f114bdbc",
-      "publication_route_note": "최초 공개본 확인 뒤 정정·보강. 기존 15편과 분리한 12/23 오후 추가 집계."
+      "publication_route_note": "최초 공개본 확인 뒤 정정·보강. 기존 15편과 분리한 12/23 오후 추가 집계.",
+      "published_at": "2026-12-23T18:44:09+09:00",
+      "verified_at": "2026-12-23T18:44:09+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-23-sunday-journal-christmas-home-party-431-ko.html"
     },
     {
       "id": "2026-12-23-superrobot-tekkadan-set-reissue-7700-ko",
@@ -8938,14 +8947,17 @@
       "channel": "web",
       "edition": "extra",
       "publish_bucket": "after_cutoff_extra",
-      "status": "publish_in_progress",
+      "status": "published_verified",
       "modified_at": "2026-12-23T18:42:21+09:00",
       "body_nonspace_characters": 2004,
       "first_observed_at": "2026-12-23T18:37:06+09:00",
       "first_observed_sha256": "7b465f8ca746321b1f81963fd7815faf013480f5686bfb351a3c8e505a140759",
       "first_observed_commit": "a3bbf327e579987f046bf884795a6a4930269e80",
       "published_sha256": "379ed9763346e103c929ea1cfcf8f5af74119cda99ddc52ec7198c69c9a88682",
-      "publication_route_note": "최초 공개본 확인 뒤 정정·보강. 기존 15편과 분리한 12/23 오후 추가 집계."
+      "publication_route_note": "최초 공개본 확인 뒤 정정·보강. 기존 15편과 분리한 12/23 오후 추가 집계.",
+      "published_at": "2026-12-23T18:44:09+09:00",
+      "verified_at": "2026-12-23T18:44:09+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-23-superrobot-tekkadan-set-reissue-7700-ko.html"
     }
   ],
   "release_state": "published_verified",
