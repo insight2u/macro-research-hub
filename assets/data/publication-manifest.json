@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-23",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-23T20:16:44+09:00",
+  "updated_at": "2026-12-23T21:24:17+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 22,
@@ -8700,7 +8700,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published_verified",
-      "modified_at": "2026-12-23T10:55:07+09:00",
+      "modified_at": "2026-12-23T21:24:17+09:00",
       "edition": "daily",
       "published_at": "2026-12-23T09:36:53+09:00",
       "verified_at": "2026-12-23T09:36:53+09:00",
@@ -8708,9 +8708,9 @@
       "publication_commit": "5d8d8f8e23e9e1538dee40b51c9479dc4dfdad6b",
       "publication_route_note": "정상 인계 전 공개되어 비로그인 확인 후 사후 기록.",
       "first_observed_sha256": "46e5e1c3625a5f38282f049d61dc2e32b122f336dc0b492889455536bd66d66d",
-      "published_sha256": "c5c024473c04fb6c39187029a0c5c2308f65efd2686293bab2ff78ea8dceb8c2",
-      "correction_verified_at": "2026-12-23T10:57:22+09:00",
-      "correction_commit": "c0b9978fa7a956e4f288cfdc9917e36ce5bbecb0",
+      "published_sha256": "a8ef2ce2dd327a47d9bd39d37d97535c5de7f11fe8c8558f4681048040466841",
+      "correction_verified_at": "2026-12-23T21:24:17+09:00",
+      "correction_commit": "0050ebe8d36d3b1f996696503611a2c8701e66ef",
       "body_nonspace_characters": 2207
     },
     {
@@ -9027,7 +9027,7 @@
     "article_pages": 721,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-23T20:14:21+09:00",
+  "last_content_modified_at": "2026-12-23T21:24:17+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
