@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-23",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-23T13:03:55+09:00",
+  "updated_at": "2026-12-23T13:06:39+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 10,
@@ -8743,11 +8743,14 @@
       "channel": "web",
       "edition": "extra",
       "publish_bucket": "after_cutoff_extra",
-      "status": "publish_in_progress",
+      "status": "published_verified",
       "modified_at": "2026-12-23T13:03:55+09:00",
       "body_nonspace_characters": 2130,
       "published_sha256": "e4c0747302a879e841f3c483e90e3cb8a2db61aaf3ae36601dfe17c2b48647f4",
-      "publication_route_note": "편집부 직접 작성 오후 발행. 오전 마감 실적으로 소급하지 않음."
+      "publication_route_note": "편집부 직접 작성 오후 발행. 오전 마감 실적으로 소급하지 않음.",
+      "published_at": "2026-12-23T13:06:38+09:00",
+      "verified_at": "2026-12-23T13:06:38+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-23-entertainment-kbs-two-concerts-same-choral-different-opening-ko.html"
     },
     {
       "id": "2026-12-23-society-gov24-ai-secretary-ten-documents-five-lookups-ko",
@@ -8758,11 +8761,14 @@
       "channel": "web",
       "edition": "extra",
       "publish_bucket": "after_cutoff_extra",
-      "status": "publish_in_progress",
+      "status": "published_verified",
       "modified_at": "2026-12-23T13:03:55+09:00",
       "body_nonspace_characters": 2105,
       "published_sha256": "8c008f849d0a95efbba5d3e42d1451f0651332db558b946c010859c4a2f3518d",
-      "publication_route_note": "편집부 직접 작성 오후 발행. 오전 마감 실적으로 소급하지 않음."
+      "publication_route_note": "편집부 직접 작성 오후 발행. 오전 마감 실적으로 소급하지 않음.",
+      "published_at": "2026-12-23T13:06:38+09:00",
+      "verified_at": "2026-12-23T13:06:38+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-23-society-gov24-ai-secretary-ten-documents-five-lookups-ko.html"
     }
   ],
   "release_state": "published_verified",
