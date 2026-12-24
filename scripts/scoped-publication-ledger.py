@@ -152,6 +152,68 @@ if 'journal_regular_batch' in scope:
  assert after['last_content_modified_at']==(max(times) if stage else before['last_content_modified_at']) and after['updated_at']==max(times)
  print('PASS Journal Monday regular batch',p['phase'],n,'exact articles; unrelated and DailyShot ledger rows preserved')
  sys.exit(0)
+if 'dec25_verified_correction' in scope:
+    from hashlib import sha256
+    from datetime import timedelta
+    assert set(scope)=={'base','dec25_verified_correction'}
+    q=scope['dec25_verified_correction']
+    assert set(q)=={'modified_at','articles'}
+    day='2026-12-25'
+    publisher='https://insight2u.github.io/macro-research-hub/'
+    ds='assets/data/publication-manifest.json'
+    jm='journal-monday/assets/data/publication-manifest.json'
+    catalog='assets/data/section-catalog.json'
+    expected={
+        '2026-12-25-chaebol-tmap-goldman-6000-ko.html':(ds,'재벌집의 도박판'),
+        '2026-12-25-opinion-public-institutions-relocation-174-ko.html':(ds,'네 생각·내 생각·우리 생각'),
+        '2026-12-25-factory-sme-ai-adoption-1-percent-ko.html':(ds,'공장장 보고'),
+        'journal-monday/2026-12-25-sk-chey-family-governance-9440.html':(jm,'재벌 가계도·지배구조'),
+    }
+    assert set(q['articles'])==set(expected)
+    def stamp(value):
+        t=datetime.fromisoformat(value)
+        assert t.utcoffset()==timedelta(hours=9) and t.date().isoformat()==day
+        return t
+    modified=stamp(q['modified_at'])
+    original=lambda p:subprocess.check_output(['git','show',rev+':'+p])
+    additions={ds:[],jm:[]}; titles={}
+    for path,(ledger,section) in expected.items():
+        a=q['articles'][path]
+        assert set(a)=={'before_sha256','corrected_sha256','first_reader_at'}
+        t=stamp(a['first_reader_at'])
+        assert datetime.fromisoformat(day+'T07:01:15+09:00')<=t<=modified
+        raw=Path(path).read_bytes(); before=original(path)
+        assert sha256(before).hexdigest()==a['before_sha256'] and sha256(raw).hexdigest()==a['corrected_sha256'] and before!=raw
+        url=publisher+path
+        pre=BeautifulSoup(before,'html.parser'); post=BeautifulSoup(raw,'html.parser')
+        assert pre.select_one('link[rel="canonical"]')['href']==url==post.select_one('link[rel="canonical"]')['href']
+        assert post.h1 and post.select_one('meta[property="og:title"]')['content']==post.h1.get_text(strip=True)
+        titles[Path(path).name]=post.h1.get_text(strip=True)
+        additions[ledger].append(dict(id=Path(path).stem,date=day,url=url,section=section,channel='web',language='ko',status='published_verified',modified_at=q['modified_at'],edition='daily',published_at=a['first_reader_at'],verified_at=a['first_reader_at'],evidence_url=url))
+    for f,rows in additions.items():
+        old=json.loads(original(f)); new=json.loads(Path(f).read_bytes())
+        keys={x['url'] for x in rows}; assert not keys&{r['url'] for r in old['items']}
+        assert [r for r in new['items'] if r['url'] not in keys]==old['items']
+        assert sorted((r for r in new['items'] if r['url'] in keys),key=lambda r:r['url'])==sorted(rows,key=lambda r:r['url'])
+        base_totals=old['indexed_totals']
+        assert new['indexed_totals']=={k:v+len(rows) if k in {'article_topics','article_pages'} else v for k,v in base_totals.items()}
+        assert set(new)==set(old)
+        assert all(new[k]==v for k,v in old.items() if k not in {'items','indexed_totals','updated_at','last_content_modified_at'})
+        for k in ('updated_at','last_content_modified_at'):
+            if k in old:
+                assert new[k]==(q['modified_at'] if datetime.fromisoformat(old[k])<modified else old[k])
+    old=json.loads(original(catalog)); new=json.loads(Path(catalog).read_bytes())
+    root_articles={Path(path).name for path,(ledger,_) in expected.items() if ledger==ds}
+    assert set(new)==set(old) and all(new[k]==v for k,v in old.items() if k!='rows')
+    assert not root_articles&{r.get('filename') for r in old['rows']}
+    assert [r for r in new['rows'] if r.get('filename') not in root_articles]==old['rows']
+    c=[r for r in new['rows'] if r.get('filename') in root_articles]
+    assert len(c)==3 and {r['filename'] for r in c}==root_articles
+    for r in c:
+        f=r['filename']; assert r['title']==titles[f] and r['date'].replace('.','-')==day
+        assert (r.get('publication_urls') or r.get('urls') or {}).get('ko') in {f,'./'+f,publisher+f}
+    print('PASS Dec 25 verified correction: 3 DailyShot + 1 Journal Monday rows only; exact page hashes and canonicals, 3 catalog rows, prior issue counters and every unrelated row preserved')
+    sys.exit(0)
 if not 1<=len(scope['manifests'])<=2 or set(scope['manifests'])-base_paths:raise SystemExit('invalid ledger scope')
 for f,plan in scope['manifests'].items():
  before=json.loads(subprocess.check_output(['git','show',rev+':'+f])); after=json.loads(Path(f).read_text()); url=plan['url']; a=[x for x in before['items'] if x['url']==url];b=[x for x in after['items'] if x['url']==url];

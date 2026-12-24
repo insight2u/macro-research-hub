@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-24",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-24T16:08:12+09:00",
+  "updated_at": "2026-12-25T07:28:33+09:00",
   "targets": {
     "article_topics": 201,
     "article_topics_published": 201,
@@ -2470,9 +2470,23 @@
       "verified_at": "2026-12-24T16:08:12+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-24-marriage-cost-38113-house-845.html",
       "publish_bucket": "after_cutoff_extra"
+    },
+    {
+      "id": "2026-12-25-sk-chey-family-governance-9440",
+      "date": "2026-12-25",
+      "url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-25-sk-chey-family-governance-9440.html",
+      "section": "재벌 가계도·지배구조",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "modified_at": "2026-12-25T07:28:33+09:00",
+      "edition": "daily",
+      "published_at": "2026-12-25T07:04:32+09:00",
+      "verified_at": "2026-12-25T07:04:32+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-25-sk-chey-family-governance-9440.html"
     }
   ],
-  "last_content_modified_at": "2026-12-24T11:22:34+09:00",
+  "last_content_modified_at": "2026-12-25T07:28:33+09:00",
   "cartoon": {
     "date": "2026-12-22",
     "title": "번호표는 5번, 첫 손님은 6번",
@@ -2487,8 +2501,8 @@
   },
   "manifest_policy": "Rebuilt from published HTML and content commit times before every checked push; revisions do not count as new articles.",
   "indexed_totals": {
-    "article_topics": 201,
-    "article_pages": 177,
+    "article_topics": 202,
+    "article_pages": 178,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
   "revision_history": [
