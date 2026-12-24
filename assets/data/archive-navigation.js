@@ -32,7 +32,30 @@ window.magazineArchiveText=r=>{const md=((window.BODY_I18N||{})[r.id]||{})[lang(
 window.magazineArchiveCount=(total,n,search)=>{
  const l=lang();return ({ko:`${total}개 기사 중 ${n}개${search?' 검색 결과':''}`,en:`${n} of ${total} articles${search?' match':''}`,ja:`全${total}件中${n}件${search?'が一致':''}`,zh:`共${total}篇，${n}篇${search?'匹配':''}`,es:`${n} de ${total} artículos${search?' coinciden':''}`,ru:`${n} из ${total} статей${search?' найдено':''}`,ar:`${n} من ${total} مقالًا${search?' مطابقًا':''}`,sw:`Makala ${n} kati ya ${total}${search?' zinalingana':''}`,fr:`${n} articles sur ${total}${search?' correspondent':''}`,de:`${n} von ${total} Artikeln${search?' gefunden':''}`,it:`${n} articoli su ${total}${search?' corrispondono':''}`})[l]||`${n} / ${total}`;
 };
+let verifiedIssue;
+const verifiedBoard=document.getElementById('macro-article-board');
+verifiedBoard?.addEventListener('dailyshot-verified-issue',event=>{verifiedIssue=event.detail;dailyEdition();});
+function verifiedDailyEdition(){
+ const grid=document.getElementById('nr-article-grid');if(!grid)return;
+ const {day,articles}=verifiedIssue, date=day.replaceAll('-','.');
+ const signature='ko:verified:'+day+':'+articles.map(r=>r.href).join(',');
+ if(grid.dataset.editionSignature===signature)return;
+ const heading=document.querySelector('#nr-recent h2'),stamp=document.querySelector('#nr-recent small');
+ if(heading)heading.textContent='오늘의 기사';
+ if(stamp){stamp.textContent=date;stamp.dataset.editionDate=day;}
+ const cards=articles.map(r=>{
+  const a=document.createElement('article');a.className='nr-card';a.dataset.articleId=r.id;
+  const k=document.createElement('b');k.textContent=r.section+' · '+date;
+  const h=document.createElement('h3'),title=document.createElement('a');title.href=r.href;title.textContent=r.title;h.append(title);
+  const p=document.createElement('p');p.textContent=r.summary;
+  const link=document.createElement('a');link.className='nr-read';link.href=r.href;link.textContent='전문 읽기 →';
+  a.append(k,h,p,link);return a;
+ });
+ if(!cards.length){const empty=document.createElement('p');empty.textContent='오늘 공개 확인된 기사가 없습니다.';cards.push(empty);}
+ grid.dataset.editionSignature=signature;grid.replaceChildren(...cards);
+}
 function dailyEdition(){
+ if(lang()==='ko'&&verifiedIssue){verifiedDailyEdition();return;}
  const l=lang(),all=typeof reports!=='undefined'?reports:[],eligible=all.filter(r=>/^report-\d{4}-\d{2}-\d{2}-/.test(r.id)&&(l==='ko'||((window.BODY_I18N||{})[r.id]||{})[l]||(r.publication_urls&&r.publication_urls[l])));
  const dates=[...new Set(eligible.map(r=>r.date))].sort().reverse();
  const date=dates.find(d=>eligible.filter(r=>r.date===d).length>=1);if(!date)return;

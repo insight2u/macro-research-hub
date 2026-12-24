@@ -31,7 +31,8 @@
   }
   function update(nodes, message = '') {
     cards.replaceChildren(...nodes);
-    board.dataset.editionNotice = message;
+    if (message) board.dataset.editionNotice = message;
+    else delete board.dataset.editionNotice;
     if (issue) issue.textContent = `${day.replaceAll('-', '.')} · ${nodes.length}편 · 한국어`;
     board.dispatchEvent(new Event('dailyshot-board-ready'));
   }
@@ -74,7 +75,14 @@
       a.append(desk, document.createTextNode(title), blurb);
       return a;
     }));
-    update(nodes, '오늘 공개 확인된 기사가 없습니다.');
+    update(nodes, nodes.length ? '' : '오늘 공개 확인된 기사가 없습니다.');
+    board.dispatchEvent(new CustomEvent('dailyshot-verified-issue', { detail: {
+      day,
+      articles: rows.flatMap(({ key, row }, i) => row.edition === 'briefing' ? [] : [{
+        id: row.id, href: key, section: row.section,
+        title: nodes[i].childNodes[1].textContent, summary: nodes[i].querySelector('em').textContent
+      }])
+    } }));
   }
   update([], '공개 장부 확인 중');
   render().catch(() => update([], '공개 장부를 불러오지 못했습니다.'));
