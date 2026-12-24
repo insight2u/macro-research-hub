@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-24",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-24T16:08:12+09:00",
+  "updated_at": "2026-12-24T17:33:16+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 23,
-    "article_pages_published": 23,
+    "article_topics_published": 24,
+    "article_pages_published": 24,
     "languages": [
       "ko"
     ],
@@ -9348,6 +9348,21 @@
       "published_at": "2026-12-24T16:08:12+09:00",
       "verified_at": "2026-12-24T16:08:12+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-24-ztech-similar-receiving-crypto-536-ko.html"
+    },
+    {
+      "id": "2026-12-24-global-us-market-christmas-eve-hours-ko",
+      "date": "2026-12-24",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-24-global-us-market-christmas-eve-hours-ko.html",
+      "section": "돈 벌러 세계속으로",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "modified_at": "2026-12-24T17:31:32+09:00",
+      "edition": "extra",
+      "publish_bucket": "after_cutoff_extra",
+      "published_at": "2026-12-24T17:33:16+09:00",
+      "verified_at": "2026-12-24T17:33:16+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-24-global-us-market-christmas-eve-hours-ko.html"
     }
   ],
   "release_state": "published_verified",
@@ -9359,11 +9374,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 742,
-    "article_pages": 743,
+    "article_topics": 743,
+    "article_pages": 744,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-24T11:20:39+09:00",
+  "last_content_modified_at": "2026-12-24T17:31:32+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
@@ -9517,6 +9532,6 @@
     "regular": 8,
     "extra": 0,
     "briefing": 1,
-    "after_cutoff_extra": 13
+    "after_cutoff_extra": 14
   }
 }
