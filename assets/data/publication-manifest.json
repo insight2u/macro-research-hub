@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-24",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-24T11:28:57+09:00",
+  "updated_at": "2026-12-24T12:24:04+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 9,
-    "article_pages_published": 9,
+    "article_topics_published": 10,
+    "article_pages_published": 10,
     "languages": [
       "ko"
     ],
@@ -9138,6 +9138,21 @@
       "published_at": "2026-12-24T11:15:05+09:00",
       "verified_at": "2026-12-24T11:15:05+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-24-opinion-cho-heedae-impeachment-forecast-635-ko.html"
+    },
+    {
+      "id": "2026-12-24-industry-agent-model-tool-benchmark-ko",
+      "date": "2026-12-24",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-24-industry-agent-model-tool-benchmark-ko.html",
+      "section": "공장장 보고",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "modified_at": "2026-12-24T12:24:04+09:00",
+      "edition": "extra",
+      "publish_bucket": "after_cutoff_extra",
+      "published_at": "2026-12-24T12:24:04+09:00",
+      "verified_at": "2026-12-24T12:24:04+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-24-industry-agent-model-tool-benchmark-ko.html"
     }
   ],
   "release_state": "published_verified",
