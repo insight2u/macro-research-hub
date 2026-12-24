@@ -152,11 +152,12 @@ if 'journal_regular_batch' in scope:
  assert after['last_content_modified_at']==(max(times) if stage else before['last_content_modified_at']) and after['updated_at']==max(times)
  print('PASS Journal Monday regular batch',p['phase'],n,'exact articles; unrelated and DailyShot ledger rows preserved')
  sys.exit(0)
-if 'dec25_verified_correction' in scope:
+if 'dec25_verified_correction' in scope or 'dec25_xjapan_verified_correction' in scope:
     from hashlib import sha256
     from datetime import timedelta
-    assert set(scope)=={'base','dec25_verified_correction'}
-    q=scope['dec25_verified_correction']
+    mode='dec25_xjapan_verified_correction' if 'dec25_xjapan_verified_correction' in scope else 'dec25_verified_correction'
+    assert set(scope)=={'base',mode}
+    q=scope[mode]
     assert set(q)=={'modified_at','articles'}
     day='2026-12-25'
     publisher='https://insight2u.github.io/macro-research-hub/'
@@ -169,6 +170,10 @@ if 'dec25_verified_correction' in scope:
         '2026-12-25-factory-sme-ai-adoption-1-percent-ko.html':(ds,'공장장 보고'),
         'journal-monday/2026-12-25-sk-chey-family-governance-9440.html':(jm,'재벌 가계도·지배구조'),
     }
+    if mode=='dec25_xjapan_verified_correction':
+        expected={'2026-12-25-life-x-japan-visual-kei-hide-yoshiki-ko.html':(ds,'라이프人정글')}
+        modified_paths=set(subprocess.check_output(['git','diff','--name-only',rev,'--'],text=True).splitlines())
+        assert modified_paths==set(expected)|{ds,catalog,'index.html','scripts/scoped-publication-ledger.py'},modified_paths
     assert set(q['articles'])==set(expected)
     def stamp(value):
         t=datetime.fromisoformat(value)
@@ -181,7 +186,8 @@ if 'dec25_verified_correction' in scope:
         a=q['articles'][path]
         assert set(a)=={'before_sha256','corrected_sha256','first_reader_at'}
         t=stamp(a['first_reader_at'])
-        assert datetime.fromisoformat(day+'T07:01:15+09:00')<=t<=modified
+        first_floor='T07:22:39' if mode=='dec25_xjapan_verified_correction' else 'T07:01:15'
+        assert datetime.fromisoformat(day+first_floor+'+09:00')<=t<=modified
         raw=Path(path).read_bytes(); before=original(path)
         assert sha256(before).hexdigest()==a['before_sha256'] and sha256(raw).hexdigest()==a['corrected_sha256'] and before!=raw
         url=publisher+path
@@ -191,6 +197,9 @@ if 'dec25_verified_correction' in scope:
         titles[Path(path).name]=post.h1.get_text(strip=True)
         additions[ledger].append(dict(id=Path(path).stem,date=day,url=url,section=section,channel='web',language='ko',status='published_verified',modified_at=q['modified_at'],edition='daily',published_at=a['first_reader_at'],verified_at=a['first_reader_at'],evidence_url=url))
     for f,rows in additions.items():
+        if not rows:
+            assert Path(f).read_bytes()==original(f)
+            continue
         old=json.loads(original(f)); new=json.loads(Path(f).read_bytes())
         keys={x['url'] for x in rows}; assert not keys&{r['url'] for r in old['items']}
         assert [r for r in new['items'] if r['url'] not in keys]==old['items']
@@ -208,11 +217,21 @@ if 'dec25_verified_correction' in scope:
     assert not root_articles&{r.get('filename') for r in old['rows']}
     assert [r for r in new['rows'] if r.get('filename') not in root_articles]==old['rows']
     c=[r for r in new['rows'] if r.get('filename') in root_articles]
-    assert len(c)==3 and {r['filename'] for r in c}==root_articles
+    assert len(c)==len(root_articles) and {r['filename'] for r in c}==root_articles
     for r in c:
         f=r['filename']; assert r['title']==titles[f] and r['date'].replace('.','-')==day
         assert (r.get('publication_urls') or r.get('urls') or {}).get('ko') in {f,'./'+f,publisher+f}
-    print('PASS Dec 25 verified correction: 3 DailyShot + 1 Journal Monday rows only; exact page hashes and canonicals, 3 catalog rows, prior issue counters and every unrelated row preserved')
+    if mode=='dec25_xjapan_verified_correction':
+        f=next(iter(expected)); old_home=original('index.html').decode(); new_home=Path('index.html').read_text()
+        home=BeautifulSoup(new_home,'html.parser'); card=home.find('a',class_='mab-item',href=f)
+        assert card and card.em and titles[f] in [str(v).strip() for v in card.find_all(string=True,recursive=False)]
+        details=BeautifulSoup(Path(f).read_bytes(),'html.parser').select_one('meta[name=description]')['content']
+        assert card.em.get_text(strip=True)==details
+        import re
+        rule=r'<a\b[^>]*href="'+re.escape(f)+r'"[^>]*>[^<]*(?:<small>[^<]*</small>)[^<]*<em>[^<]*</em></a>'
+        o,no=re.subn(rule,'<reviewed-card>',old_home); n,nn=re.subn(rule,'<reviewed-card>',new_home)
+        assert no==nn==1 and o==n
+    print(f'PASS Dec 25 scoped correction: {len(expected)} articles, {len(root_articles)} catalog rows; unrelated rows and prior issue counts preserved')
     sys.exit(0)
 if not 1<=len(scope['manifests'])<=2 or set(scope['manifests'])-base_paths:raise SystemExit('invalid ledger scope')
 for f,plan in scope['manifests'].items():
