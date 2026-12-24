@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-24",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-24T14:10:25+09:00",
+  "updated_at": "2026-12-24T16:08:12+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 21,
-    "article_pages_published": 21,
+    "article_topics_published": 23,
+    "article_pages_published": 23,
     "languages": [
       "ko"
     ],
@@ -8780,15 +8780,15 @@
       "edition": "extra",
       "publish_bucket": "after_cutoff_extra",
       "status": "published_verified",
-      "modified_at": "2026-12-23T15:09:44+09:00",
+      "modified_at": "2026-12-24T14:19:24+09:00",
       "body_nonspace_characters": 2007,
       "first_observed_at": "2026-12-23T15:05:55+09:00",
       "first_observed_sha256": "c0799c6e073f79d27ea0b5fa4c83712639c2ab9a93d4cd02e1d7011afcce8c98",
       "first_observed_commit": "55272332aa09b9896bafb835c112d22741dffb57",
-      "published_sha256": "b72e074f54bae1a8256937de2939e7fb8065256c43d32119d13b05b5d2a20977",
+      "published_sha256": "f3fbb54852fc430dcb09af1aa188d1f47483afffc4f421bb8c1fe7af7246dbe0",
       "publication_route_note": "최초 공개본 비로그인 관찰 후 편집 정정·검증. 12/23 기존 일간 10편 별도, 오후 추가 집계.",
       "published_at": "2026-12-23T15:12:28+09:00",
-      "verified_at": "2026-12-23T15:12:28+09:00",
+      "verified_at": "2026-12-24T16:08:12+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-23-health-flu-486-elderly-ko.html"
     },
     {
@@ -9318,6 +9318,36 @@
       "published_at": "2026-12-24T14:10:25+09:00",
       "verified_at": "2026-12-24T14:10:25+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-24-sunday-journal-winter-festival-separate-calendars-ko.html"
+    },
+    {
+      "id": "2026-12-24-life-yearend-homeparty-delivery-80-ko",
+      "date": "2026-12-24",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-24-life-yearend-homeparty-delivery-80-ko.html",
+      "section": "라이프人정글",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "modified_at": "2026-12-24T16:08:12+09:00",
+      "edition": "extra",
+      "publish_bucket": "after_cutoff_extra",
+      "published_at": "2026-12-24T16:08:12+09:00",
+      "verified_at": "2026-12-24T16:08:12+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-24-life-yearend-homeparty-delivery-80-ko.html"
+    },
+    {
+      "id": "2026-12-24-ztech-similar-receiving-crypto-536-ko",
+      "date": "2026-12-24",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-24-ztech-similar-receiving-crypto-536-ko.html",
+      "section": "마이다스의 Z-Tech",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "modified_at": "2026-12-24T16:08:12+09:00",
+      "edition": "extra",
+      "publish_bucket": "after_cutoff_extra",
+      "published_at": "2026-12-24T16:08:12+09:00",
+      "verified_at": "2026-12-24T16:08:12+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-24-ztech-similar-receiving-crypto-536-ko.html"
     }
   ],
   "release_state": "published_verified",
@@ -9329,8 +9359,8 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 740,
-    "article_pages": 741,
+    "article_topics": 742,
+    "article_pages": 743,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
   "last_content_modified_at": "2026-12-24T11:20:39+09:00",
@@ -9487,6 +9517,6 @@
     "regular": 8,
     "extra": 0,
     "briefing": 1,
-    "after_cutoff_extra": 11
+    "after_cutoff_extra": 13
   }
 }
