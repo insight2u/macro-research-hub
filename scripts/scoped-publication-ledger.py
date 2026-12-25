@@ -152,6 +152,203 @@ if 'journal_regular_batch' in scope:
  assert after['last_content_modified_at']==(max(times) if stage else before['last_content_modified_at']) and after['updated_at']==max(times)
  print('PASS Journal Monday regular batch',p['phase'],n,'exact articles; unrelated and DailyShot ledger rows preserved')
  sys.exit(0)
+if 'dec26_caption_credit_links' in scope:
+    # One-purpose validation for the three Dec 26 photo-swap commits. Other modes are unchanged.
+    from hashlib import sha256
+    from html import escape
+    from urllib.parse import unquote
+    import re
+
+    mode = 'dec26_caption_credit_links'
+    script = 'scripts/scoped-publication-ledger.py'
+    swap_revs = (
+        '37b922ccc96f169a95eeadd11e71e290f4cf6329',
+        '93ec2ba56093e49be24e8623a125fa89ea978aaf',
+        'ea44ad1364b6b6aee29f3026d3e5673e867ec094',
+    )
+    assert set(scope) == {'base', mode}
+    q = scope[mode]
+    assert set(q) == {'articles', 'validator_sha256'}
+    digest = lambda b: sha256(b).hexdigest()
+    assert digest(Path(script).read_bytes()) == q['validator_sha256']
+    blob = lambda ref, path: subprocess.check_output(['git', 'show', f'{ref}:{path}'])
+    allowed = {}
+    for swap in swap_revs:
+        subprocess.run(['git', 'merge-base', '--is-ancestor', swap, rev], check=True)
+        names = subprocess.check_output(['git', 'diff-tree', '--no-commit-id', '--name-only', '-r', swap], text=True).splitlines()
+        for p in names:
+            assert p.endswith('.html') and p not in allowed and Path(p).name != 'index.html'
+            allowed[p] = swap
+    articles = q['articles']
+    assert len(allowed) == 246 and set(articles) == set(allowed)
+    changes = set(subprocess.check_output(['git','diff','--name-only',rev,'--'], text=True).splitlines())
+    assert changes == set(allowed) | {script}, changes ^ (set(allowed) | {script})
+    for p in ('index.html','journal-monday/index.html','magazines/index.html','innovation/index.html',
+              'assets/data/publication-manifest.json','journal-monday/assets/data/publication-manifest.json',
+              'assets/data/section-catalog.json'):
+        assert Path(p).read_bytes() == blob(rev, p), p
+
+    figure = re.compile(r'<figure\b[^>]*>.*?</figure\s*>', re.I | re.S)
+    caption = re.compile(r'(<figcaption\b[^>]*>)(.*?)(</figcaption\s*>)', re.I | re.S)
+    old_head = re.compile(r'<head\b[^>]*>.*?</head\s*>', re.I | re.S)
+    license_name = re.compile(r'CC (BY(?:-SA)?) ([234]\.\d)( ca)?')
+    cc_home = 'https://creativecommons.org/'
+    commons_home = 'https://commons.wikimedia.org/wiki/File:'
+
+    def media_name(src):
+        u = urlsplit(src)
+        assert u.scheme == 'https' and u.netloc in {'thumb.wikimedia.org','upload.wikimedia.org'}
+        return unquote(u.path.split('/')[-2 if '/thumb/' in u.path else -1]).replace('_', ' ')
+
+    def file_name(url):
+        u = urlsplit(url)
+        assert url.startswith(commons_home) and u.netloc == 'commons.wikimedia.org' and not u.query
+        return unquote(u.path.removeprefix('/wiki/File:')).replace('_', ' ')
+
+    def photo(raw):
+        s = BeautifulSoup(raw, 'html.parser')
+        image = s.select_one('img[src]')
+        cap = s.select_one('figcaption')
+        return (image['src'], cap) if image and cap else (None, None)
+
+    def image_pairs(data):
+        pairs = set()
+        for block in figure.finditer(data):
+            src, cap = photo(block[0])
+            if src:
+                pairs.add((src, cap.get_text(' ', strip=True)))
+        return pairs
+
+    def captions_from_swap(path):
+        swap = allowed[path]
+        older = image_pairs(blob(swap+'^', path).decode('utf-8'))
+        selected = {}
+        for block in figure.finditer(blob(swap, path).decode('utf-8')):
+            src, cap = photo(block[0])
+            if src and (src, cap.get_text(' ', strip=True)) not in older:
+                u = urlsplit(src)
+                if u.netloc in {'thumb.wikimedia.org','upload.wikimedia.org'} and '/commons/' in u.path:
+                    m = caption.search(block[0])
+                    assert m and src not in selected
+                    selected[src] = m[2]
+        return selected
+
+    def wrap_text(body, label, url):
+        # Wrap exactly one already-visible unlinked label, preserving text and every existing tag.
+        bits = re.split(r'(<[^>]+>)', body)
+        n, in_anchor = 0, False
+        label_re = re.compile(r'(?<![\w-])' + re.escape(label) + r'(?![\w-])')
+        for i, text in enumerate(bits):
+            if i % 2:
+                if re.match(r'<a(?:\s|>)', text, re.I):
+                    assert not in_anchor
+                    in_anchor = True
+                elif re.match(r'</a\s*>', text, re.I):
+                    assert in_anchor
+                    in_anchor = False
+            elif not in_anchor:
+                bits[i], hits = label_re.subn(lambda hit: '<a href="'+escape(url, quote=True)+'">'+hit[0]+'</a>', text)
+                n += hits
+        assert n == 1 and not in_anchor, (label, n)
+        return ''.join(bits)
+
+    figures = source_links = pd_notices = 0
+    for path, record in articles.items():
+        assert set(record) == {'before_sha256','after_sha256','figures'}
+        before, after = blob(rev,path), Path(path).read_bytes()
+        assert digest(before) == record['before_sha256'] and digest(after) == record['after_sha256'] and before != after, path
+        pristine, current = before.decode('utf-8'), after.decode('utf-8')
+        assert old_head.findall(pristine) == old_head.findall(current), path
+        expected = captions_from_swap(path)
+        specs = record['figures']
+        by_src = {v['src']: v for v in specs}
+        assert len(by_src) == len(specs) and set(by_src) == set(expected), path
+        seen = set()
+
+        def amend(block):
+            src, cap = photo(block[0])
+            if src not in by_src:
+                return block[0]
+            assert src not in seen, (path, src)
+            seen.add(src)
+            spec = by_src[src]
+            assert set(spec) == {'src','license','rights_url','file_url','add_file_url'}
+            m = caption.search(block[0])
+            assert m and m[2] == expected[src] and len(caption.findall(block[0])) == 1, path
+            label, rights, file, add = (spec[x] for x in ('license','rights_url','file_url','add_file_url'))
+            assert isinstance(add, bool) and not urlsplit(file).fragment
+            assert media_name(src) == file_name(file), (path, src, file)
+            file_links = [a['href'] for a in cap.select('a[href]') if a['href'].startswith(commons_home)]
+            if add:
+                assert not file_links
+            else:
+                assert len(file_links) == 1 and file_name(file_links[0]) == file_name(file), path
+            assert not any(a['href'].startswith(cc_home) for a in cap.select('a[href]')), path
+            if label == 'Public domain':
+                assert rights in {file, file+'#Licensing'}, path
+            elif label == 'CC0':
+                assert rights == cc_home+'publicdomain/zero/1.0/', path
+            else:
+                lic = license_name.fullmatch(label)
+                assert lic and rights == cc_home+'licenses/'+lic[1].lower()+'/'+lic[2]+'/'+('ca/' if lic[3] else ''), path
+            body = wrap_text(m[2], label, rights)
+            if add:
+                body = wrap_text(body, '위키미디어 공용', file)
+            return block[0][:m.start(2)]+body+block[0][m.end(2):]
+
+        assert figure.sub(amend, pristine) == current, ('bytes outside permitted caption links changed', path)
+        assert seen == set(expected), (path, seen)
+        figures += len(specs)
+        source_links += sum(v['add_file_url'] for v in specs)
+        pd_notices += sum(v['license'] == 'Public domain' for v in specs)
+    assert (figures,source_links,pd_notices) == (247,52,32), (figures,source_links,pd_notices)
+    # The checked executor uses this only for the caption scope. Apply the normal title
+    # gate's token, extension set, 24-character context, hash and per-path multiplicity.
+    # The only extra allowance is an identical context already present on the fetched
+    # origin/main, in the same path and with no increase in its occurrence count.
+    from collections import Counter
+    assert subprocess.check_output(['git','rev-parse','refs/remotes/origin/main'], text=True).strip() == rev, 'refresh origin/main and rebuild caption scope against its exact tip'
+    token = '\uc758\uc7a5'
+    extensions = {'.html','.js','.json','.md','.txt','.xml','.svg','.csv'}
+    reviewed = json.loads(blob(rev,'scripts/publication-title-baseline.json'))
+    names = subprocess.check_output(['git','ls-files','-z']).decode('utf-8').rstrip('\0').split('\0')
+    baseline_names = set(subprocess.check_output(['git','ls-tree','-rz','--name-only',rev]).decode('utf-8').rstrip('\0').split('\0'))
+
+    def title_contexts(text):
+        return Counter(text[max(0,hit.start()-24):hit.end()+24] for hit in re.finditer(token,text))
+
+    bad, total, live_only = [], 0, 0
+    for name in names:
+        path = Path(name)
+        if path.suffix not in extensions or name.startswith('scripts/') or not path.is_file():
+            continue
+        try:
+            current_text = path.read_bytes().decode('utf-8')
+        except UnicodeError:
+            continue
+        contexts = title_contexts(current_text)
+        if not contexts:
+            continue
+        total += sum(contexts.values())
+        live = title_contexts(blob(rev,name).decode('utf-8')) if name in baseline_names else Counter()
+        allowed_hashes = Counter(reviewed.get(name, []))
+        for context, amount in contexts.items():
+            key = digest(context.encode('utf-8'))
+            live_only += max(0, min(amount, live[context])-allowed_hashes[key])
+        extra = contexts - live
+        # Count any existing exact-context occurrences against the reviewed slots first.
+        allowed_hashes -= Counter({digest(context.encode('utf-8')):amount for context,amount in (contexts & live).items()})
+        for context, amount in extra.items():
+            key = digest(context.encode('utf-8'))
+            if amount > allowed_hashes[key]:
+                bad.append(name)
+            allowed_hashes[key] = max(0,allowed_hashes[key]-amount)
+    assert not bad, 'STOP caption compare title gate: unreviewed changed or new title-token context in '+', '.join(sorted(set(bad)))
+    print(f'PASS caption compare title gate: {total} title-token contexts, including {live_only} byte-identical origin/main contexts outside the recorded baseline; no new unreviewed contexts')
+
+    print(f'PASS Dec 26 preserve-compare: {len(articles)} article files, {figures} caption-only rights links ({pd_notices} file-specific public-domain notices), {source_links} Commons-file links; all other article bytes, heads, home, gateways, catalog, and both ledgers preserved')
+    sys.exit(0)
+
 if 'dec25_article_correction_no_ledger' in scope:
  from hashlib import sha256
  import re
