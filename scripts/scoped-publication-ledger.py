@@ -161,7 +161,7 @@ if 'dec25_article_correction_no_ledger' in scope:
  ds='assets/data/publication-manifest.json'; jm='journal-monday/assets/data/publication-manifest.json'
  original=lambda p:subprocess.check_output(['git','show',rev+':'+p])
  arts=q['articles']; assert isinstance(arts,dict) and 1<=len(arts)<=12
- expected=set(arts)|{'index.html','scripts/scoped-publication-ledger.py'}
+ expected=set(arts)|{'scripts/scoped-publication-ledger.py'}|({'index.html'} if q.get('index') else set())
  diff=set(subprocess.check_output(['git','diff','--name-only',rev,'--'],text=True).splitlines())
  assert diff==expected,(diff,expected)
  assert Path(ds).read_bytes()==original(ds) and Path(jm).read_bytes()==original(jm)
@@ -185,21 +185,23 @@ if 'dec25_article_correction_no_ledger' in scope:
   title=_h.unescape(post.title.get_text())
   assert md.get('og:title') and re.split(r'\s+\|\s+',md['og:title'])[0].strip()==re.split(r'\s+\|\s+',title)[0].strip()
   assert md.get('og:description')==md.get('description') and md.get('description')
- idx=q['index']; assert set(idx)=={'cards','count_before','count_after','russia_card'}
- before=original('index.html').decode(); cur=Path('index.html').read_text()
- def split(html):
-  start='<section aria-label="매거진 기사 전광판" id="macro-article-board">'
-  i=html.index(start); j=html.index('<a class="mab-item" href="2026-12-24-',i)
-  return html[:i]+'@@BOARD@@'+html[j:]
- assert split(before)==split(cur),'change outside the article board block'
- blk=cur[cur.index('<section aria-label="매거진 기사 전광판" id="macro-article-board">'):cur.index('<a class="mab-item" href="2026-12-24-')]
- cards=re.findall(r'<a class="mab-item" href="([^"]+)"',blk)
- assert len(cards)==idx['cards'] and len(set(cards))==len(cards)
- assert idx['russia_card'] in cards and cards[0]==idx['russia_card']
- for href in idx['count_before']:
-  assert href in cards,href
- assert ('오늘 %d편'%idx['count_after']) in cur and ('오늘 %d편'%len(idx['count_before'])) not in cur
- print('PASS: %d article corrections with unchanged publication ledgers, index board restored to %d cards'%(len(arts),len(cards)))
+ idx=q.get('index')
+ if idx:
+  assert set(idx)=={'cards','count_before','count_after','russia_card'}
+  before=original('index.html').decode(); cur=Path('index.html').read_text()
+  def split(html):
+   start='<section aria-label="매거진 기사 전광판" id="macro-article-board">'
+   i=html.index(start); j=html.index('<a class="mab-item" href="2026-12-24-',i)
+   return html[:i]+'@@BOARD@@'+html[j:]
+  assert split(before)==split(cur),'change outside the article board block'
+  blk=cur[cur.index('<section aria-label="매거진 기사 전광판" id="macro-article-board">'):cur.index('<a class="mab-item" href="2026-12-24-')]
+  cards=re.findall(r'<a class="mab-item" href="([^"]+)"',blk)
+  assert len(cards)==idx['cards'] and len(set(cards))==len(cards)
+  assert idx['russia_card'] in cards and cards[0]==idx['russia_card']
+  for href in idx['count_before']:
+   assert href in cards,href
+  assert ('오늘 %d편'%idx['count_after']) in cur and ('오늘 %d편'%len(idx['count_before'])) not in cur
+ print('PASS: %d article corrections with unchanged publication ledgers, index board %s'%(len(arts),('%d cards'%len(cards)) if idx else 'untouched'))
  sys.exit(0)
 if 'dec25_verified_correction' in scope or 'dec25_xjapan_verified_correction' in scope:
     from hashlib import sha256
