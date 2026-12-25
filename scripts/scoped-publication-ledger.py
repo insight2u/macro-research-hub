@@ -275,6 +275,52 @@ if 'dec25_gatchaman_correction' in scope:
     assert no==nn==1 and o==n
     print('PASS Dec 25 Gatchaman correction: existing article and home card only, approved title/description parity, both publication ledgers and catalog byte-identical to base')
     sys.exit(0)
+if 'dec25_jm_nbs_chart_correction' in scope:
+    from hashlib import sha256
+    from datetime import timedelta
+    assert set(scope)=={'base','dec25_jm_nbs_chart_correction'}
+    q=scope['dec25_jm_nbs_chart_correction']; assert set(q)=={'modified_at','articles'}
+    modified=datetime.fromisoformat(q['modified_at']); assert modified.utcoffset()==timedelta(hours=9) and modified.date().isoformat()=='2026-12-25'
+    ds='assets/data/publication-manifest.json'; jm='journal-monday/assets/data/publication-manifest.json'; catalog='assets/data/section-catalog.json'
+    article='journal-monday/2026-12-25-politics-nbs-36-56-undecided-34.html'
+    assert set(q['articles'])=={article}
+    a=q['articles'][article]; assert set(a)=={'before_sha256','corrected_sha256','first_reader_at'}
+    first=datetime.fromisoformat(a['first_reader_at']); assert first.utcoffset()==timedelta(hours=9) and first<=modified
+    paths={article,'scripts/scoped-publication-ledger.py'}
+    modified_paths=set(subprocess.check_output(['git','diff','--name-only',rev,'--'],text=True).splitlines())
+    assert modified_paths==paths,modified_paths
+    original=lambda p:subprocess.check_output(['git','show',rev+':'+p])
+    # QA chart correction scope: the one live article only; both publication ledgers and the catalog stay byte-identical.
+    for f in (ds,jm,catalog): assert Path(f).read_bytes()==original(f),f
+    raw=Path(article).read_bytes(); before=original(article)
+    assert sha256(before).hexdigest()==a['before_sha256'] and sha256(raw).hexdigest()==a['corrected_sha256'] and before!=raw
+    url='https://insight2u.github.io/macro-research-hub/'+article
+    pre=BeautifulSoup(before,'html.parser'); post=BeautifulSoup(raw,'html.parser')
+    assert pre.select_one('link[rel="canonical"]')['href']==url==post.select_one('link[rel="canonical"]')['href']
+    for doc in (pre,post):
+        assert doc.h1.get_text(strip=True)=='긍정 36%, 부정 56%, 그리고 유보 34% — 지지율이 빠진 자리에서 여야가 보는 서로 다른 지도'
+        assert doc.select_one('meta[property="og:title"]')['content']==doc.h1.get_text(strip=True)
+    assert pre.select_one('meta[name=description]')['content']==post.select_one('meta[name=description]')['content']
+    assert pre.select_one('meta[property="og:description"]')['content']==post.select_one('meta[property="og:description"]')['content']
+    svgs=post.select('svg'); assert len(svgs)==1 and str(pre.select('svg')[0])!=str(svgs[0])
+    chart=svgs[0].get_text(' ',strip=True)
+    for token in ('문항 1','문항 2','대통령 국정운영 평가','정당 지지도','36%','56%','30%','28%','34%','등록번호 17424','응답 이동을 뜻하지 않습니다'):
+        assert token in chart,token
+    assert '지지 정당 없음·모름·무응답' in chart
+    cap=post.select_one('figure figcaption').get_text(' ',strip=True)
+    for token in ('서로 다른 두 질문','등록번호 17424','응답률 15.7%','응답 이동을 뜻하지 않는다'):
+        assert token in cap,token
+    text=post.get_text(' ',strip=True)
+    for bad in ('빠진 지지율은 상대 진영으로','유보로 빠졌다는 뜻으로','정당 지지도 1위는 유보층','빈 의자가 34%다','둘 다 제자리 근처'):
+        assert bad not in text,bad
+    lead=post.select_one('.why-important').get_text(' ',strip=True)
+    for required in ('더불어민주당은 30%로 직전 조사 대비 5%포인트 하락','국민의힘은 28%로 2%포인트 상승','국정운영 평가와 정당 지지도는 같은 조사에 담긴 서로 다른 질문'):
+        assert required in lead,required
+    sns=post.select_one('.sns-copy').get_text(' ',strip=True)
+    assert '국정운영 긍정 36%·부정 56%, 정당 지지도는 민주 30%·국힘 28%·유보 34%. NBS가 따로 물은 두 질문이다.' in sns
+    assert '응답률 15.7%' in text
+    print('PASS Dec 25 Journal Monday NBS chart correction: single live article, two separated questions with registration number, headline and share metadata unchanged, both publication ledgers and catalog byte-identical to base')
+    sys.exit(0)
 if not 1<=len(scope['manifests'])<=2 or set(scope['manifests'])-base_paths:raise SystemExit('invalid ledger scope')
 for f,plan in scope['manifests'].items():
  before=json.loads(subprocess.check_output(['git','show',rev+':'+f])); after=json.loads(Path(f).read_text()); url=plan['url']; a=[x for x in before['items'] if x['url']==url];b=[x for x in after['items'] if x['url']==url];
