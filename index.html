@@ -5448,8 +5448,8 @@ return `<section class="magazine-episode"><h2>같은 제목으로 보고 들으�
 <div class="cartoon-img-card">
 <div class="cartoon-img-wrap" onclick="openCartoonLightbox()">
 <picture>
-<source id="currentCartoonWebp" type="image/webp"/>
-<img alt="시사경제 만평 아카이브(자체 제작 3D 렌더): 중앙은행들의 탈달러 금 러시와 얼어붙은 달러, 홀로 잠든 한국의 금고" decoding="async" id="currentCartoonImg" loading="lazy"/>
+<source id="currentCartoonWebp" srcset="assets/graphics/cartoon-archive-20261110-3d.jpg" type="image/jpeg"/>
+<img alt="시사경제 만평 아카이브(자체 제작 3D 렌더): 중앙은행들의 탈달러 금 러시와 얼어붙은 달러, 홀로 잠든 한국의 금고" decoding="async" id="currentCartoonImg" loading="lazy" src="assets/graphics/cartoon-archive-20261110-3d.jpg"/>
 </picture>
 <div class="cartoon-img-zoom-hint">🔍 클릭하여 고해상도 확대보기</div>
 </div>
@@ -5796,7 +5796,7 @@ return `<section class="magazine-episode"><h2>같은 제목으로 보고 들으�
 <div id="cartoonLightboxModal" onclick="closeCartoonLightbox()" style="display: none; position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background: rgba(0, 0, 0, 0.92); z-index: 999999; backdrop-filter: blur(15px); align-items: center; justify-content: center; padding: 20px;">
 <div onclick="event.stopPropagation()" style="position: relative; max-width: 1100px; width: 100%; text-align: center;">
 <button onclick="closeCartoonLightbox()" style="position: absolute; top: -45px; right: 0; background: rgba(255, 255, 255, 0.2); border: none; color: #fff; font-size: 24px; width: 36px; height: 36px; border-radius: 50%; cursor: pointer;">✕</button>
-<img alt="2026.11.10 시사·경제 만평 확대 이미지" decoding="async" id="lightboxCartoonImg" loading="lazy" style="max-width: 100%; max-height: 80vh; border-radius: 12px; box-shadow: 0 25px 60px rgba(0,0,0,0.8); border: 1px solid rgba(255,255,255,0.2);"/>
+<img alt="2026.11.10 시사·경제 만평 확대 이미지" decoding="async" id="lightboxCartoonImg" loading="lazy" src="assets/graphics/cartoon-archive-20261110-3d.jpg" style="max-width: 100%; max-height: 80vh; border-radius: 12px; box-shadow: 0 25px 60px rgba(0,0,0,0.8); border: 1px solid rgba(255,255,255,0.2);"/>
 <div style="margin-top: 14px; color: #E5E7EB; font-size: 1rem; font-weight: 700;">
         [2026.11.10 시사·경제 만평] 중앙은행들의 탈달러 금 러시: 9월 순매수 61톤과 폴란드의 기습, 얼어붙은 달러와 홀로 잠든 한국의 금고
       </div>
