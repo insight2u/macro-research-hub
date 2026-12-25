@@ -233,6 +233,48 @@ if 'dec25_verified_correction' in scope or 'dec25_xjapan_verified_correction' in
         assert no==nn==1 and o==n
     print(f'PASS Dec 25 scoped correction: {len(expected)} articles, {len(root_articles)} catalog rows; unrelated rows and prior issue counts preserved')
     sys.exit(0)
+if 'dec25_gatchaman_correction' in scope:
+    from hashlib import sha256
+    from datetime import timedelta
+    import re
+    assert set(scope)=={'base','dec25_gatchaman_correction'}
+    q=scope['dec25_gatchaman_correction']; assert set(q)=={'modified_at','articles'}
+    modified=datetime.fromisoformat(q['modified_at']); assert modified.utcoffset()==timedelta(hours=9) and modified.date().isoformat()=='2026-12-25'
+    ds='assets/data/publication-manifest.json'; jm='journal-monday/assets/data/publication-manifest.json'; catalog='assets/data/section-catalog.json'
+    article='2026-12-24-superrobot-gatchaman-eagle-five-ending-ko.html'
+    assert set(q['articles'])=={article}
+    a=q['articles'][article]; assert set(a)=={'before_sha256','corrected_sha256','first_reader_at'}
+    first=datetime.fromisoformat(a['first_reader_at']); assert first.utcoffset()==timedelta(hours=9) and first<=modified
+    paths={article,'index.html','scripts/scoped-publication-ledger.py'}
+    modified_paths=set(subprocess.check_output(['git','diff','--name-only',rev,'--'],text=True).splitlines())
+    assert modified_paths==paths,modified_paths
+    original=lambda p:subprocess.check_output(['git','show',rev+':'+p])
+    # Owner-approved scope: existing article and its existing home card only. Both publication ledgers stay byte-identical.
+    for f in (ds,jm,catalog): assert Path(f).read_bytes()==original(f),f
+    raw=Path(article).read_bytes(); before=original(article)
+    assert sha256(before).hexdigest()==a['before_sha256'] and sha256(raw).hexdigest()==a['corrected_sha256'] and before!=raw
+    url='https://insight2u.github.io/macro-research-hub/'+article
+    pre=BeautifulSoup(before,'html.parser'); post=BeautifulSoup(raw,'html.parser')
+    assert pre.select_one('link[rel="canonical"]')['href']==url==post.select_one('link[rel="canonical"]')['href']
+    title=post.h1.get_text(strip=True)
+    assert post.select_one('meta[property="og:title"]')['content']==title
+    assert re.split(r'\s+\|\s+',post.title.get_text())[0].strip()==title
+    desc=post.select_one('meta[name=description]')['content']
+    assert desc==post.select_one('meta[property="og:description"]')['content']
+    assert desc!=pre.select_one('meta[name=description]')['content']
+    text=post.get_text(' ',strip=True)
+    for stale in ('전원 사망으로 추정','2인자는 한 번 죽었','콘돌 죠의 죽음','편집과 더빙의 차이','결말이 전원 사망인지'):
+        assert stale not in text,stale
+    assert text.count('국내 방송별 편집판')==2
+    old_home=original('index.html').decode(); new_home=Path('index.html').read_text()
+    card=BeautifulSoup(new_home,'html.parser').find('a',class_='mab-item',href=article)
+    assert card and card.em and card.em.get_text(strip=True)==desc
+    assert title in [str(v).strip() for v in card.find_all(string=True,recursive=False)]
+    rule=r'<a\b[^>]*href="'+re.escape(article)+r'"[^>]*>[^<]*(?:<small>[^<]*</small>)[^<]*<em>[^<]*</em></a>'
+    o,no=re.subn(rule,'<reviewed-card>',old_home); n,nn=re.subn(rule,'<reviewed-card>',new_home)
+    assert no==nn==1 and o==n
+    print('PASS Dec 25 Gatchaman correction: existing article and home card only, approved title/description parity, both publication ledgers and catalog byte-identical to base')
+    sys.exit(0)
 if not 1<=len(scope['manifests'])<=2 or set(scope['manifests'])-base_paths:raise SystemExit('invalid ledger scope')
 for f,plan in scope['manifests'].items():
  before=json.loads(subprocess.check_output(['git','show',rev+':'+f])); after=json.loads(Path(f).read_text()); url=plan['url']; a=[x for x in before['items'] if x['url']==url];b=[x for x in after['items'] if x['url']==url];
