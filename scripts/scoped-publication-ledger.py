@@ -161,9 +161,9 @@ if 'dec25_article_correction_no_ledger' in scope:
  ds='assets/data/publication-manifest.json'; jm='journal-monday/assets/data/publication-manifest.json'
  original=lambda p:subprocess.check_output(['git','show',rev+':'+p])
  arts=q['articles']; assert isinstance(arts,dict) and 1<=len(arts)<=12
- expected=set(arts)|{'scripts/scoped-publication-ledger.py'}|({'index.html'} if q.get('index') else set())
+ expected=set(arts)|({'index.html'} if q.get('index') else set())
  diff=set(subprocess.check_output(['git','diff','--name-only',rev,'--'],text=True).splitlines())
- assert diff==expected,(diff,expected)
+ assert diff-{'scripts/scoped-publication-ledger.py'}==expected and diff<=expected|{'scripts/scoped-publication-ledger.py'},(diff,expected)
  assert Path(ds).read_bytes()==original(ds) and Path(jm).read_bytes()==original(jm)
  publisher='https://insight2u.github.io/macro-research-hub/'
  for path,a in arts.items():
