@@ -233,6 +233,48 @@ if 'dec25_verified_correction' in scope or 'dec25_xjapan_verified_correction' in
         assert no==nn==1 and o==n
     print(f'PASS Dec 25 scoped correction: {len(expected)} articles, {len(root_articles)} catalog rows; unrelated rows and prior issue counts preserved')
     sys.exit(0)
+if 'dec25_xjapan_supplement' in scope:
+    from hashlib import sha256
+    from datetime import timedelta
+    assert set(scope)=={'base','dec25_xjapan_supplement'}
+    q=scope['dec25_xjapan_supplement']; assert set(q)=={'modified_at','articles'}
+    modified=datetime.fromisoformat(q['modified_at']); assert modified.utcoffset()==timedelta(hours=9) and modified.date().isoformat()=='2026-12-25'
+    ds='assets/data/publication-manifest.json'; jm='journal-monday/assets/data/publication-manifest.json'; catalog='assets/data/section-catalog.json'
+    article='2026-12-25-life-x-japan-visual-kei-hide-yoshiki-ko.html'
+    assert set(q['articles'])=={article}
+    a=q['articles'][article]; assert set(a)=={'before_sha256','corrected_sha256','first_reader_at'}
+    first=datetime.fromisoformat(a['first_reader_at']); assert first.utcoffset()==timedelta(hours=9) and first<=modified
+    paths={article,'scripts/scoped-publication-ledger.py'}
+    modified_paths=set(subprocess.check_output(['git','diff','--name-only',rev,'--'],text=True).splitlines())
+    assert modified_paths==paths,modified_paths
+    original=lambda p:subprocess.check_output(['git','show',rev+':'+p])
+    # Length supplement scope: the one live article only; both publication ledgers, the catalog and the home stay byte-identical.
+    for f in (ds,jm,catalog,'index.html'): assert Path(f).read_bytes()==original(f),f
+    raw=Path(article).read_bytes(); before=original(article)
+    assert sha256(before).hexdigest()==a['before_sha256'] and sha256(raw).hexdigest()==a['corrected_sha256'] and before!=raw
+    url='https://insight2u.github.io/macro-research-hub/'+article
+    pre=BeautifulSoup(before,'html.parser'); post=BeautifulSoup(raw,'html.parser')
+    assert pre.select_one('link[rel="canonical"]')['href']==url==post.select_one('link[rel="canonical"]')['href']
+    assert post.h1.get_text(strip=True)==pre.h1.get_text(strip=True)
+    assert post.select_one('meta[property="og:title"]')['content']==post.h1.get_text(strip=True)
+    assert pre.select_one('meta[name=description]')['content']==post.select_one('meta[name=description]')['content']
+    assert pre.select_one('meta[property="og:description"]')['content']==post.select_one('meta[property="og:description"]')['content']
+    # The supplement only adds prose: one paragraph and one source entry, every other block unchanged and in order.
+    pre_blocks=[str(x) for x in pre.select('main > *')]; post_blocks=[str(x) for x in post.select('main > *')]
+    assert len(post_blocks)==len(pre_blocks)+1,(len(pre_blocks),len(post_blocks))
+    new_p=[b for b in post_blocks if b.startswith('<p>밴드 공식 소개에 따르면 엑스재팬은 2010년')]
+    assert len(new_p)==1
+    rest=[b for b in post_blocks if b!=new_p[0]]
+    assert rest[:-1]==pre_blocks[:-1]
+    assert rest[-1]==pre_blocks[-1].replace('</ul>','<li><a href="https://www.sundance.org/blogs/sundance-institute-announces-feature-film-awards-for-2016-sundance-film-festival-3/">선댄스영화제: 2016년 수상 발표(월드 시네마 다큐멘터리 부문 심사위원 특별상·편집)</a></li></ul>')
+    text=post.get_text(' ',strip=True)
+    for bad in ('14만 석','14만석','13만 석','편집상을 받았다','세 질문'):
+        assert bad not in text,bad
+    for need in ('롤라팔루자','닛산 스타디움','매디슨 스퀘어 가든','두 편집자','월드 시네마 다큐멘터리 부문 심사위원 특별상(편집)','선댄스영화제: 2016년 수상 발표'):
+        assert need in text,need
+    print('PASS Dec 25 X Japan length supplement: single live article, one inserted paragraph plus one source entry; headline, share metadata, both ledgers, catalog and home byte-identical to base')
+    sys.exit(0)
+
 if 'dec25_gatchaman_correction' in scope:
     from hashlib import sha256
     from datetime import timedelta
