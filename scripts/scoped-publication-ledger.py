@@ -152,6 +152,55 @@ if 'journal_regular_batch' in scope:
  assert after['last_content_modified_at']==(max(times) if stage else before['last_content_modified_at']) and after['updated_at']==max(times)
  print('PASS Journal Monday regular batch',p['phase'],n,'exact articles; unrelated and DailyShot ledger rows preserved')
  sys.exit(0)
+if 'dec25_article_correction_no_ledger' in scope:
+ from hashlib import sha256
+ import re
+ mode='dec25_article_correction_no_ledger'
+ assert set(scope)=={'base',mode}
+ q=scope[mode]; assert set(q)=={'articles','index'}
+ ds='assets/data/publication-manifest.json'; jm='journal-monday/assets/data/publication-manifest.json'
+ original=lambda p:subprocess.check_output(['git','show',rev+':'+p])
+ arts=q['articles']; assert isinstance(arts,dict) and 1<=len(arts)<=12
+ expected=set(arts)|{'index.html','scripts/scoped-publication-ledger.py'}
+ diff=set(subprocess.check_output(['git','diff','--name-only',rev,'--'],text=True).splitlines())
+ assert diff==expected,(diff,expected)
+ assert Path(ds).read_bytes()==original(ds) and Path(jm).read_bytes()==original(jm)
+ publisher='https://insight2u.github.io/macro-research-hub/'
+ for path,a in arts.items():
+  assert set(a)=={'before_sha256','corrected_sha256','h1_before','h1_after'}
+  raw=Path(path).read_bytes(); before=original(path)
+  assert sha256(before).hexdigest()==a['before_sha256'] and sha256(raw).hexdigest()==a['corrected_sha256'] and before!=raw
+  pre=BeautifulSoup(before,'html.parser'); post=BeautifulSoup(raw,'html.parser')
+  url=publisher+path
+  assert pre.select_one('link[rel="canonical"]')['href']==url==post.select_one('link[rel="canonical"]')['href']
+  assert pre.h1.get_text(strip=True)==a['h1_before'] and post.h1.get_text(strip=True)==a['h1_after']
+  assert not post.select_one('meta[name="dailyshot-preview"], meta[name="dailyshot-preview-only"]')
+  assert not any('noindex' in (r.get('content') or '').lower() for r in post.select('meta[name="robots"]'))
+  assert '비공개 편집 시안' not in post.get_text()
+  import html as _h
+  src=raw.decode('utf-8'); md={}
+  for m in re.findall(r'<meta[^>]*>',src):
+   k=re.search(r'(?:name|property)="([^"]*)"',m); c=re.search(r'content="([^"]*)"',m)
+   if k and c: md[k.group(1)]=_h.unescape(c.group(1))
+  title=_h.unescape(post.title.get_text())
+  assert md.get('og:title') and re.split(r'\s+\|\s+',md['og:title'])[0].strip()==re.split(r'\s+\|\s+',title)[0].strip()
+  assert md.get('og:description')==md.get('description') and md.get('description')
+ idx=q['index']; assert set(idx)=={'cards','count_before','count_after','russia_card'}
+ before=original('index.html').decode(); cur=Path('index.html').read_text()
+ def split(html):
+  start='<section aria-label="매거진 기사 전광판" id="macro-article-board">'
+  i=html.index(start); j=html.index('<a class="mab-item" href="2026-12-24-',i)
+  return html[:i]+'@@BOARD@@'+html[j:]
+ assert split(before)==split(cur),'change outside the article board block'
+ blk=cur[cur.index('<section aria-label="매거진 기사 전광판" id="macro-article-board">'):cur.index('<a class="mab-item" href="2026-12-24-')]
+ cards=re.findall(r'<a class="mab-item" href="([^"]+)"',blk)
+ assert len(cards)==idx['cards'] and len(set(cards))==len(cards)
+ assert idx['russia_card'] in cards and cards[0]==idx['russia_card']
+ for href in idx['count_before']:
+  assert href in cards,href
+ assert ('오늘 %d편'%idx['count_after']) in cur and ('오늘 %d편'%len(idx['count_before'])) not in cur
+ print('PASS: %d article corrections with unchanged publication ledgers, index board restored to %d cards'%(len(arts),len(cards)))
+ sys.exit(0)
 if 'dec25_verified_correction' in scope or 'dec25_xjapan_verified_correction' in scope:
     from hashlib import sha256
     from datetime import timedelta
