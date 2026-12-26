@@ -29,6 +29,21 @@
       summary: a.querySelector('em')?.textContent.trim() || ''
     });
   }
+  // Static front-page items are the fallback: if the publication ledger has
+  // no row for today yet (or cannot be loaded), keep showing the latest
+  // static articles instead of blanking the board.
+  const staticItems = [...cards.querySelectorAll('a.mab-item')];
+  function keepStatic(message) {
+    if (!staticItems.length) { update([], message); return; }
+    const dates = staticItems.map(a => (a.getAttribute('href') || '').match(/\d{4}-\d{2}-\d{2}/)?.[0] || '');
+    const latest = dates.reduce((max, d) => (d > max ? d : max), '');
+    const keep = latest ? staticItems.filter((a, i) => dates[i] === latest) : staticItems;
+    cards.replaceChildren(...keep);
+    if (message) board.dataset.editionNotice = message;
+    else delete board.dataset.editionNotice;
+    if (issue) issue.textContent = `${(latest || day).replaceAll('-', '.')} · ${keep.length}편 · 한국어`;
+    board.dispatchEvent(new Event('dailyshot-board-ready'));
+  }
   function update(nodes, message = '') {
     cards.replaceChildren(...nodes);
     if (message) board.dataset.editionNotice = message;
@@ -75,7 +90,8 @@
       a.append(desk, document.createTextNode(title), blurb);
       return a;
     }));
-    update(nodes, nodes.length ? '' : '오늘 공개 확인된 기사가 없습니다.');
+    if (!nodes.length) { keepStatic('공개 장부에 오늘 행이 없어 최신 기사를 표시합니다.'); return; }
+    update(nodes, '');
     board.dispatchEvent(new CustomEvent('dailyshot-verified-issue', { detail: {
       day,
       articles: rows.flatMap(({ key, row }, i) => row.edition === 'briefing' ? [] : [{
@@ -84,6 +100,6 @@
       }])
     } }));
   }
-  update([], '공개 장부 확인 중');
-  render().catch(() => update([], '공개 장부를 불러오지 못했습니다.'));
+  // Do not clear the static board while the ledger loads.
+  render().catch(() => keepStatic('공개 장부를 불러오지 못해 최신 기사를 표시합니다.'));
 })();
