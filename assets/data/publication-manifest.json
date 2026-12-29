@@ -11020,6 +11020,18 @@
       "language": "ko",
       "status": "published",
       "modified_at": "2026-12-30T07:20:00+09:00"
+    },
+    {
+      "id": "2026-12-30-morning-briefing",
+      "date": "2026-12-30",
+      "url": "https://insight2u.github.io/macro-research-hub/briefing/2026-12-30.html",
+      "section": "Daily News Briefing",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-30T07:24:00+09:00",
+      "edition": "briefing",
+      "published_at": "2026-12-30T07:24:00+09:00"
     }
   ],
   "release_state": "published_verified",
