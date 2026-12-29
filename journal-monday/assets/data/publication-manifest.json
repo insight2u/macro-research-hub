@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-29",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-29T09:48:28+09:00",
+  "updated_at": "2026-12-29T12:48:01+09:00",
   "targets": {
-    "article_topics": 246,
-    "article_topics_published": 246,
-    "article_pages_published": 222
+    "article_topics": 247,
+    "article_topics_published": 247,
+    "article_pages_published": 223
   },
   "items": [
     {
@@ -2864,9 +2864,19 @@
       "language": "ko",
       "status": "published",
       "modified_at": "2026-12-29T09:44:52+09:00"
+    },
+    {
+      "id": "2026-12-29-marriage-cost-ledger",
+      "date": "2026-12-29",
+      "url": "https://insight2u.github.io/macro-research-hub/journal-monday/2026-12-29-marriage-cost-ledger.html",
+      "published_at": "2026-12-29T12:48:01+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-29T12:48:01+09:00"
     }
   ],
-  "last_content_modified_at": "2026-12-29T09:48:28+09:00",
+  "last_content_modified_at": "2026-12-29T12:48:01+09:00",
   "cartoon": {
     "date": "2026-12-22",
     "title": "번호표는 5번, 첫 손님은 6번",
@@ -2881,8 +2891,8 @@
   },
   "manifest_policy": "Rebuilt from published HTML and content commit times before every checked push; revisions do not count as new articles.",
   "indexed_totals": {
-    "article_topics": 246,
-    "article_pages": 222,
+    "article_topics": 247,
+    "article_pages": 223,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
   "revision_history": [
