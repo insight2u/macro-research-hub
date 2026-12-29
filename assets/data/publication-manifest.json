@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-29",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-29T09:54:46+09:00",
+  "updated_at": "2026-12-29T13:32:56+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 9,
-    "article_pages_published": 9,
+    "article_topics_published": 15,
+    "article_pages_published": 15,
     "languages": [
       "ko"
     ],
@@ -10790,6 +10790,66 @@
       "language": "ko",
       "status": "published",
       "modified_at": "2026-12-29T09:54:46+09:00"
+    },
+    {
+      "id": "2026-12-29-diplomacy-cuba-drone-taiwan-ko",
+      "date": "2026-12-29",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-29-diplomacy-cuba-drone-taiwan-ko.html",
+      "published_at": "2026-12-29T13:22:54+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-29T13:32:56+09:00"
+    },
+    {
+      "id": "2026-12-29-ztech-humanoid-robot-ko",
+      "date": "2026-12-29",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-29-ztech-humanoid-robot-ko.html",
+      "published_at": "2026-12-29T12:48:01+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-29T12:48:01+09:00"
+    },
+    {
+      "id": "2026-12-29-life-pet-cost-ko",
+      "date": "2026-12-29",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-29-life-pet-cost-ko.html",
+      "published_at": "2026-12-29T12:48:01+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-29T12:48:01+09:00"
+    },
+    {
+      "id": "2026-12-29-longevity-sarcopenia-ko",
+      "date": "2026-12-29",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-29-longevity-sarcopenia-ko.html",
+      "published_at": "2026-12-29T12:48:01+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-29T13:00:43+09:00"
+    },
+    {
+      "id": "2026-12-29-global-hormuz-tanker-freight-ko",
+      "date": "2026-12-29",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-29-global-hormuz-tanker-freight-ko.html",
+      "published_at": "2026-12-29T10:48:04+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-29T10:52:08+09:00"
+    },
+    {
+      "id": "2026-12-29-culture-mospeada-ride-armor-ko",
+      "date": "2026-12-29",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-29-culture-mospeada-ride-armor-ko.html",
+      "published_at": "2026-12-29T12:10:53+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-29T12:10:53+09:00"
     }
   ],
   "release_state": "published_verified",
@@ -10801,11 +10861,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 886,
-    "article_pages": 886,
+    "article_topics": 892,
+    "article_pages": 892,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-29T09:54:46+09:00",
+  "last_content_modified_at": "2026-12-29T13:32:56+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
