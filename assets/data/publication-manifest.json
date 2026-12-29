@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-29",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-29T08:30:09+09:00",
+  "updated_at": "2026-12-29T09:52:14+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 4,
-    "article_pages_published": 4,
+    "article_topics_published": 8,
+    "article_pages_published": 8,
     "languages": [
       "ko"
     ],
@@ -10740,6 +10740,46 @@
       "language": "ko",
       "status": "published",
       "modified_at": "2026-12-29T00:03:33+09:00"
+    },
+    {
+      "id": "2026-12-29-trend-park-bogum-magical-ko",
+      "date": "2026-12-29",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-29-trend-park-bogum-magical-ko.html",
+      "published_at": "2026-12-29T09:40:58+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-29T09:40:58+09:00"
+    },
+    {
+      "id": "2026-12-29-global-money-move-ko",
+      "date": "2026-12-29",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-29-global-money-move-ko.html",
+      "published_at": "2026-12-29T09:40:58+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-29T09:40:58+09:00"
+    },
+    {
+      "id": "2026-12-29-diplomacy-jfs-temperature-ko",
+      "date": "2026-12-29",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-29-diplomacy-jfs-temperature-ko.html",
+      "published_at": "2026-12-29T09:40:58+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-29T09:40:58+09:00"
+    },
+    {
+      "id": "2026-12-29-culture-mospeada-robotech-third-ko",
+      "date": "2026-12-29",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-29-culture-mospeada-robotech-third-ko.html",
+      "published_at": "2026-12-29T09:48:01+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-29T09:48:01+09:00"
     }
   ],
   "release_state": "published_verified",
@@ -10751,11 +10791,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 881,
-    "article_pages": 881,
+    "article_topics": 885,
+    "article_pages": 885,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-29T08:30:09+09:00",
+  "last_content_modified_at": "2026-12-29T09:52:14+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
