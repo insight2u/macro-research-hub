@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-24",
+  "date": "2026-12-29",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-25T07:41:51+09:00",
+  "updated_at": "2026-12-29T08:30:09+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 24,
-    "article_pages_published": 24,
+    "article_topics_published": 4,
+    "article_pages_published": 4,
     "languages": [
       "ko"
     ],
@@ -9419,6 +9419,1327 @@
       "published_at": "2026-12-25T07:22:39+09:00",
       "verified_at": "2026-12-25T07:22:39+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-25-life-x-japan-visual-kei-hide-yoshiki-ko.html"
+    },
+    {
+      "id": "2026-12-29-factory-hbm4e-capacity-ko",
+      "date": "2026-12-29",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-29-factory-hbm4e-capacity-ko.html",
+      "published_at": "2026-12-29T08:30:09+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-29T08:30:09+09:00"
+    },
+    {
+      "id": "2026-12-23-history-mcdonalds-15cent-system-ko",
+      "date": "2026-12-23",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-23-history-mcdonalds-15cent-system-ko.html",
+      "published_at": "2026-12-23T21:26:41+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-24T13:01:15+09:00"
+    },
+    {
+      "id": "2026-12-22-industry-semiconductor-honam-sicily-micron-ko",
+      "date": "2026-12-22",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-22-industry-semiconductor-honam-sicily-micron-ko.html",
+      "published_at": "2026-12-22T11:45:16+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-22T20:31:09+09:00"
+    },
+    {
+      "id": "2026-12-27-factory-memory-cyclical-hbm-edge-ko",
+      "date": "2026-12-27",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-27-factory-memory-cyclical-hbm-edge-ko.html",
+      "published_at": "2026-12-27T13:25:44+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-27T13:37:12+09:00"
+    },
+    {
+      "id": "2026-12-25-entertainment-kpop-album-100m-gayo-ko",
+      "date": "2026-12-25",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-25-entertainment-kpop-album-100m-gayo-ko.html",
+      "published_at": "2026-12-25T19:16:18+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-25T19:36:57+09:00"
+    },
+    {
+      "id": "2026-12-26-housing-30pyeong-retirement-ko",
+      "date": "2026-12-26",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-26-housing-30pyeong-retirement-ko.html",
+      "published_at": "2026-12-26T15:45:58+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-26T15:45:58+09:00"
+    },
+    {
+      "id": "2026-12-24-factory-korea-manufacturing-trusted-trade-ko",
+      "date": "2026-12-24",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-24-factory-korea-manufacturing-trusted-trade-ko.html",
+      "published_at": "2026-12-24T22:53:33+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-26T01:23:34+09:00"
+    },
+    {
+      "id": "2026-12-25-economy-ccsi-102-housing-106-ko",
+      "date": "2026-12-25",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-25-economy-ccsi-102-housing-106-ko.html",
+      "published_at": "2026-12-25T05:23:13+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-25T07:33:17+09:00"
+    },
+    {
+      "id": "2026-12-27-sunday-journal-retirement-family-ko",
+      "date": "2026-12-27",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-27-sunday-journal-retirement-family-ko.html",
+      "published_at": "2026-12-27T18:39:48+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-27T18:39:48+09:00"
+    },
+    {
+      "id": "2026-12-27-history-beagle-darwin-195-ko",
+      "date": "2026-12-27",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-27-history-beagle-darwin-195-ko.html",
+      "published_at": "2026-12-27T15:55:40+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-27T15:55:40+09:00"
+    },
+    {
+      "id": "2026-12-24-entertainment-christmas-carol-25weeks-37songs-ko",
+      "date": "2026-12-24",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-24-entertainment-christmas-carol-25weeks-37songs-ko.html",
+      "published_at": "2026-12-24T18:35:06+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-24T18:35:06+09:00"
+    },
+    {
+      "id": "2026-12-26-opinion-frustrated-elites-korea-ko",
+      "date": "2026-12-26",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-26-opinion-frustrated-elites-korea-ko.html",
+      "published_at": "2026-12-26T14:16:14+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-26T14:16:14+09:00"
+    },
+    {
+      "id": "2026-12-27-history-bay-of-pigs-1961-ko",
+      "date": "2026-12-27",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-27-history-bay-of-pigs-1961-ko.html",
+      "published_at": "2026-12-27T23:53:50+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-27T23:53:50+09:00"
+    },
+    {
+      "id": "2026-12-28-housing-no-home-leverage-timing-ko",
+      "date": "2026-12-28",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-28-housing-no-home-leverage-timing-ko.html",
+      "published_at": "2026-12-28T16:07:19+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-28T16:07:19+09:00"
+    },
+    {
+      "id": "2026-12-28-opinion-work-hours-vs-pay-ko",
+      "date": "2026-12-28",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-28-opinion-work-hours-vs-pay-ko.html",
+      "published_at": "2026-12-28T08:07:28+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-28T08:07:28+09:00"
+    },
+    {
+      "id": "2026-12-26-housing-jemulpo-public-redevelopment-ko",
+      "date": "2026-12-26",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-26-housing-jemulpo-public-redevelopment-ko.html",
+      "published_at": "2026-12-26T14:03:23+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-26T14:03:23+09:00"
+    },
+    {
+      "id": "2026-12-25-ztech-nuclear-submarine-kf21-laser-ko",
+      "date": "2026-12-25",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-25-ztech-nuclear-submarine-kf21-laser-ko.html",
+      "published_at": "2026-12-25T19:07:23+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-25T19:36:55+09:00"
+    },
+    {
+      "id": "2026-12-27-history-1602-amsterdam-spain-finance-ko",
+      "date": "2026-12-27",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-27-history-1602-amsterdam-spain-finance-ko.html",
+      "published_at": "2026-12-27T20:08:08+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-27T20:08:08+09:00"
+    },
+    {
+      "id": "2026-12-23-economy-indicators-divergence-graphs-ko",
+      "date": "2026-12-23",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-23-economy-indicators-divergence-graphs-ko.html",
+      "published_at": "2026-12-23T22:26:42+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-23T22:33:09+09:00"
+    },
+    {
+      "id": "2026-12-28-housing-mortgage-10percent-house-poor-ko",
+      "date": "2026-12-28",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-28-housing-mortgage-10percent-house-poor-ko.html",
+      "published_at": "2026-12-28T20:41:31+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-29T07:38:08+09:00"
+    },
+    {
+      "id": "2026-12-24-housing-eunma-commercial-cash-settlement-9300-ko",
+      "date": "2026-12-24",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-24-housing-eunma-commercial-cash-settlement-9300-ko.html",
+      "published_at": "2026-12-24T20:22:33+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-24T20:22:33+09:00"
+    },
+    {
+      "id": "2026-12-26-history-minitel-france-ko",
+      "date": "2026-12-26",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-26-history-minitel-france-ko.html",
+      "published_at": "2026-12-26T16:36:37+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-26T16:36:37+09:00"
+    },
+    {
+      "id": "2026-12-26-housing-apgujeong-345-tax-generation-ko",
+      "date": "2026-12-26",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-26-housing-apgujeong-345-tax-generation-ko.html",
+      "published_at": "2026-12-26T13:30:54+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-26T13:30:54+09:00"
+    },
+    {
+      "id": "2026-12-24-economy-yen-161-rate-15-cash-ko",
+      "date": "2026-12-24",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-24-economy-yen-161-rate-15-cash-ko.html",
+      "published_at": "2026-12-24T20:22:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-24T20:22:00+09:00"
+    },
+    {
+      "id": "2026-12-26-history-bamseom-explosion-ramsar-ko",
+      "date": "2026-12-26",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-26-history-bamseom-explosion-ramsar-ko.html",
+      "published_at": "2026-12-26T15:13:25+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-26T15:13:25+09:00"
+    },
+    {
+      "id": "2026-12-27-opinion-chief-justice-impeachment-judicial-independence-ko",
+      "date": "2026-12-27",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-27-opinion-chief-justice-impeachment-judicial-independence-ko.html",
+      "published_at": "2026-12-27T12:31:23+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-27T12:31:23+09:00"
+    },
+    {
+      "id": "2026-12-25-books-andersen-little-match-girl-ko",
+      "date": "2026-12-25",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-25-books-andersen-little-match-girl-ko.html",
+      "published_at": "2026-12-26T00:48:25+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-26T00:48:25+09:00"
+    },
+    {
+      "id": "2026-12-27-living-winter-heating-snow-home-ko",
+      "date": "2026-12-27",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-27-living-winter-heating-snow-home-ko.html",
+      "published_at": "2026-12-27T18:39:48+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-27T18:39:48+09:00"
+    },
+    {
+      "id": "2026-12-24-superrobot-gatchaman-eagle-five-ending-ko",
+      "date": "2026-12-24",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-24-superrobot-gatchaman-eagle-five-ending-ko.html",
+      "published_at": "2026-12-24T21:03:44+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-26T01:23:34+09:00"
+    },
+    {
+      "id": "2026-12-27-books-wealth-of-nations-250-ko",
+      "date": "2026-12-27",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-27-books-wealth-of-nations-250-ko.html",
+      "published_at": "2026-12-27T15:55:40+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-27T15:58:04+09:00"
+    },
+    {
+      "id": "2026-12-26-superrobot-dairugger-capsule-moonstick-ko",
+      "date": "2026-12-26",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-26-superrobot-dairugger-capsule-moonstick-ko.html",
+      "published_at": "2026-12-26T20:55:21+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-26T20:55:21+09:00"
+    },
+    {
+      "id": "2026-12-26-yeouido-diplomacy-cheonghae-hormuz-ko",
+      "date": "2026-12-26",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-26-yeouido-diplomacy-cheonghae-hormuz-ko.html",
+      "published_at": "2026-12-26T00:53:40+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-26T01:02:34+09:00"
+    },
+    {
+      "id": "2026-12-26-housing-gtx-seoul-evening-ko",
+      "date": "2026-12-26",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-26-housing-gtx-seoul-evening-ko.html",
+      "published_at": "2026-12-26T14:15:52+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-26T14:15:52+09:00"
+    },
+    {
+      "id": "2026-12-26-global-money-overseas-stock-tax-1229-ko",
+      "date": "2026-12-26",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-26-global-money-overseas-stock-tax-1229-ko.html",
+      "published_at": "2026-12-26T00:53:40+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-26T01:02:34+09:00"
+    },
+    {
+      "id": "2026-12-26-entertainment-christmas-boxoffice-dunesday-ko",
+      "date": "2026-12-26",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-26-entertainment-christmas-boxoffice-dunesday-ko.html",
+      "published_at": "2026-12-26T20:55:21+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-26T20:55:21+09:00"
+    },
+    {
+      "id": "2026-12-26-culture-beat-1997-jung-woo-sung-ko",
+      "date": "2026-12-26",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-26-culture-beat-1997-jung-woo-sung-ko.html",
+      "published_at": "2026-12-26T01:23:56+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-26T01:33:44+09:00"
+    },
+    {
+      "id": "2026-12-24-sports-christmas-nba-nfl-netflix-7500-ko",
+      "date": "2026-12-24",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-24-sports-christmas-nba-nfl-netflix-7500-ko.html",
+      "published_at": "2026-12-24T18:35:06+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-24T18:35:06+09:00"
+    },
+    {
+      "id": "2026-12-28-health-longevity-habits-ko",
+      "date": "2026-12-28",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-28-health-longevity-habits-ko.html",
+      "published_at": "2026-12-28T13:18:02+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-28T13:18:02+09:00"
+    },
+    {
+      "id": "2026-12-28-housing-tax-reform-survival-buying-ko",
+      "date": "2026-12-28",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-28-housing-tax-reform-survival-buying-ko.html",
+      "published_at": "2026-12-28T16:40:27+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-28T16:40:27+09:00"
+    },
+    {
+      "id": "2026-12-28-diplomacy-trump-chip-unsigned-law-ko",
+      "date": "2026-12-28",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-28-diplomacy-trump-chip-unsigned-law-ko.html",
+      "published_at": "2026-12-28T09:36:38+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-28T09:36:38+09:00"
+    },
+    {
+      "id": "2026-12-25-housing-highrise-30years-maintenance-ko",
+      "date": "2026-12-25",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-25-housing-highrise-30years-maintenance-ko.html",
+      "published_at": "2026-12-25T20:34:07+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-25T20:48:24+09:00"
+    },
+    {
+      "id": "2026-12-25-health-norovirus-winter-ko",
+      "date": "2026-12-25",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-25-health-norovirus-winter-ko.html",
+      "published_at": "2026-12-25T17:25:56+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-25T19:36:54+09:00"
+    },
+    {
+      "id": "2026-12-25-housing-shortage-rate-crash-2027-ko",
+      "date": "2026-12-25",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-25-housing-shortage-rate-crash-2027-ko.html",
+      "published_at": "2026-12-25T19:07:23+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-25T19:36:55+09:00"
+    },
+    {
+      "id": "2026-12-26-factory-export-semiconductor-half-ko",
+      "date": "2026-12-26",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-26-factory-export-semiconductor-half-ko.html",
+      "published_at": "2026-12-26T00:53:48+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-26T01:02:34+09:00"
+    },
+    {
+      "id": "2026-12-25-history-tak-myeonghwan-cult-hunter-ko",
+      "date": "2026-12-25",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-25-history-tak-myeonghwan-cult-hunter-ko.html",
+      "published_at": "2026-12-25T19:59:15+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-25T20:47:53+09:00"
+    },
+    {
+      "id": "2026-12-26-culture-voltron-golion-mistake-ko",
+      "date": "2026-12-26",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-26-culture-voltron-golion-mistake-ko.html",
+      "published_at": "2026-12-26T23:14:30+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-27T01:48:53+09:00"
+    },
+    {
+      "id": "2026-12-27-trend-lee-jaeyong-checkcard-ko",
+      "date": "2026-12-27",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-27-trend-lee-jaeyong-checkcard-ko.html",
+      "published_at": "2026-12-27T12:31:26+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-27T12:31:26+09:00"
+    },
+    {
+      "id": "2026-12-28-life-single-household-jungle-ko",
+      "date": "2026-12-28",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-28-life-single-household-jungle-ko.html",
+      "published_at": "2026-12-28T13:18:02+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-28T13:18:02+09:00"
+    },
+    {
+      "id": "2026-12-26-sunday-journal-indian-ocean-tsunami-family-questions-ko",
+      "date": "2026-12-26",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-26-sunday-journal-indian-ocean-tsunami-family-questions-ko.html",
+      "published_at": "2026-12-26T20:55:21+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-26T20:55:21+09:00"
+    },
+    {
+      "id": "2026-12-27-culture-grendizer-three-ratings-ko",
+      "date": "2026-12-27",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-27-culture-grendizer-three-ratings-ko.html",
+      "published_at": "2026-12-27T12:09:53+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-27T12:09:53+09:00",
+      "section": "도파민성애자"
+    },
+    {
+      "id": "2026-12-26-trend-amodei-siblings-checkcard-ko",
+      "date": "2026-12-26",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-26-trend-amodei-siblings-checkcard-ko.html",
+      "published_at": "2026-12-26T00:53:40+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-26T01:02:34+09:00"
+    },
+    {
+      "id": "2026-12-26-life-single-household-824man-ko",
+      "date": "2026-12-26",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-26-life-single-household-824man-ko.html",
+      "published_at": "2026-12-26T13:51:05+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-26T13:51:05+09:00"
+    },
+    {
+      "id": "2026-12-26-history-uruguay-buffer-brazil-argentina-ko",
+      "date": "2026-12-26",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-26-history-uruguay-buffer-brazil-argentina-ko.html",
+      "published_at": "2026-12-26T00:47:52+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-26T01:02:34+09:00"
+    },
+    {
+      "id": "2026-12-29-economy-kospi-5139-chip-controls-exdividend-ko",
+      "date": "2026-12-29",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-29-economy-kospi-5139-chip-controls-exdividend-ko.html",
+      "published_at": "2026-12-29T07:37:26+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-29T07:37:26+09:00"
+    },
+    {
+      "id": "2026-12-28-global-icon-crew-city-ko",
+      "date": "2026-12-28",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-28-global-icon-crew-city-ko.html",
+      "published_at": "2026-12-28T00:30:35+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-28T00:37:00+09:00"
+    },
+    {
+      "id": "2026-12-28-factory-jobs-ai-polymath-ko",
+      "date": "2026-12-28",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-28-factory-jobs-ai-polymath-ko.html",
+      "published_at": "2026-12-28T16:36:53+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-28T16:36:53+09:00"
+    },
+    {
+      "id": "2026-12-29-chaebol-chip-marketcap-ko",
+      "date": "2026-12-29",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-29-chaebol-chip-marketcap-ko.html",
+      "published_at": "2026-12-29T08:30:09+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-29T08:30:09+09:00"
+    },
+    {
+      "id": "2026-12-27-chogokin-magical-girl-figure-market-ko",
+      "date": "2026-12-27",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-27-chogokin-magical-girl-figure-market-ko.html",
+      "published_at": "2026-12-27T18:39:48+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-27T18:39:48+09:00"
+    },
+    {
+      "id": "2026-12-25-ztech-hanwha-satellite-jeju-ko",
+      "date": "2026-12-25",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-25-ztech-hanwha-satellite-jeju-ko.html",
+      "published_at": "2026-12-25T17:25:56+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-25T19:36:54+09:00"
+    },
+    {
+      "id": "2026-12-25-sports-kbo-fa-998b-ko",
+      "date": "2026-12-25",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-25-sports-kbo-fa-998b-ko.html",
+      "published_at": "2026-12-25T19:16:18+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-25T19:36:57+09:00"
+    },
+    {
+      "id": "2026-12-25-superrobot-govarian-psycho-armor-ko",
+      "date": "2026-12-25",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-25-superrobot-govarian-psycho-armor-ko.html",
+      "published_at": "2026-12-25T20:04:26+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-25T21:26:16+09:00"
+    },
+    {
+      "id": "2026-12-25-history-inchon-macarthur-5000-to-1-ko",
+      "date": "2026-12-25",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-25-history-inchon-macarthur-5000-to-1-ko.html",
+      "published_at": "2026-12-25T22:19:39+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-25T22:30:42+09:00"
+    },
+    {
+      "id": "2026-12-28-bookz-trend-2027-ko",
+      "date": "2026-12-28",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-28-bookz-trend-2027-ko.html",
+      "published_at": "2026-12-28T15:46:22+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-28T15:46:22+09:00"
+    },
+    {
+      "id": "2026-12-24-life-zard-izumi-sakai-makenaide-ko",
+      "date": "2026-12-24",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-24-life-zard-izumi-sakai-makenaide-ko.html",
+      "published_at": "2026-12-24T22:46:06+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-24T22:46:06+09:00"
+    },
+    {
+      "id": "2026-12-28-history-today-reading-ko",
+      "date": "2026-12-28",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-28-history-today-reading-ko.html",
+      "published_at": "2026-12-28T15:46:22+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-28T15:46:22+09:00"
+    },
+    {
+      "id": "2026-12-24-global-kospi-us-dollar-relative-return-ko",
+      "date": "2026-12-24",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-24-global-kospi-us-dollar-relative-return-ko.html",
+      "published_at": "2026-12-24T20:25:24+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-24T20:25:24+09:00"
+    },
+    {
+      "id": "2026-12-28-diplomacy-cuba-strike-venezuela-oil-ko",
+      "date": "2026-12-28",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-28-diplomacy-cuba-strike-venezuela-oil-ko.html",
+      "published_at": "2026-12-28T22:42:52+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-28T22:42:52+09:00"
+    },
+    {
+      "id": "2026-12-28-factory-industrial-complex-listings-770-ko",
+      "date": "2026-12-28",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-28-factory-industrial-complex-listings-770-ko.html",
+      "published_at": "2026-12-28T08:07:28+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-28T08:07:28+09:00"
+    },
+    {
+      "id": "2026-12-27-opinion-retirement-age-65-ko",
+      "date": "2026-12-27",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-27-opinion-retirement-age-65-ko.html",
+      "published_at": "2026-12-27T12:31:23+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-27T12:31:23+09:00"
+    },
+    {
+      "id": "2026-12-28-opinion-kim-nuri-highway-competition-ko",
+      "date": "2026-12-28",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-28-opinion-kim-nuri-highway-competition-ko.html",
+      "published_at": "2026-12-28T15:48:41+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-28T15:48:41+09:00"
+    },
+    {
+      "id": "2026-12-25-sunday-journal-marriage-cost-intro-ko",
+      "date": "2026-12-25",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-25-sunday-journal-marriage-cost-intro-ko.html",
+      "published_at": "2026-12-25T19:16:18+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-25T19:36:57+09:00"
+    },
+    {
+      "id": "2026-12-28-ztech-hbm-ai-chip-ko",
+      "date": "2026-12-28",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-28-ztech-hbm-ai-chip-ko.html",
+      "published_at": "2026-12-28T13:18:02+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-28T13:18:02+09:00"
+    },
+    {
+      "id": "2026-12-26-ztech-lg-cns-ai-infra-ko",
+      "date": "2026-12-26",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-26-ztech-lg-cns-ai-infra-ko.html",
+      "published_at": "2026-12-26T13:51:05+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-26T13:51:05+09:00"
+    },
+    {
+      "id": "2026-12-28-culture-ideon-ide-judgment-ko",
+      "date": "2026-12-28",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-28-culture-ideon-ide-judgment-ko.html",
+      "published_at": "2026-12-28T13:18:48+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-28T13:18:48+09:00"
+    },
+    {
+      "id": "2026-12-28-trend-obesity-triple-quadruple-ko",
+      "date": "2026-12-28",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-28-trend-obesity-triple-quadruple-ko.html",
+      "published_at": "2026-12-28T09:36:38+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-28T09:36:38+09:00"
+    },
+    {
+      "id": "2026-12-28-history-afghan-hostage-negotiation-ko",
+      "date": "2026-12-28",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-28-history-afghan-hostage-negotiation-ko.html",
+      "published_at": "2026-12-28T16:31:22+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-28T16:31:22+09:00"
+    },
+    {
+      "id": "2026-12-27-culture-yearend-concert-festival-ko",
+      "date": "2026-12-27",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-27-culture-yearend-concert-festival-ko.html",
+      "published_at": "2026-12-27T18:39:48+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-27T18:39:48+09:00"
+    },
+    {
+      "id": "2026-12-27-culture-claymore-organization-island-ko",
+      "date": "2026-12-27",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-27-culture-claymore-organization-island-ko.html",
+      "published_at": "2026-12-27T12:31:31+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-27T12:31:31+09:00"
+    },
+    {
+      "id": "2026-12-26-health-cold-wave-minus13-ko",
+      "date": "2026-12-26",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-26-health-cold-wave-minus13-ko.html",
+      "published_at": "2026-12-26T13:51:05+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-26T13:51:05+09:00"
+    },
+    {
+      "id": "2026-12-24-housing-public-agency-relocation-174-ko",
+      "date": "2026-12-24",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-24-housing-public-agency-relocation-174-ko.html",
+      "published_at": "2026-12-24T19:41:18+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-24T19:41:18+09:00"
+    },
+    {
+      "id": "2026-12-25-global-russia-europe-ppp-donbas-caspian-ko",
+      "date": "2026-12-25",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-25-global-russia-europe-ppp-donbas-caspian-ko.html",
+      "published_at": "2026-12-25T13:27:32+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-25T13:45:07+09:00"
+    },
+    {
+      "id": "2026-12-28-sports-euroleague-greece-tv-rights-ko",
+      "date": "2026-12-28",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-28-sports-euroleague-greece-tv-rights-ko.html",
+      "published_at": "2026-12-28T18:51:32+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-28T18:51:32+09:00"
+    },
+    {
+      "id": "2026-12-25-factory-manufacturing-jobs-robot-density-ko",
+      "date": "2026-12-25",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-25-factory-manufacturing-jobs-robot-density-ko.html",
+      "published_at": "2026-12-25T19:14:10+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-25T19:36:57+09:00"
+    },
+    {
+      "id": "2026-12-21-economy-cargo-driver-day-ko",
+      "date": "2026-12-21",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-21-economy-cargo-driver-day-ko.html",
+      "published_at": "2026-12-21T23:36:19+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-26T01:23:34+09:00"
+    },
+    {
+      "id": "2026-12-25-culture-nutcracker-seoul-ko",
+      "date": "2026-12-25",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-25-culture-nutcracker-seoul-ko.html",
+      "published_at": "2026-12-25T19:16:18+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-25T19:36:57+09:00"
+    },
+    {
+      "id": "2026-12-27-yeouido-diplomacy-korea-japan-shuttle-ko",
+      "date": "2026-12-27",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-27-yeouido-diplomacy-korea-japan-shuttle-ko.html",
+      "published_at": "2026-12-27T12:31:26+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-27T12:31:26+09:00"
+    },
+    {
+      "id": "2026-12-27-opinion-cho-hee-dae-profile-ko",
+      "date": "2026-12-27",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-27-opinion-cho-hee-dae-profile-ko.html",
+      "published_at": "2026-12-27T18:33:25+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-27T18:33:25+09:00"
+    },
+    {
+      "id": "2026-12-23-global-toho-japan-box-office-gateway-ko",
+      "date": "2026-12-23",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-23-global-toho-japan-box-office-gateway-ko.html",
+      "published_at": "2026-12-23T21:22:44+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-23T21:26:35+09:00"
+    },
+    {
+      "id": "2026-12-26-culture-mechander-v-omega-missile-ko",
+      "date": "2026-12-26",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-26-culture-mechander-v-omega-missile-ko.html",
+      "published_at": "2026-12-26T22:04:02+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-26T22:04:02+09:00"
+    },
+    {
+      "id": "2026-12-25-trend-michael-dell-checkcard-ko",
+      "date": "2026-12-25",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-25-trend-michael-dell-checkcard-ko.html",
+      "published_at": "2026-12-25T13:27:53+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-25T14:04:41+09:00"
+    },
+    {
+      "id": "2026-12-28-sunday-journal-trusteeship-family-questions-ko",
+      "date": "2026-12-28",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-28-sunday-journal-trusteeship-family-questions-ko.html",
+      "published_at": "2026-12-28T18:51:32+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-28T18:51:32+09:00"
+    },
+    {
+      "id": "2026-12-28-special-domestic-institutes-2027-outlook-ko",
+      "date": "2026-12-28",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-28-special-domestic-institutes-2027-outlook-ko.html",
+      "published_at": "2026-12-28T07:05:01+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-28T13:18:44+09:00"
+    },
+    {
+      "id": "2026-12-26-history-tokyo-firebombing-1945-ko",
+      "date": "2026-12-26",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-26-history-tokyo-firebombing-1945-ko.html",
+      "published_at": "2026-12-26T15:13:53+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-26T15:13:53+09:00"
+    },
+    {
+      "id": "2026-12-25-superrobot-ultraman-60th-ko",
+      "date": "2026-12-25",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-25-superrobot-ultraman-60th-ko.html",
+      "published_at": "2026-12-25T19:16:18+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-25T19:37:03+09:00"
+    },
+    {
+      "id": "2026-12-28-trend-rafael-reif-mit-education-ko",
+      "date": "2026-12-28",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-28-trend-rafael-reif-mit-education-ko.html",
+      "published_at": "2026-12-28T16:35:18+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-28T16:35:18+09:00"
+    },
+    {
+      "id": "2026-12-24-ztech-ai-agents-wedding-terminator-control-ko",
+      "date": "2026-12-24",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-24-ztech-ai-agents-wedding-terminator-control-ko.html",
+      "published_at": "2026-12-24T22:19:11+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-24T22:19:11+09:00"
+    },
+    {
+      "id": "2026-12-27-chaebol-american-dynasties-top5-ko",
+      "date": "2026-12-27",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-27-chaebol-american-dynasties-top5-ko.html",
+      "published_at": "2026-12-27T20:09:02+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-27T20:09:02+09:00"
+    },
+    {
+      "id": "2026-12-25-global-trump-media-white-house-ballroom-ko",
+      "date": "2026-12-25",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-25-global-trump-media-white-house-ballroom-ko.html",
+      "published_at": "2026-12-25T23:07:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-25T23:14:09+09:00"
+    },
+    {
+      "id": "2026-12-26-economy-kospi-5246-santa-rally-ko",
+      "date": "2026-12-26",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-26-economy-kospi-5246-santa-rally-ko.html",
+      "published_at": "2026-12-26T12:54:07+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-26T12:54:07+09:00"
+    },
+    {
+      "id": "2026-12-25-global-money-ko",
+      "date": "2026-12-25",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-25-global-money-ko.html",
+      "published_at": "2026-12-25T13:27:53+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-25T14:04:41+09:00"
+    },
+    {
+      "id": "2026-12-26-health-gasiogapi-evidence-ko",
+      "date": "2026-12-26",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-26-health-gasiogapi-evidence-ko.html",
+      "published_at": "2026-12-27T01:47:56+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-27T01:47:56+09:00"
+    },
+    {
+      "id": "2026-12-24-sunday-journal-gil-okyun-intro-ko",
+      "date": "2026-12-24",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-24-sunday-journal-gil-okyun-intro-ko.html",
+      "published_at": "2026-12-24T18:35:06+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-24T18:35:06+09:00"
+    },
+    {
+      "id": "2026-12-28-housing-eunma-38-to-29-reconstruction-bill-ko",
+      "date": "2026-12-28",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-28-housing-eunma-38-to-29-reconstruction-bill-ko.html",
+      "published_at": "2026-12-28T21:46:12+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-28T21:46:12+09:00"
+    },
+    {
+      "id": "2026-12-22-economy-wrtn-unicorn-crack-ko",
+      "date": "2026-12-22",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-22-economy-wrtn-unicorn-crack-ko.html",
+      "published_at": "2026-12-22T07:34:36+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-22T22:28:33+09:00"
+    },
+    {
+      "id": "2026-12-27-global-money-k-ship-defense-localization-ko",
+      "date": "2026-12-27",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-27-global-money-k-ship-defense-localization-ko.html",
+      "published_at": "2026-12-27T12:31:26+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-27T12:31:26+09:00"
+    },
+    {
+      "id": "2026-12-26-opinion-sunset-laws-eight-ko",
+      "date": "2026-12-26",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-26-opinion-sunset-laws-eight-ko.html",
+      "published_at": "2026-12-26T00:53:48+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-26T01:02:34+09:00"
+    },
+    {
+      "id": "2026-12-26-books-breakneck-engineering-state-ko",
+      "date": "2026-12-26",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-26-books-breakneck-engineering-state-ko.html",
+      "published_at": "2026-12-26T15:38:24+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-26T15:38:24+09:00"
+    },
+    {
+      "id": "2026-12-27-books-minumsa-publishing-future-ko",
+      "date": "2026-12-27",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-27-books-minumsa-publishing-future-ko.html",
+      "published_at": "2026-12-27T20:35:26+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-27T20:35:26+09:00"
+    },
+    {
+      "id": "2026-12-26-culture-clint-eastwood-korea-ko",
+      "date": "2026-12-26",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-26-culture-clint-eastwood-korea-ko.html",
+      "published_at": "2026-12-27T01:47:56+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-27T01:47:56+09:00"
+    },
+    {
+      "id": "2026-12-26-chaebol-owner-generation-promotion-ko",
+      "date": "2026-12-26",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-26-chaebol-owner-generation-promotion-ko.html",
+      "published_at": "2026-12-26T00:53:48+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-26T01:02:34+09:00"
+    },
+    {
+      "id": "2026-12-27-opinion-sejong-27-institutions-bank-of-korea-ko",
+      "date": "2026-12-27",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-27-opinion-sejong-27-institutions-bank-of-korea-ko.html",
+      "published_at": "2026-12-27T20:52:18+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-27T21:06:16+09:00"
+    },
+    {
+      "id": "2026-12-28-chaebol-samsung-modexus-19trillion-ko",
+      "date": "2026-12-28",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-28-chaebol-samsung-modexus-19trillion-ko.html",
+      "published_at": "2026-12-28T08:07:28+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-28T08:07:28+09:00"
+    },
+    {
+      "id": "2026-12-24-superrobot-gundam-2543-dragonball-ko",
+      "date": "2026-12-24",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-24-superrobot-gundam-2543-dragonball-ko.html",
+      "published_at": "2026-12-24T18:35:06+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-24T18:35:06+09:00"
+    },
+    {
+      "id": "2026-12-28-dopamine-shortform-attention-ko",
+      "date": "2026-12-28",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-28-dopamine-shortform-attention-ko.html",
+      "published_at": "2026-12-28T15:46:22+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-28T15:46:22+09:00"
+    },
+    {
+      "id": "2026-12-28-economy-nps-domestic-equity-cap-268-ko",
+      "date": "2026-12-28",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-28-economy-nps-domestic-equity-cap-268-ko.html",
+      "published_at": "2026-12-28T07:05:01+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-28T07:05:01+09:00"
+    },
+    {
+      "id": "2026-12-27-sports-calculation-winter-transfer-ko",
+      "date": "2026-12-27",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-27-sports-calculation-winter-transfer-ko.html",
+      "published_at": "2026-12-27T18:39:48+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-27T18:39:48+09:00"
+    },
+    {
+      "id": "2026-12-26-education-sky-medical-regional-doctor-ko",
+      "date": "2026-12-26",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-26-education-sky-medical-regional-doctor-ko.html",
+      "published_at": "2026-12-26T21:17:40+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-26T21:17:40+09:00"
+    },
+    {
+      "id": "2026-12-26-culture-combattler-v-garuda-ko",
+      "date": "2026-12-26",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-26-culture-combattler-v-garuda-ko.html",
+      "published_at": "2026-12-26T20:57:05+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-26T21:01:27+09:00"
+    },
+    {
+      "id": "2026-12-24-factory-america-shock-manufacturing-94-ko",
+      "date": "2026-12-24",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-24-factory-america-shock-manufacturing-94-ko.html",
+      "published_at": "2026-12-24T14:35:02+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-24T14:35:02+09:00"
+    },
+    {
+      "id": "2026-12-28-entertainment-musical-ticket-220000-ko",
+      "date": "2026-12-28",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-28-entertainment-musical-ticket-220000-ko.html",
+      "published_at": "2026-12-28T18:51:32+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-28T18:51:32+09:00"
+    },
+    {
+      "id": "2026-12-26-sports-boxing-day-blackout-ko",
+      "date": "2026-12-26",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-26-sports-boxing-day-blackout-ko.html",
+      "published_at": "2026-12-26T20:55:21+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-26T20:55:21+09:00"
+    },
+    {
+      "id": "2026-12-27-economy-kospi-dividend-ex-60point-ko",
+      "date": "2026-12-27",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-27-economy-kospi-dividend-ex-60point-ko.html",
+      "published_at": "2026-12-27T03:31:59+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-27T03:31:59+09:00"
+    },
+    {
+      "id": "2026-12-28-housing-global-real-price-korea-ko",
+      "date": "2026-12-28",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-28-housing-global-real-price-korea-ko.html",
+      "published_at": "2026-12-28T21:51:16+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-28T21:51:16+09:00"
+    },
+    {
+      "id": "2026-12-29-opinion-major-shareholder-tax-ko",
+      "date": "2026-12-29",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-29-opinion-major-shareholder-tax-ko.html",
+      "published_at": "2026-12-29T08:30:09+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-29T08:30:09+09:00"
+    },
+    {
+      "id": "2026-12-27-factory-2027-industry-outlook-ai-factory-ko",
+      "date": "2026-12-27",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-27-factory-2027-industry-outlook-ai-factory-ko.html",
+      "published_at": "2026-12-27T12:31:23+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-27T13:20:05+09:00"
+    },
+    {
+      "id": "2026-12-28-housing-hard-landing-president-line-ko",
+      "date": "2026-12-28",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-28-housing-hard-landing-president-line-ko.html",
+      "published_at": "2026-12-28T21:00:54+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-28T21:00:54+09:00"
+    },
+    {
+      "id": "2026-12-28-special-global-institutes-2027-outlook-ko",
+      "date": "2026-12-28",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-28-special-global-institutes-2027-outlook-ko.html",
+      "published_at": "2026-12-28T07:05:01+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-28T08:56:18+09:00"
+    },
+    {
+      "id": "2026-12-27-chaebol-sk-rebalancing-treasury-cancellation-ko",
+      "date": "2026-12-27",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-27-chaebol-sk-rebalancing-treasury-cancellation-ko.html",
+      "published_at": "2026-12-27T12:31:23+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-27T12:31:23+09:00"
+    },
+    {
+      "id": "2026-12-25-yeouido-diplomacy-us-trade-surplus-ko",
+      "date": "2026-12-25",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-25-yeouido-diplomacy-us-trade-surplus-ko.html",
+      "published_at": "2026-12-25T13:27:53+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-25T13:45:07+09:00"
+    },
+    {
+      "id": "2026-12-27-global-cruise-buffet-economics-ko",
+      "date": "2026-12-27",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-27-global-cruise-buffet-economics-ko.html",
+      "published_at": "2026-12-27T22:51:04+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-28T00:42:06+09:00"
+    },
+    {
+      "id": "2026-12-26-books-highrise-apartment-bill-ko",
+      "date": "2026-12-26",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-26-books-highrise-apartment-bill-ko.html",
+      "published_at": "2026-12-26T16:41:19+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-26T16:41:19+09:00"
+    },
+    {
+      "id": "2026-12-28-opinion-elite-university-formation-ko",
+      "date": "2026-12-28",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-28-opinion-elite-university-formation-ko.html",
+      "published_at": "2026-12-29T00:03:33+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-29T00:03:33+09:00"
     }
   ],
   "release_state": "published_verified",
@@ -9430,11 +10751,11 @@
     "registry_url": "https://insight2u.github.io/macro-research-hub/assets/data/edition-cards-20261129.js?v=1"
   },
   "indexed_totals": {
-    "article_topics": 747,
-    "article_pages": 748,
+    "article_topics": 881,
+    "article_pages": 881,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-25T07:41:51+09:00",
+  "last_content_modified_at": "2026-12-29T08:30:09+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
