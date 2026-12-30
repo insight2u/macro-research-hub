@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-30",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-30T12:18:00+09:00",
+  "updated_at": "2026-12-30T12:25:00+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 25,
@@ -11212,6 +11212,16 @@
       "language": "ko",
       "status": "published",
       "modified_at": "2026-12-30T12:04:00+09:00"
+    },
+    {
+      "id": "2026-12-30-regional-grdp-q3-chungbuk-ulsan-ko",
+      "date": "2026-12-30",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-30-regional-grdp-q3-chungbuk-ulsan-ko.html",
+      "published_at": "2026-12-30T12:25:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-30T12:25:00+09:00"
     }
   ],
   "release_state": "published_verified",
@@ -11227,7 +11237,7 @@
     "article_pages": 902,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-30T12:03:00+09:00",
+  "last_content_modified_at": "2026-12-30T12:25:00+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
@@ -11384,5 +11394,6 @@
     "after_cutoff_extra": 14
   }
 }
+
 
 
