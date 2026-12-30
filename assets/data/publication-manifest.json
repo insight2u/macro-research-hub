@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-30",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-31T07:38:00+09:00",
+  "updated_at": "2026-12-31T08:17:00+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 25,
@@ -11274,6 +11274,176 @@
       "modified_at": "2026-12-31T07:35:42+09:00"
     },
     {
+      "id": "2026-12-31-bookz-project-hail-mary-2026-bestseller-ko",
+      "date": "2026-12-31",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-31-bookz-project-hail-mary-2026-bestseller-ko.html",
+      "published_at": "2026-12-31T08:13:09+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-31T08:13:09+09:00"
+    },
+    {
+      "id": "2026-12-31-chaebol-stock-wealth-year-end-ko",
+      "date": "2026-12-31",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-31-chaebol-stock-wealth-year-end-ko.html",
+      "published_at": "2026-12-31T08:13:09+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-31T08:13:09+09:00"
+    },
+    {
+      "id": "2026-12-31-dopamine-agf-2026-120228-subculture-ko",
+      "date": "2026-12-31",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-31-dopamine-agf-2026-120228-subculture-ko.html",
+      "published_at": "2026-12-31T08:13:09+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-31T08:13:09+09:00"
+    },
+    {
+      "id": "2026-12-31-economy-kospi-5177-year-end-close-ko",
+      "date": "2026-12-31",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-31-economy-kospi-5177-year-end-close-ko.html",
+      "published_at": "2026-12-31T08:09:35+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-31T08:09:35+09:00"
+    },
+    {
+      "id": "2026-12-31-factory-semiconductor-output-inventory-ko",
+      "date": "2026-12-31",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-31-factory-semiconductor-output-inventory-ko.html",
+      "published_at": "2026-12-31T08:13:09+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-31T08:13:09+09:00"
+    },
+    {
+      "id": "2026-12-31-global-us-stocks-fed-minutes-ko",
+      "date": "2026-12-31",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-31-global-us-stocks-fed-minutes-ko.html",
+      "published_at": "2026-12-31T08:13:09+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-31T08:13:09+09:00"
+    },
+    {
+      "id": "2026-12-31-health-integrated-care-113-ko",
+      "date": "2026-12-31",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-31-health-integrated-care-113-ko.html",
+      "published_at": "2026-12-31T08:13:09+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-31T08:13:09+09:00"
+    },
+    {
+      "id": "2026-12-31-history-1991-denuclearization-declaration-dec31-ko",
+      "date": "2026-12-31",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-31-history-1991-denuclearization-declaration-dec31-ko.html",
+      "published_at": "2026-12-31T08:13:09+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-31T08:13:09+09:00"
+    },
+    {
+      "id": "2026-12-31-kleague-ticket-yield-2026-ko",
+      "date": "2026-12-31",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-31-kleague-ticket-yield-2026-ko.html",
+      "published_at": "2026-12-31T08:13:09+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-31T08:13:09+09:00"
+    },
+    {
+      "id": "2026-12-31-life-new-years-eve-cold-bell-ko",
+      "date": "2026-12-31",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-31-life-new-years-eve-cold-bell-ko.html",
+      "published_at": "2026-12-31T08:13:09+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-31T08:13:09+09:00"
+    },
+    {
+      "id": "2026-12-31-mazinger-z-gx105-kakushin-reissue-ko",
+      "date": "2026-12-31",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-31-mazinger-z-gx105-kakushin-reissue-ko.html",
+      "published_at": "2026-12-31T08:13:09+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-31T08:13:09+09:00"
+    },
+    {
+      "id": "2026-12-31-new-rules-january-2027-ko",
+      "date": "2026-12-31",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-31-new-rules-january-2027-ko.html",
+      "published_at": "2026-12-31T08:13:09+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-31T08:13:09+09:00"
+    },
+    {
+      "id": "2026-12-31-opinion-filibuster-180-threshold-ko",
+      "date": "2026-12-31",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-31-opinion-filibuster-180-threshold-ko.html",
+      "published_at": "2026-12-31T08:13:09+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-31T08:13:09+09:00"
+    },
+    {
+      "id": "2026-12-31-politics-sunset-laws-filibuster-ko",
+      "date": "2026-12-31",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-31-politics-sunset-laws-filibuster-ko.html",
+      "published_at": "2026-12-31T08:13:09+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-31T08:13:09+09:00"
+    },
+    {
+      "id": "2026-12-31-seoul-rent-outpaces-sale-november-ko",
+      "date": "2026-12-31",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-31-seoul-rent-outpaces-sale-november-ko.html",
+      "published_at": "2026-12-31T08:13:09+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-31T08:13:09+09:00"
+    },
+    {
+      "id": "2026-12-31-trend-retail-online-62-checkcard-ko",
+      "date": "2026-12-31",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-31-trend-retail-online-62-checkcard-ko.html",
+      "published_at": "2026-12-31T08:13:09+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-31T08:13:09+09:00"
+    },
+    {
+      "id": "2026-12-31-ztech-nvidia-nemotron-2trillion-2027-ko",
+      "date": "2026-12-31",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-31-ztech-nvidia-nemotron-2trillion-2027-ko.html",
+      "published_at": "2026-12-31T08:13:09+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-31T08:13:09+09:00"
+    },
+    {
       "id": "2026-12-30-life-integrated-care-home-113-ko",
       "date": "2026-12-30",
       "url": "https://insight2u.github.io/macro-research-hub/2026-12-30-life-integrated-care-home-113-ko.html",
@@ -11337,7 +11507,7 @@
     "article_pages": 902,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-31T07:38:00+09:00",
+  "last_content_modified_at": "2026-12-31T08:17:00+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
@@ -11494,6 +11664,7 @@
     "after_cutoff_extra": 14
   }
 }
+
 
 
 
