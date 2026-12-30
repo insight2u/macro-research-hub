@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-30T07:50:00+09:00",
+  "updated_at": "2026-12-30T10:46:00+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 25,
@@ -11172,6 +11172,26 @@
       "language": "ko",
       "status": "published",
       "modified_at": "2026-12-30T07:50:00+09:00"
+    },
+    {
+      "id": "2026-12-30-opinion-naver-kakao-ai-agent-missed-chance-ko",
+      "date": "2026-12-30",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-30-opinion-naver-kakao-ai-agent-missed-chance-ko.html",
+      "published_at": "2026-12-30T10:23:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-30T10:23:00+09:00"
+    },
+    {
+      "id": "2026-12-30-housing-highrise-repair-reserve-bomb-ko",
+      "date": "2026-12-30",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-30-housing-highrise-repair-reserve-bomb-ko.html",
+      "published_at": "2026-12-30T10:46:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-30T10:46:00+09:00"
     }
   ],
   "release_state": "published_verified",
@@ -11187,7 +11207,7 @@
     "article_pages": 902,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-29T18:34:19+09:00",
+  "last_content_modified_at": "2026-12-30T10:46:00+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
