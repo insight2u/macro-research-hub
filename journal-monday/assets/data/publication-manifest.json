@@ -1,8 +1,8 @@
 {
  "schema_version": "1.0",
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "timezone": "Asia/Seoul",
- "updated_at": "2026-12-31T07:33:00+09:00",
+ "updated_at": "2027-01-01T07:14:00+09:00",
  "targets": {
   "article_topics": 271,
   "article_topics_published": 205,
@@ -3114,6 +3114,46 @@
    "language": "ko",
    "status": "published",
    "modified_at": "2026-12-31T07:31:00+09:00"
+  },
+  {
+   "id": "2027-01-01-history-euro-launch-1999",
+   "date": "2027-01-01",
+   "url": "https://insight2u.github.io/macro-research-hub/journal-monday/2027-01-01-history-euro-launch-1999.html",
+   "published_at": "2027-01-01T07:14:00+09:00",
+   "channel": "web",
+   "language": "ko",
+   "status": "published",
+   "modified_at": "2027-01-01T07:14:00+09:00"
+  },
+  {
+   "id": "2027-01-01-conspiracy-resolution-8-percent",
+   "date": "2027-01-01",
+   "url": "https://insight2u.github.io/macro-research-hub/journal-monday/2027-01-01-conspiracy-resolution-8-percent.html",
+   "published_at": "2027-01-01T07:14:00+09:00",
+   "channel": "web",
+   "language": "ko",
+   "status": "published",
+   "modified_at": "2027-01-01T07:14:00+09:00"
+  },
+  {
+   "id": "2027-01-01-chaebol-independent-director-electronic-agm",
+   "date": "2027-01-01",
+   "url": "https://insight2u.github.io/macro-research-hub/journal-monday/2027-01-01-chaebol-independent-director-electronic-agm.html",
+   "published_at": "2027-01-01T07:14:00+09:00",
+   "channel": "web",
+   "language": "ko",
+   "status": "published",
+   "modified_at": "2027-01-01T07:14:00+09:00"
+  },
+  {
+   "id": "2027-01-01-satire-effective-date-council",
+   "date": "2027-01-01",
+   "url": "https://insight2u.github.io/macro-research-hub/journal-monday/2027-01-01-satire-effective-date-council.html",
+   "published_at": "2027-01-01T07:14:00+09:00",
+   "channel": "web",
+   "language": "ko",
+   "status": "published",
+   "modified_at": "2027-01-01T07:14:00+09:00"
   }
  ],
  "last_content_modified_at": "2026-12-30T08:01:46+09:00",
