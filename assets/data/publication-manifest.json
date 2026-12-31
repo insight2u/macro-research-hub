@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-31",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-31T09:39:00+09:00",
+  "updated_at": "2026-12-31T10:09:00+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 25,
@@ -11474,6 +11474,26 @@
       "modified_at": "2026-12-31T09:34:56+09:00"
     },
     {
+      "id": "2026-12-31-world-china-distortion-leviathan-ko",
+      "date": "2026-12-31",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-31-world-china-distortion-leviathan-ko.html",
+      "published_at": "2026-12-31T10:02:30+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-31T10:02:30+09:00"
+    },
+    {
+      "id": "2026-12-31-world-venezuela-iran-cuba-oil-blockade-ko",
+      "date": "2026-12-31",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-31-world-venezuela-iran-cuba-oil-blockade-ko.html",
+      "published_at": "2026-12-31T10:06:16+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-31T10:06:16+09:00"
+    },
+    {
       "id": "2026-12-30-life-integrated-care-home-113-ko",
       "date": "2026-12-30",
       "url": "https://insight2u.github.io/macro-research-hub/2026-12-30-life-integrated-care-home-113-ko.html",
@@ -11537,7 +11557,7 @@
     "article_pages": 902,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-31T09:39:00+09:00",
+  "last_content_modified_at": "2026-12-31T10:09:00+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
@@ -11694,6 +11714,7 @@
     "after_cutoff_extra": 14
   }
 }
+
 
 
 
