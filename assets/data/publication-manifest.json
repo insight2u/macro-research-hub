@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-31",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-31T19:10:00+09:00",
+  "updated_at": "2026-12-31T19:27:00+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 26,
@@ -5672,6 +5672,17 @@
       "section": "Today's Bookz (책소개)"
     },
     {
+      "id": "2026-12-14-industry-modooai-service-access-safeguards-ko",
+      "date": "2026-12-14",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-14-industry-modooai-service-access-safeguards-ko.html",
+      "published_at": "2026-12-14T16:21:40+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-16T13:11:28+09:00",
+      "section": "공장장 보고"
+    },
+    {
       "id": "2026-12-15-finance-market-rebound-ko",
       "date": "2026-12-15",
       "url": "https://insight2u.github.io/macro-research-hub/2026-12-15-finance-market-rebound-ko.html",
@@ -5881,6 +5892,17 @@
       "section": "경제 체온계"
     },
     {
+      "id": "2026-12-15-industry-ai-agents-control-ko",
+      "date": "2026-12-15",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-15-industry-ai-agents-control-ko.html",
+      "published_at": "2026-12-15T21:09:30+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-16T13:11:28+09:00",
+      "section": "공장장 보고"
+    },
+    {
       "id": "2026-12-16-opinion-pension-coverage-ko",
       "date": "2026-12-16",
       "url": "https://insight2u.github.io/macro-research-hub/2026-12-16-opinion-pension-coverage-ko.html",
@@ -5945,6 +5967,17 @@
       "status": "published",
       "modified_at": "2026-12-16T13:11:28+09:00",
       "section": "스포츠의 계산대"
+    },
+    {
+      "id": "2026-12-16-industry-ai-assistant-platform-access-ko",
+      "date": "2026-12-16",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-16-industry-ai-assistant-platform-access-ko.html",
+      "published_at": "2026-12-16T08:35:35+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-16T13:11:28+09:00",
+      "section": "공장장 보고"
     },
     {
       "id": "2026-12-16-economy-november-employment-ko",
@@ -7468,6 +7501,21 @@
       "published_at": "2026-12-20T10:43:42+09:00",
       "verified_at": "2026-12-20T10:43:42+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-20-society-graduate-university-governance-audit-ko.html"
+    },
+    {
+      "id": "2026-12-20-industry-agi-ai-agents-korea-market-ko",
+      "date": "2026-12-20",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-20-industry-agi-ai-agents-korea-market-ko.html",
+      "section": "공장장 보고",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "modified_at": "2026-12-20T11:01:45+09:00",
+      "edition": "extra",
+      "publish_bucket": "after_cutoff_extra",
+      "published_at": "2026-12-20T10:43:42+09:00",
+      "verified_at": "2026-12-20T10:43:42+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-20-industry-agi-ai-agents-korea-market-ko.html"
     },
     {
       "id": "2026-12-20-global-japan-yen-wages-household-spending-ko",
@@ -9090,6 +9138,21 @@
       "published_at": "2026-12-24T11:15:05+09:00",
       "verified_at": "2026-12-24T11:15:05+09:00",
       "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-24-opinion-cho-heedae-impeachment-forecast-635-ko.html"
+    },
+    {
+      "id": "2026-12-24-industry-agent-model-tool-benchmark-ko",
+      "date": "2026-12-24",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-24-industry-agent-model-tool-benchmark-ko.html",
+      "section": "공장장 보고",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "modified_at": "2026-12-24T12:24:04+09:00",
+      "edition": "extra",
+      "publish_bucket": "after_cutoff_extra",
+      "published_at": "2026-12-24T12:24:04+09:00",
+      "verified_at": "2026-12-24T12:24:04+09:00",
+      "evidence_url": "https://insight2u.github.io/macro-research-hub/2026-12-24-industry-agent-model-tool-benchmark-ko.html"
     },
     {
       "id": "2026-12-24-health-cold-illness-outdoor-shift-66-ko",
