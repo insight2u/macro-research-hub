@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-31T22:37:00+09:00",
+  "updated_at": "2027-01-01T07:44:00+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 27,
@@ -14,6 +14,50 @@
     "article_pages_prepared": 8
   },
   "items": [
+    {
+      "id": "2027-01-01-morning-briefing",
+      "date": "2027-01-01",
+      "url": "https://insight2u.github.io/macro-research-hub/briefing/2027-01-01.html",
+      "published_at": "2027-01-01T07:41:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "section": "아침 브리핑",
+      "title": "2027년 1월 1일 아침 브리핑 — 서울 아침 영하 14도, 해 뜰 때 체감 영하 23도"
+    },
+    {
+      "id": "2027-01-01-money-euro-cash-25-years-ko",
+      "date": "2027-01-01",
+      "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-money-euro-cash-25-years-ko.html",
+      "published_at": "2027-01-01T07:40:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "section": "돈 벌러 세계속으로",
+      "title": "유로 지폐가 처음 손에 쥐어진 날 — 25년 전 유럽의 도박, 성공이었나"
+    },
+    {
+      "id": "2027-01-01-history-cuban-revolution-1959-ko",
+      "date": "2027-01-01",
+      "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-history-cuban-revolution-1959-ko.html",
+      "published_at": "2027-01-01T07:40:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "section": "역사로 오늘을 읽다",
+      "title": "1959년 1월 1일, 바티스타는 하바나를 버렸다 — 쿠바 혁명 68년의 출발점"
+    },
+    {
+      "id": "2027-01-01-market-kospi-2026-rollercoaster-ko",
+      "date": "2027-01-01",
+      "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-market-kospi-2026-rollercoaster-ko.html",
+      "published_at": "2027-01-01T07:40:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "section": "여의도 한 입·외교 한 접시",
+      "title": "4,214에서 9,114를 거쳐 5,178로 — 2026년 코스피, 상반기 +101%·하반기 −39%"
+    },
     {
       "id": "report-2026-11-29-morning-briefing-ko",
       "date": "2026-11-29",
@@ -11621,7 +11665,7 @@
     "article_pages": 902,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-31T22:37:00+09:00",
+  "last_content_modified_at": "2027-01-01T07:44:00+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
