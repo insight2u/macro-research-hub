@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-31",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-31T13:51:30+09:00",
+  "updated_at": "2026-12-31T16:10:00+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 25,
@@ -11572,6 +11572,17 @@
       "language": "ko",
       "status": "published",
       "modified_at": "2026-12-31T13:51:30+09:00"
+    },
+    {
+      "id": "2026-12-31-trend-ai-ssalmeok-survey-proxy-ko",
+      "date": "2026-12-31",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-31-trend-ai-ssalmeok-survey-proxy-ko.html",
+      "published_at": "2026-12-31T16:10:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "section": "트렌드人체크카드",
+      "title": "하루 50건 응모, 월 3만 원의 계산서 — ‘AI 쌀먹’이 설문 시장을 흔드는 법"
     }
   ],
   "release_state": "published_verified",
