@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-31",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-31T22:35:00+09:00",
+  "updated_at": "2026-12-31T22:37:00+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 26,
-    "article_pages_published": 26,
+    "article_topics_published": 27,
+    "article_pages_published": 27,
     "languages": [
       "ko"
     ],
@@ -11595,6 +11595,17 @@
       "status": "published",
       "section": "돈 벌러 세계속으로",
       "title": "월급은 올랐는데 왜 더 가난해졌나 — 일본 20대 여성의 가계를 흔드는 세 개의 숫자"
+    },
+    {
+      "id": "2026-12-31-economy-outlook-2027-1006-pages-special-ko",
+      "date": "2026-12-31",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-31-economy-outlook-2027-1006-pages-special-ko.html",
+      "published_at": "2026-12-31T22:37:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "section": "특집",
+      "title": "새해 선물로 여는 1,006쪽 — 「2027 경제전망보고서」 완성, 365일 업데이트 시작"
     }
   ],
   "release_state": "published_verified",
@@ -11610,7 +11621,7 @@
     "article_pages": 902,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-31T13:30:00+09:00",
+  "last_content_modified_at": "2026-12-31T22:37:00+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
@@ -11757,8 +11768,8 @@
   "manifest_policy": "Rebuilt from published HTML and content commit times before every checked push; revisions do not count as new articles.",
   "article_topics": 463,
   "article_pages": 463,
-  "article_topics_published": 7,
-  "article_pages_published": 7,
+  "article_topics_published": 8,
+  "article_pages_published": 8,
   "daily_reader_coverage": {
     "date": "2026-12-24",
     "regular": 8,
