@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-31",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-31T11:52:00+09:00",
+  "updated_at": "2026-12-31T12:11:00+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 25,
@@ -11494,6 +11494,16 @@
       "modified_at": "2026-12-31T10:06:16+09:00"
     },
     {
+      "id": "2026-12-31-culture-cowboy-bebop-12-of-26-ko",
+      "date": "2026-12-31",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-31-culture-cowboy-bebop-12-of-26-ko.html",
+      "published_at": "2026-12-31T12:03:24+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "modified_at": "2026-12-31T12:03:24+09:00"
+    },
+    {
       "id": "2026-12-30-life-integrated-care-home-113-ko",
       "date": "2026-12-30",
       "url": "https://insight2u.github.io/macro-research-hub/2026-12-30-life-integrated-care-home-113-ko.html",
@@ -11557,7 +11567,7 @@
     "article_pages": 902,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2026-12-31T10:09:00+09:00",
+  "last_content_modified_at": "2026-12-31T12:11:00+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
@@ -11714,6 +11724,7 @@
     "after_cutoff_extra": 14
   }
 }
+
 
 
 
