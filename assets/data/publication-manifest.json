@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2026-12-31",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-31T16:10:00+09:00",
+  "updated_at": "2026-12-31T19:10:00+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 25,
-    "article_pages_published": 25,
+    "article_topics_published": 26,
+    "article_pages_published": 26,
     "languages": [
       "ko"
     ],
@@ -11510,6 +11510,17 @@
       "status": "published",
       "section": "트렌드人체크카드",
       "title": "하루 50건 응모, 월 3만 원의 계산서 — ‘AI 쌀먹’이 설문 시장을 흔드는 법"
+    },
+    {
+      "id": "2026-12-31-finance-kim-yongbeom-meritz-capital-market-reform-ko",
+      "date": "2026-12-31",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-31-finance-kim-yongbeom-meritz-capital-market-reform-ko.html",
+      "published_at": "2026-12-31T19:10:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "section": "경제 체온계",
+      "title": "대주주 1주와 내 1주는 같은가 — 메리츠 김용범이 자본시장 개혁의 시험대에 선 이유"
     }
   ],
   "release_state": "published_verified",
