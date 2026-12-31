@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2026-12-31",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-31T19:27:00+09:00",
+  "updated_at": "2026-12-31T22:35:00+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 26,
@@ -11584,6 +11584,17 @@
       "status": "published",
       "section": "경제 체온계",
       "title": "대주주 1주와 내 1주는 같은가 — 메리츠 김용범이 자본시장 개혁의 시험대에 선 이유"
+    },
+    {
+      "id": "2026-12-31-global-japan-young-women-minimum-wage-ko",
+      "date": "2026-12-31",
+      "url": "https://insight2u.github.io/macro-research-hub/2026-12-31-global-japan-young-women-minimum-wage-ko.html",
+      "published_at": "2026-12-31T22:35:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published",
+      "section": "돈 벌러 세계속으로",
+      "title": "월급은 올랐는데 왜 더 가난해졌나 — 일본 20대 여성의 가계를 흔드는 세 개의 숫자"
     }
   ],
   "release_state": "published_verified",
