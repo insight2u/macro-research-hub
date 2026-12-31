@@ -21,7 +21,8 @@
       "published_at": "2027-01-01T07:41:00+09:00",
       "channel": "web",
       "language": "ko",
-      "status": "published",
+      "status": "published_verified",
+      "edition": "briefing",
       "section": "아침 브리핑",
       "title": "2027년 1월 1일 아침 브리핑 — 서울 아침 영하 14도, 해 뜰 때 체감 영하 23도"
     },
@@ -32,7 +33,8 @@
       "published_at": "2027-01-01T07:40:00+09:00",
       "channel": "web",
       "language": "ko",
-      "status": "published",
+      "status": "published_verified",
+      "edition": "daily",
       "section": "돈 벌러 세계속으로",
       "title": "유로 지폐가 처음 손에 쥐어진 날 — 25년 전 유럽의 도박, 성공이었나"
     },
@@ -43,7 +45,8 @@
       "published_at": "2027-01-01T07:40:00+09:00",
       "channel": "web",
       "language": "ko",
-      "status": "published",
+      "status": "published_verified",
+      "edition": "daily",
       "section": "역사로 오늘을 읽다",
       "title": "1959년 1월 1일, 바티스타는 하바나를 버렸다 — 쿠바 혁명 68년의 출발점"
     },
@@ -54,7 +57,8 @@
       "published_at": "2027-01-01T07:40:00+09:00",
       "channel": "web",
       "language": "ko",
-      "status": "published",
+      "status": "published_verified",
+      "edition": "daily",
       "section": "여의도 한 입·외교 한 접시",
       "title": "4,214에서 9,114를 거쳐 5,178로 — 2026년 코스피, 상반기 +101%·하반기 −39%"
     },
