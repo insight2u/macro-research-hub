@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="408" viewBox="0 0 1200 408">
+<rect width="1200" height="100%" fill="#172b31"/>
+<text x="60" y="62" font-family="sans-serif" font-size="38" font-weight="700" fill="#f5f2ea">두 개의 버전</text>
+<rect x="60" y="110" width="1080" height="56" rx="10" fill="#f5f2ea"/>
+<text x="84" y="146" font-family="sans-serif" font-size="25" font-weight="700" fill="#172b31">극장판</text>
+<text x="430" y="146" font-family="sans-serif" font-size="24" fill="#34474d">약 110분·행동 중심</text>
+<rect x="60" y="182" width="1080" height="56" rx="10" fill="#f5f2ea"/>
+<text x="84" y="218" font-family="sans-serif" font-size="25" font-weight="700" fill="#172b31">확장판</text>
+<text x="430" y="218" font-family="sans-serif" font-size="24" fill="#34474d">약 133분·관계와 훈련 확장</text>
+<rect x="60" y="254" width="1080" height="56" rx="10" fill="#f5f2ea"/>
+<text x="84" y="290" font-family="sans-serif" font-size="25" font-weight="700" fill="#172b31">논쟁</text>
+<text x="430" y="290" font-family="sans-serif" font-size="24" fill="#34474d">보호인가, 불편한 친밀감인가</text>
+<rect x="60" y="326" width="1080" height="56" rx="10" fill="#f5f2ea"/>
+<text x="84" y="362" font-family="sans-serif" font-size="25" font-weight="700" fill="#172b31">오늘의 기준</text>
+<text x="430" y="362" font-family="sans-serif" font-size="24" fill="#34474d">미성년자 묘사를 다시 묻기</text>
+</svg>

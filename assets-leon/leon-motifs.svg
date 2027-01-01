@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480">
+<rect width="1200" height="100%" fill="#172b31"/>
+<text x="60" y="62" font-family="sans-serif" font-size="38" font-weight="700" fill="#f5f2ea">반복되는 장치</text>
+<rect x="60" y="110" width="1080" height="56" rx="10" fill="#f5f2ea"/>
+<text x="84" y="146" font-family="sans-serif" font-size="25" font-weight="700" fill="#172b31">화분</text>
+<text x="430" y="146" font-family="sans-serif" font-size="24" fill="#34474d">뿌리내리고 싶은 삶</text>
+<rect x="60" y="182" width="1080" height="56" rx="10" fill="#f5f2ea"/>
+<text x="84" y="218" font-family="sans-serif" font-size="25" font-weight="700" fill="#172b31">우유</text>
+<text x="430" y="218" font-family="sans-serif" font-size="24" fill="#34474d">아이 같은 일상</text>
+<rect x="60" y="254" width="1080" height="56" rx="10" fill="#f5f2ea"/>
+<text x="84" y="290" font-family="sans-serif" font-size="25" font-weight="700" fill="#172b31">복도</text>
+<text x="430" y="290" font-family="sans-serif" font-size="24" fill="#34474d">문 하나를 사이에 둔 구원</text>
+<rect x="60" y="326" width="1080" height="56" rx="10" fill="#f5f2ea"/>
+<text x="84" y="362" font-family="sans-serif" font-size="25" font-weight="700" fill="#172b31">음악</text>
+<text x="430" y="362" font-family="sans-serif" font-size="24" fill="#34474d">에릭 세라·스팅 엔딩</text>
+<rect x="60" y="398" width="1080" height="56" rx="10" fill="#f5f2ea"/>
+<text x="84" y="434" font-family="sans-serif" font-size="25" font-weight="700" fill="#172b31">규칙</text>
+<text x="430" y="434" font-family="sans-serif" font-size="24" fill="#34474d">거리 유지와 그 붕괴</text>
+</svg>
