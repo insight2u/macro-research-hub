@@ -40,16 +40,28 @@ python3 prepub_check.py --dir drafts/hub --profile hub --manifest ... --json che
 |---|---|---|
 | E_FORMAT_* | title·description·og·canonical·h1·왜 중요한가·SNS 카피·footer 누락 | 반려 |
 | E_LEN_SHORT | 본문 2,000자(공백 제외) 미달. 브리핑은 1,500자 | 반려 |
-| E_SRC_COUNT | 출처 도메인·기관 2곳 미만 | 반려 |
+| E_SRC_COUNT | 독립 기관 2곳 미만(같은 기관의 다른 도메인·공식 블로그는 1곳으로 셈) | 반려 |
 | E_FORMAT_SRC | 출처·참고 블록 없음 | 반려 |
 | E_IMG_THUMBHOST / E_IMG_SPECIALPATH | thumb.wikimedia.org·Special:FilePath 경로 사용 | 반려 |
-| E_IMG_DEAD | 이미지 404·5xx·무응답 | 반려 |
+| E_IMG_DEAD | 이미지 404·410 | 반려 |
 | E_IMG_NOCAP / E_IMG_NOCRED | figcaption 없음 / 저작자·라이선스·자료 표기 없음 | 반려 |
-| E_LINK_DEAD | 링크 404·410·5xx·무응답 | 반려 |
+| E_LINK_DEAD | 링크 404·410(확정 사망) | 반려 |
 | E_REG_MANIFEST | 발행대장에 이 기사 행 없음 | 반려 |
 | E_DUP_TITLE | 같은 제목이 배치 안에 두 번 | 반려 |
 | E_CHAIR | 공식 직함 밖의 "의장" 표기 | 반려 |
+| W_LINK_UNREACHABLE / W_LINK_5XX / W_IMG_UNREACHABLE | 무응답·5xx(차단·일시 장애) — 브라우저로 재확인 | 경고(사람 판단) |
+| W_SRC_BLOG | 블로그(blog.naver.com 등) 출처 — 기관 출처로 대체 권장 | 경고(사람 판단) |
 | W_SRC_WIKI / W_REG_HOME / W_LINK_BLOCK / W_FORMAT_SNS | 위키 편중, 홈 카드 미확인, 봇 차단(403), 저널·이노베이션 SNS 카피 없음 | 경고(사람 판단) |
+
+## 3-1. 독립 출처 판정 (2027-01-02 보완)
+
+도메인 수가 아니라 **기관 수**로 센다.
+
+- 같은 기관의 다른 도메인은 1곳이다. 예: `kind.krx.co.kr`(한국거래소 공지)와 `blog.naver.com/happy_krx`(한국거래소 공식 블로그)는 한국거래소 1곳.
+- `law.go.kr`·`easylaw.go.kr`는 법제처 1곳, `moj.go.kr`(법무부)는 별개 기관이다.
+- 포털 도메인(`europa.eu`, `un.org`, `oecd.org` 등)은 서브도메인이 기관이다. `ecb.europa.eu`와 `economy-finance.ec.europa.eu`는 다른 기관.
+- 블로그·개인 발행(`blog.naver.com`, `tistory.com`, `brunch.co.kr`, `medium.com`, `blogspot.com`, `velog.io`)은 기관 출처로 세지 않고 `W_SRC_BLOG` 경고만 남긴다.
+- 위키백과·위키미디어·유튜브는 출처 집계에서 뺀다.
 
 ## 4. 승인 기록
 

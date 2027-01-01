@@ -16,13 +16,11 @@ FAILS, WARNS = [], []
 
 REQUIRED = [
     ("E_FORMAT_TITLE", r"<title>[^<]{5,}</title>", "title 태그"),
-    ("E_FORMAT_DESC", r'<meta name="description" content="[^"]{20,}"', "meta description"),
-    ("E_FORMAT_OGT", r'<meta property="og:title" content="[^"]{5,}"', "og:title"),
-    ("E_FORMAT_OGD", r'<meta property="og:description" content="[^"]{10,}"', "og:description"),
+
     ("E_FORMAT_CANON", r'<link rel="canonical" href="https?://[^"]+"', "canonical"),
     ("E_FORMAT_H1", r"<h1>[^<]{5,}</h1>", "h1"),
     ("E_FORMAT_WHY", r'class="[^"]*why-important', "왜 중요한가 블록"),
-    ("E_FORMAT_SNS", r'class="[^"]*sns-copy', "SNS 한 줄 카피"),
+
 
     ("E_FORMAT_FOOT", r"<footer", "footer"),
 ]
@@ -53,17 +51,69 @@ def domain_of(url):
     h = urlparse(url).netloc.lower()
     return h[4:] if h.startswith("www.") else h
 
+# 기관 단위 판정 (2027-01-02 추가): 같은 기관의 다른 도메인을 독립 출처로 세지 않는다.
+BLOG_HOSTS = ("blog.naver.com", "tistory.com", "brunch.co.kr", "medium.com",
+              "blogspot.com", "wordpress.com", "velog.io")
+MULTI_SUFFIX = ("co.kr", "go.kr", "or.kr", "ac.kr", "ne.kr", "re.kr", "pe.kr", "hs.kr", "ms.kr")
+# 기관 하나가 여러 도메인을 쓰는 경우의 대표 이름
+INST_ALIASES = {
+    "easylaw.go.kr": "법제처", "law.go.kr": "법제처",
+    "consumer.go.kr": "한국소비자원", "ccn.go.kr": "한국소비자원", "kca.go.kr": "한국소비자원",
+    "krx.co.kr": "한국거래소",
+    "bok.or.kr": "한국은행",
+    "kosis.kr": "통계청", "kostat.go.kr": "통계청",
+    "moef.go.kr": "기획재정부",
+    "fhwa.dot.gov": "미 연방고속도로청", "dot.gov": "미 교통부",
+    "govinfo.gov": "미 정부출판국", "gpo.gov": "미 정부출판국",
+    "congress.gov": "미 의회",
+}
+
+# 포털 도메인은 서브도메인이 곧 기관이다 (ecb.europa.eu ≠ economy-finance.ec.europa.eu)
+PORTAL_DOMAINS = {"europa.eu", "un.org", "oecd.org", "worldbank.org", "imf.org", "who.int"}
+
+def registrable(host):
+    h = host.lower().split(":")[0]
+    if h.startswith("www."):
+        h = h[4:]
+    parts = h.split(".")
+    if len(parts) >= 3 and ".".join(parts[-2:]) in MULTI_SUFFIX:
+        return ".".join(parts[-3:])
+    return ".".join(parts[-2:]) if len(parts) >= 2 else h
+
+def is_blog(url):
+    h = urlparse(url).netloc.lower()
+    return any(h == b or h.endswith("." + b) for b in BLOG_HOSTS)
+
+def institution_of(url):
+    """(기관키, 블로그여부). 블로그·개인 발행은 기관으로 세지 않는다."""
+    host = urlparse(url).netloc.lower()
+    if is_blog(url):
+        path = urlparse(url).path.strip("/").split("/")[0]
+        return (f"blog:{host}/{path}", True)
+    reg = registrable(host)
+    if reg in PORTAL_DOMAINS:
+        sub = host.replace("www.", "").split(".")[0]
+        return (INST_ALIASES.get(f"{sub}.{reg}", f"{sub}.{reg}"), False)
+    return (INST_ALIASES.get(reg, reg), False)
+
 def check_net(urls, timeout=12):
-    import urllib.request
+    import urllib.request, urllib.parse
     out = {}
+    def fetch(u):
+        safe = urllib.parse.quote(u, safe=":/?#[]@!$&'()*+,;=%~")
+        req = urllib.request.Request(safe, headers={"User-Agent": "Mozilla/5.0 (prepub-check)"}, method="GET")
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            return r.status
     def one(u):
-        try:
-            req = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0 (prepub-check)"}, method="GET")
-            with urllib.request.urlopen(req, timeout=timeout) as r:
-                return u, r.status
-        except Exception as e:
-            code = getattr(e, "code", None)
-            return u, code or 0
+        for attempt in (1, 2):
+            try:
+                return u, fetch(u)
+            except Exception as e:
+                code = getattr(e, "code", None)
+                if code:
+                    return u, code
+                if attempt == 2:
+                    return u, 0
     with ThreadPoolExecutor(max_workers=12) as ex:
         for u, s in ex.map(one, urls):
             out[u] = s
@@ -76,18 +126,35 @@ def check_file(path, manifest, home, net, profile="hub"):
     def F(code, msg): fails.append((code, msg))
     def W(code, msg): warns.append((code, msg))
 
+    metas = re.findall(r"<meta\b[^>]*>", html, re.I)
+    def meta_ok(attr, val, minlen):
+        for m in metas:
+            if re.search(r'%s\s*=\s*"%s"' % (attr, re.escape(val)), m, re.I):
+                c = re.search(r'content\s*=\s*"([^"]*)"', m, re.I)
+                if c and len(c.group(1)) >= minlen:
+                    return True
+        return False
     is_briefing = profile == "briefing" or bool(re.match(r"^\d{4}-\d{2}-\d{2}\.html$", name))
     len_bar = 1500 if is_briefing else 2000
+    if not meta_ok("name", "description", 20):
+        F("E_FORMAT_DESC", "meta description 없음")
+    if not meta_ok("property", "og:title", 5):
+        F("E_FORMAT_OGT", "og:title 없음")
+    if not meta_ok("property", "og:description", 10):
+        F("E_FORMAT_OGD", "og:description 없음")
     for code, pat, label in REQUIRED:
-        if is_briefing and code in ("E_FORMAT_SNS", "E_FORMAT_SRC"):
-            continue
-        if code == "E_FORMAT_SNS" and profile in ("journal", "innovation"):
-            if not re.search(pat, html, re.I):
-                W("W_FORMAT_SNS", "SNS 한 줄 카피 없음(저널·이노베이션 포맷)")
+        if is_briefing and code in ("E_FORMAT_SRC",):
             continue
         if not re.search(pat, html, re.I):
             F(code, f"{label} 없음")
-    if not is_briefing and not source_block(html):
+    has_sns = bool(re.search(r'class="[^"]*sns-copy', html, re.I)) or bool(re.search(r"SNS\s*한\s*줄\s*카피", html))
+    if not has_sns:
+        if profile in ("journal", "innovation") or is_briefing:
+            W("W_FORMAT_SNS", "SNS 한 줄 카피 없음(해당 포맷)")
+        else:
+            F("E_FORMAT_SNS", "SNS 한 줄 카피 없음")
+    inline_refs = bool(re.search(r"\[\d+\][^<]{0,80}<a\s|\[\d+\]", html[-6000:])) and bool(re.search(r'<a\s[^>]*href="https?://', html[-6000:]))
+    if not is_briefing and not source_block(html) and not inline_refs:
         F("E_FORMAT_SRC", "출처·참고 블록 없음(링크 포함)")
 
     prose = text_of(html)
@@ -97,14 +164,30 @@ def check_file(path, manifest, home, net, profile="hub"):
         F("E_LEN_SHORT", f"본문 {n}자(공백 제외) / {n_space}자(공백 포함) — 기준 {len_bar:,}자")
 
     src = source_block(html)
+    if not src:
+        tail = html[-6000:]
+        if re.search(r"\[\d+\]|출처|참고", tail):
+            src = tail
     links = re.findall(r'<a[^>]+href="(https?://[^"]+)"', src)
     doms = {domain_of(u) for u in links}
-    inst = {d for d in doms if "wikipedia.org" not in d and "wikimedia.org" not in d and "youtube.com" not in d}
+    skip = ("wikipedia.org", "wikimedia.org", "youtube.com", "youtu.be", "commons.wikimedia.org")
+    orgs, blogs = set(), set()
+    for u in links:
+        if any(k in domain_of(u) for k in skip):
+            continue
+        key, weak = institution_of(u)
+        (blogs if weak else orgs).add(key)
     need = 1 if is_briefing else 2
-    if not is_briefing and len(doms) < need and len(inst) < need:
-        F("E_SRC_COUNT", f"출처 도메인 {len(doms)}곳(기관 {len(inst)}곳) — 독립 출처 {need}곳 미만")
-    elif len(inst) < 2:
-        W("W_SRC_WIKI", f"출처가 위키 계열에 치우침 (기관 {len(inst)}곳: {sorted(inst)})")
+    if not is_briefing and len(orgs) < need:
+        detail = f"독립 기관 {len(orgs)}곳(도메인 {len(doms)}곳"
+        if blogs:
+            detail += f", 블로그 {len(blogs)}곳은 기관으로 세지 않음"
+        detail += f") — 독립 출처 {need}곳 미만"
+        F("E_SRC_COUNT", detail)
+    elif not is_briefing and blogs:
+        W("W_SRC_BLOG", f"블로그 출처 {len(blogs)}곳 — 기관 출처로 대체 권장")
+    elif not is_briefing and len(orgs) < 2 and not orgs:
+        W("W_SRC_WIKI", "출처가 위키 계열에 치우침")
 
     for bad, code in (("thumb.wikimedia.org", "E_IMG_THUMBHOST"), ("Special:FilePath", "E_IMG_SPECIALPATH")):
         if bad in html:
@@ -156,15 +239,36 @@ def check_file(path, manifest, home, net, profile="hub"):
         for u, st in res.items():
             if st in (403, 429) or 400 <= st < 500 and st not in (404, 410):
                 W("W_LINK_BLOCK", f"봇 차단/제한 응답 {st}: {u}")
-            elif st == 0 or st in (404, 410) or st >= 500:
+            elif st in (404, 410):
                 F("E_LINK_DEAD", f"링크 응답 {st}: {u}")
+            elif st == 0:
+                W("W_LINK_UNREACHABLE", f"응답 없음(시간 초과·차단) — 브라우저로 재확인: {u}")
+            elif st >= 500:
+                W("W_LINK_5XX", f"서버 오류 {st} — 일시 장애 가능: {u}")
     if net and imgs:
-        res = check_net(sorted(set(imgs)))
+        from urllib.parse import urljoin
+        canon_m = re.search(r'<link rel="canonical" href="([^"]+)"', html)
+        base = canon_m.group(1) if canon_m else None
+        targets, unresolved = [], 0
+        for u in imgs:
+            if u.startswith("data:"):
+                continue
+            if u.startswith(("http://", "https://")):
+                targets.append(u)
+            elif base:
+                targets.append(urljoin(base, u))
+            else:
+                unresolved += 1
+        if unresolved:
+            W("W_IMG_RELBASE", f"상대 경로 이미지 {unresolved}개 — canonical 없음, 확인 불가")
+        res = check_net(sorted(set(targets)))
         for u, st in res.items():
             if st in (403, 429):
                 W("W_IMG_BLOCK", f"이미지 봇 차단 {st}: {u}")
-            elif st == 0 or st >= 400:
+            elif st in (404, 410):
                 F("E_IMG_DEAD", f"이미지 응답 {st}: {u}")
+            elif st == 0 or st >= 500:
+                W("W_IMG_UNREACHABLE", f"이미지 응답 {st}: {u}")
 
     return {"file": name, "chars": n, "chars_with_space": n_space, "fails": fails, "warns": warns}
 
