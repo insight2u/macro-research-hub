@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2027-01-01",
   "timezone": "Asia/Seoul",
-  "updated_at": "2027-01-01T19:13:54+09:00",
+  "updated_at": "2027-01-01T22:16:47+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 27,
@@ -14,6 +14,45 @@
     "article_pages_prepared": 8
   },
   "items": [
+        {
+      "id": "2027-01-01-chaebol-treasury-share-cancellation-ko",
+      "date": "2027-01-01",
+      "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-chaebol-treasury-share-cancellation-ko.html",
+      "published_at": "2027-01-01T22:11:21+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "edition": "daily",
+      "section": "재벌집의 도박판",
+      "title": "자사주 소각 의무화 10개월, 기업 금고에는 아직 82.6%가 남았다 — 2027년 9월 시한과 주총 예외의 갈림길",
+      "modified_at": "2027-01-01T22:16:47+09:00"
+    },
+        {
+      "id": "2027-01-01-factory-exports-beyond-semiconductor-ko",
+      "date": "2027-01-01",
+      "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-factory-exports-beyond-semiconductor-ko.html",
+      "published_at": "2027-01-01T22:11:21+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "edition": "daily",
+      "section": "공장장 보고",
+      "title": "수출 1조1,931억 달러의 공장들 — 반도체 44.8% 밖에서 자동차는 줄고 선박·철강은 버텼다",
+      "modified_at": "2027-01-01T22:16:47+09:00"
+    },
+        {
+      "id": "2027-01-01-opinion-export-record-felt-economy-ko",
+      "date": "2027-01-01",
+      "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-opinion-export-record-felt-economy-ko.html",
+      "published_at": "2027-01-01T22:11:21+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "edition": "daily",
+      "section": "네 생각·내 생각·우리 생각",
+      "title": "수출 1조1,931억 달러의 새해 첫날, 왜 지갑은 그 기록을 모르는가",
+      "modified_at": "2027-01-01T22:16:47+09:00"
+    },
         {
       "id": "2027-01-01-autumns-tale-ko",
       "date": "2027-01-01",
@@ -11935,7 +11974,7 @@
     "article_pages": 902,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2027-01-01T19:13:54+09:00",
+  "last_content_modified_at": "2027-01-01T22:16:47+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
