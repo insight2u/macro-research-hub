@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2027-01-01",
   "timezone": "Asia/Seoul",
-  "updated_at": "2027-01-01T07:44:00+09:00",
+  "updated_at": "2027-01-01T11:01:00+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 27,
@@ -14,6 +14,30 @@
     "article_pages_prepared": 8
   },
   "items": [
+    {
+      "id": "2027-01-01-economy-exports-1trillion-semiconductor-half-ko",
+      "date": "2027-01-01",
+      "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-economy-exports-1trillion-semiconductor-half-ko.html",
+      "published_at": "2027-01-01T10:18:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "edition": "daily",
+      "section": "경제 체온계",
+      "title": "1조1,931억 달러의 확인 — 수출 44.8%가 반도체인 나라의 새해 첫 성적표"
+    },
+    {
+      "id": "2027-01-01-trend-ennui-life-roi-checkcard-ko",
+      "date": "2027-01-01",
+      "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-trend-ennui-life-roi-checkcard-ko.html",
+      "published_at": "2027-01-01T10:24:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "edition": "daily",
+      "section": "트렌드人체크카드",
+      "title": "자극은 넘치는데 지갑은 계산한다 — 권태사회·라이프 ROI, 새해 첫날 체크카드"
+    },
     {
       "id": "2027-01-01-morning-briefing",
       "date": "2027-01-01",
@@ -11669,7 +11693,7 @@
     "article_pages": 902,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2027-01-01T07:44:00+09:00",
+  "last_content_modified_at": "2027-01-01T11:01:00+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
@@ -11826,3 +11850,4 @@
     "after_cutoff_extra": 14
   }
 }
+
