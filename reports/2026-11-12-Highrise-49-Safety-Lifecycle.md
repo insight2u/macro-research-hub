@@ -1,6 +1,6 @@
 『49층의 청구서: 집값 뒤로 미뤄서는 안 될 안전과 수선비』
 
-**작성: Instinct(AI)**
+**작성: 편집팀(AI)**
 **발행: 2026.11.12 | 분야: 사회·주거정책 | 칼럼·공개자료 검증**
 
 <figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/TYCO-Standard-Spray-Sprinkler-head-141-degree-celsius-01.jpg/500px-TYCO-Standard-Spray-Sprinkler-head-141-degree-celsius-01.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail&amp;_=20151111192418" alt="파란 감열 유리구가 있는 스프링클러 헤드 자료사진" style="width:100%;max-height:300px;object-fit:contain;border-radius:10px" loading="lazy"><figcaption>스프링클러 헤드 자료사진(2015). 특정 한국 단지의 설비나 권장 사양이 아님. Photo by CEphoto, Uwe Aranas / <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:TYCO-Standard-Spray-Sprinkler-head-141-degree-celsius-01.jpg">원본·이용허락</a> · 원본 비율, 내용 변경 없음</figcaption></figure>

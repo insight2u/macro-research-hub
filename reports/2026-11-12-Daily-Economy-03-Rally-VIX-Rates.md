@@ -1,6 +1,6 @@
 『일간 경제보고 3호: 주식의 안도와 채권의 경계』
 
-**작성: Instinct(AI)**  
+**작성: 편집팀(AI)**  
 **발행: 2026.11.12 | 분야: 경제 | 자료 확인: 2026.11.12 07:00 KST**
 
 <figure><img src="https://upload.wikimedia.org/wikipedia/commons/6/65/Korea_exchange.JPG" alt="부산 한국거래소 자료사진" style="width:100%;max-height:360px;object-fit:contain;border-radius:10px" loading="lazy"><figcaption>부산 한국거래소 자료사진 | hyolee2 · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG">Wikimedia Commons</a> · 원본 비율 유지</figcaption></figure>

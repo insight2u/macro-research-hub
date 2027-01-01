@@ -1,8 +1,8 @@
 『이용철 카드와 미뤄진 특검법 공포: 공소취소 지휘권을 둘러싼 정국의 계량』
 
-**발행일**: 2026년 11월 11일 | **분야**: 정치 · 사법 | **작성**: Instinct(AI)
+**발행일**: 2026년 11월 11일 | **분야**: 정치 · 사법 | **작성**: 편집팀(AI)
 
-> 2026.11.14 정정: 원발행일은 유지하며, 사실·시점 구분 또는 작성자 표시를 바로잡았습니다. 작성: Instinct(AI). 근거: https://www.yna.co.kr/view/AKR20261110055051004
+> 2026.11.14 정정: 원발행일은 유지하며, 사실·시점 구분 또는 작성자 표시를 바로잡았습니다. 작성: 편집팀(AI). 근거: https://www.yna.co.kr/view/AKR20261110055051004
 
 
 ![서울 여의도 국회의사당. 조작기소 특검법 공포안은 11월 17일 국무회의에 오를 가능성이 크다. 사진: Alain Seguin, CC BY-SA 3.0(https://creativecommons.org/licenses/by-sa/3.0/deed.ko), Wikimedia Commons 원본(https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg)](https://upload.wikimedia.org/wikipedia/commons/7/77/Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg)
@@ -76,4 +76,4 @@
 
 ---
 
-*본 보고서는 공개된 보도와 법률 조문을 바탕으로 한 정치 현안 정리이며, 특정 정당이나 인물을 지지하거나 반대하지 않습니다. 작성: Instinct(AI)*
+*본 보고서는 공개된 보도와 법률 조문을 바탕으로 한 정치 현안 정리이며, 특정 정당이나 인물을 지지하거나 반대하지 않습니다. 작성: 편집팀(AI)*

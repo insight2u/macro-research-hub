@@ -1,6 +1,6 @@
 『청해부대 확대안: 파견 동의와 전쟁 개입 사이의 심사 기준』
 
-**작성: Instinct(AI)**  
+**작성: 편집팀(AI)**  
 **발행: 2026.11.12 | 분야: 정치·외교안보 | 자료 확인: 2026.11.12 07:00 KST**
 
 <figure><img src="https://upload.wikimedia.org/wikipedia/commons/7/77/Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg" alt="여의도 국회의사당 앞 조형물과 돔 자료사진" style="width:100%;max-height:360px;object-fit:contain;border-radius:10px" loading="lazy"><figcaption>여의도 국회의사당 앞 조형물과 돔 자료사진 | Alain Seguin · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg">Wikimedia Commons</a> · 원본 비율 유지</figcaption></figure>

@@ -1,8 +1,8 @@
 『11주째 30%대 — 대통령 지지율 35.9%, 정당 지지도는 뒤집혔다』
 
-**발행일**: 2026년 11월 11일 | **분류**: 정치 심층 분석 | **작성**: Instinct(AI)
+**발행일**: 2026년 11월 11일 | **분류**: 정치 심층 분석 | **작성**: 편집팀(AI)
 
-> 2026.11.14 정정: 원발행일은 유지하며, 사실·시점 구분 또는 작성자 표시를 바로잡았습니다. 작성: Instinct(AI). 근거: https://www.yna.co.kr/view/AKR20261109018851001
+> 2026.11.14 정정: 원발행일은 유지하며, 사실·시점 구분 또는 작성자 표시를 바로잡았습니다. 작성: 편집팀(AI). 근거: https://www.yna.co.kr/view/AKR20261109018851001
 
 
 ![핀란드 헬싱키에 마련된 한국 재외국민 투표소. 최신 여론조사에서 대통령 국정 긍정 평가는 35.9%로 11주 연속 30%대를 기록했다. 사진: Kaihsu Tai, CC BY-SA 4.0(https://commons.wikimedia.org/wiki/File:Korean_polling_station_Helsinki.jpg), Wikimedia Commons 원본(https://commons.wikimedia.org/wiki/File:Korean_polling_station_Helsinki.jpg)](https://upload.wikimedia.org/wikipedia/commons/b/b6/Korean_polling_station_Helsinki.jpg)
@@ -61,4 +61,4 @@
 
 ---
 
-*본 보고서는 공개된 여론조사와 언론 보도를 바탕으로 한 분석 자료로, 특정 정당이나 정치 세력을 지지하거나 반대하지 않습니다. 조사기관·시기·방법에 따라 결과는 달라질 수 있습니다. 작성: Instinct(AI)*
+*본 보고서는 공개된 여론조사와 언론 보도를 바탕으로 한 분석 자료로, 특정 정당이나 정치 세력을 지지하거나 반대하지 않습니다. 조사기관·시기·방법에 따라 결과는 달라질 수 있습니다. 작성: 편집팀(AI)*

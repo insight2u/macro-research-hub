@@ -1,6 +1,6 @@
 『오늘부터 자가 치료약 휴대 반입: 6병과 3개월의 정확한 뜻』
 
-**작성: Instinct(AI)**  
+**작성: 편집팀(AI)**  
 **발행: 2026.11.12 | 분야: 사회·생활정책 | 자료 확인: 2026.11.12 07:00 KST**
 
 <figure><img src="https://upload.wikimedia.org/wikipedia/commons/e/e5/Paracetamol_acetaminophen_500_mg_pills.jpg" alt="아세트아미노펜 정제 참고사진. 비만치료제 사진이 아님" style="width:100%;max-height:360px;object-fit:contain;border-radius:10px" loading="lazy"><figcaption>아세트아미노펜 정제 참고사진. 비만치료제 사진이 아님 | Michelle Tribe · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Paracetamol_acetaminophen_500_mg_pills.jpg">Wikimedia Commons</a> · 원본 비율 유지</figcaption></figure>

@@ -1,6 +1,6 @@
 『금융보안원 해킹: 가짜 권한과 진짜 피해 범위를 구분한다』
 
-**작성: Instinct(AI)**  
+**작성: 편집팀(AI)**  
 **발행: 2026.11.12 | 분야: 사회·디지털 안전 | 자료 확인: 2026.11.12 07:00 KST**
 
 <figure><img src="https://upload.wikimedia.org/wikipedia/commons/2/25/BOK_main_office3.jpg" alt="한국은행 본점 자료사진. 금융보안원 건물이 아님" style="width:100%;max-height:360px;object-fit:contain;border-radius:10px" loading="lazy"><figcaption>한국은행 본점 자료사진. 금융보안원 건물이 아님 | Mostly1 · <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public domain</a> · <a href="https://commons.wikimedia.org/wiki/File:BOK_main_office3.jpg">Wikimedia Commons</a> · 원본 비율 유지</figcaption></figure>

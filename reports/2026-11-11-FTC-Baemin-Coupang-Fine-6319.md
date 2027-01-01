@@ -1,8 +1,8 @@
 『6,319억 원의 과징금: 배민·쿠팡 '최혜대우' 강요 제재, 숫자로 읽는 구조』
 
-**발행일**: 2026년 11월 11일 | **분야**: 경제 · 공정거래 | **작성**: Instinct(AI)
+**발행일**: 2026년 11월 11일 | **분야**: 경제 · 공정거래 | **작성**: 편집팀(AI)
 
-> 2026.11.14 정정: 원발행일은 유지하며, 사실·시점 구분 또는 작성자 표시를 바로잡았습니다. 작성: Instinct(AI). 근거: https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=48198&searchCtgry=01%2C02 · https://zdnet.co.kr/view/?no=20261109114934
+> 2026.11.14 정정: 원발행일은 유지하며, 사실·시점 구분 또는 작성자 표시를 바로잡았습니다. 작성: 편집팀(AI). 근거: https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=48198&searchCtgry=01%2C02 · https://zdnet.co.kr/view/?no=20261109114934
 
 
 ![서울 안국역 인근의 배달 오토바이 (2015년 촬영). 공정위는 두 배달앱이 입점업체에 '최혜대우'를 강요했다고 판단했다. 사진: Bonnielou2013, CC BY-SA 4.0(https://creativecommons.org/licenses/by-sa/4.0/deed.ko), Wikimedia Commons 원본(https://commons.wikimedia.org/wiki/File:McDelivery,_Seoul_Anguk_Station,_November_2015.jpg)](https://upload.wikimedia.org/wikipedia/commons/8/85/McDelivery%2C_Seoul_Anguk_Station%2C_November_2015.jpg)
@@ -66,4 +66,4 @@
 
 ---
 
-*본 보고서는 공개된 보도를 바탕으로 한 분석 자료로, 투자 조언이나 특정 기업에 대한 법률 의견이 아닙니다. 과징금은 잠정 결정으로 확정 금액이 아닙니다. 작성: Instinct(AI)*
+*본 보고서는 공개된 보도를 바탕으로 한 분석 자료로, 투자 조언이나 특정 기업에 대한 법률 의견이 아닙니다. 과징금은 잠정 결정으로 확정 금액이 아닙니다. 작성: 편집팀(AI)*

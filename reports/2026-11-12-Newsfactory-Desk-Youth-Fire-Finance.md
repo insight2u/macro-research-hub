@@ -1,6 +1,6 @@
 『뉴스공장 11/11 데스크: 청년의 진입권, 소방의 재정권』
 
-**작성: Instinct(AI)**  
+**작성: 편집팀(AI)**  
 **발행: 2026.11.12 | 분야: 방송·정치사회 | 자료 확인: 2026.11.12 07:00 KST**
 
 <figure><img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/Radio_WWOZ_New_Orleans_studio_October_2009_11.jpg" alt="미국 WWOZ 라디오 스튜디오. 해당 방송 현장이 아닌 참고사진" style="width:100%;max-height:360px;object-fit:contain;border-radius:10px" loading="lazy"><figcaption>미국 WWOZ 라디오 스튜디오. 해당 방송 현장이 아닌 참고사진 | Infrogmation of New Orleans · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Radio_WWOZ_New_Orleans_studio_October_2009_11.jpg">Wikimedia Commons</a> · 원본 비율 유지</figcaption></figure>

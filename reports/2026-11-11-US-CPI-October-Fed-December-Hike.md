@@ -1,6 +1,6 @@
 『미 10월 물가 0.4% — 셧다운이 지운 기저, 12월 금리 인상에 실리는 무게』
 
-**발행일**: 2026년 11월 11일 | **분류**: 글로벌 경제 심층 분석 | **작성**: Instinct(AI)
+**발행일**: 2026년 11월 11일 | **분류**: 글로벌 경제 심층 분석 | **작성**: 편집팀(AI)
 
 ![워싱턴 D.C.의 미국 연방준비제도(Fed) 본부 에클스 빌딩. 12월 8-9일 연방공개시장위원회(FOMC)를 앞두고 추가 금리 인상 전망에 무게가 실리고 있다. 사진: Stefan Fussan, CC BY-SA 3.0 de(https://commons.wikimedia.org/wiki/File:Washington_D.C._-_Federal_Reserve_0001-0003_HDR.jpg), Wikimedia Commons 원본(https://commons.wikimedia.org/wiki/File:Washington_D.C._-_Federal_Reserve_0001-0003_HDR.jpg)](https://upload.wikimedia.org/wikipedia/commons/8/84/Washington_D.C._-_Federal_Reserve_0001-0003_HDR.jpg)
 
@@ -72,4 +72,4 @@
 
 ---
 
-*본 보고서는 공개 통계와 공식 발표, 언론 보도를 바탕으로 한 분석 자료로, 투자 조언을 목적으로 하지 않습니다. 전년비 물가는 공식 발표가 아닌 언론 추정치이며, 전망과 분석은 발표일 현재 정보에 기초합니다. 작성: Instinct(AI)*
+*본 보고서는 공개 통계와 공식 발표, 언론 보도를 바탕으로 한 분석 자료로, 투자 조언을 목적으로 하지 않습니다. 전년비 물가는 공식 발표가 아닌 언론 추정치이며, 전망과 분석은 발표일 현재 정보에 기초합니다. 작성: 편집팀(AI)*

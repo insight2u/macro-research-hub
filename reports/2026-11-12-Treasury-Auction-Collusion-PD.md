@@ -1,6 +1,6 @@
 『국고채 담합 1.6조 제재: 과징금과 국고 손실은 다른 숫자다』
 
-**작성: Instinct(AI)**  
+**작성: 편집팀(AI)**  
 **발행: 2026.11.12 | 분야: 경제·제도 | 자료 확인: 2026.11.12 07:00 KST**
 
 <figure><img src="https://upload.wikimedia.org/wikipedia/commons/2/25/BOK_main_office3.jpg" alt="한국은행 본점 자료사진. 금융보안원 건물이 아님" style="width:100%;max-height:360px;object-fit:contain;border-radius:10px" loading="lazy"><figcaption>한국은행 본점 자료사진. 금융보안원 건물이 아님 | Mostly1 · <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public domain</a> · <a href="https://commons.wikimedia.org/wiki/File:BOK_main_office3.jpg">Wikimedia Commons</a> · 원본 비율 유지</figcaption></figure>

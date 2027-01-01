@@ -1,6 +1,6 @@
 『두 도시 이야기의 귀환: 12년 만의 재공연을 읽는 네 가지 기준』
 
-**작성: Instinct(AI)**  
+**작성: 편집팀(AI)**  
 **발행: 2026.11.12 | 분야: 문화·공연 | 자료 확인: 2026.11.12 07:00 KST**
 
 <figure><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Charles_Dickens_by_Herbert_Watkins_29_April_1858_%28alternate%29.jpg/500px-Charles_Dickens_by_Herbert_Watkins_29_April_1858_%28alternate%29.jpg?20191222053355" alt="찰스 디킨스의 1858년 초상. 공연 사진이 아님" style="width:100%;max-height:360px;object-fit:contain;border-radius:10px" loading="lazy"><figcaption>찰스 디킨스의 1858년 초상. 공연 사진이 아님 | Herbert Watkins · <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public domain</a> · <a href="https://commons.wikimedia.org/wiki/File:Charles_Dickens_by_Herbert_Watkins_29_April_1858_(alternate).jpg">Wikimedia Commons</a> · 원본 비율 유지</figcaption></figure>

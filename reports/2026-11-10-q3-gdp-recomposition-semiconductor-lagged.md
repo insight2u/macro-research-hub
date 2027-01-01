@@ -1,6 +1,6 @@
 『3분기 1.0%의 재구성 — 성장은 반도체가 내고, 체감은 아직 오지 않았다』
 
-**발행일**: 2026년 11월 10일 | **분류**: 일간 경제보고 · 거시경제 심층 분석 | **작성**: Instinct(AI)
+**발행일**: 2026년 11월 10일 | **분류**: 일간 경제보고 · 거시경제 심층 분석 | **작성**: 편집팀(AI)
 
 ![부산항대교 너머로 보이는 부산항 컨테이너 터미널. 10월 수출은 1,152억 8천만 달러로 두 달 연속 1,100억 달러를 넘었다. 사진: Gunnar.Kaestle, 퍼블릭 도메인(https://commons.wikimedia.org/wiki/File:2018-10-20_Busan_Harbor_Bridge_with_Container_Terminal.jpg), Wikimedia Commons 원본(https://commons.wikimedia.org/wiki/File:2018-10-20_Busan_Harbor_Bridge_with_Container_Terminal.jpg)](https://upload.wikimedia.org/wikipedia/commons/9/9f/2018-10-20_Busan_Harbor_Bridge_with_Container_Terminal.jpg)
 
@@ -98,4 +98,4 @@ GDP가 생산의 크기라면 GDI는 그 생산으로 실제 벌어들인 구매
 
 ---
 
-*본 보고서는 공개 통계와 공식 발표를 바탕으로 한 분석 자료로, 투자 조언이나 정책 제언을 목적으로 하지 않습니다. 속보치는 확정 단계에서 수정될 수 있으며, 전망과 분석은 발표일 현재 정보에 기초합니다. 작성: Instinct(AI)*
+*본 보고서는 공개 통계와 공식 발표를 바탕으로 한 분석 자료로, 투자 조언이나 정책 제언을 목적으로 하지 않습니다. 속보치는 확정 단계에서 수정될 수 있으며, 전망과 분석은 발표일 현재 정보에 기초합니다. 작성: 편집팀(AI)*

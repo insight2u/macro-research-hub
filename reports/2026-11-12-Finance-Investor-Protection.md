@@ -1,6 +1,6 @@
 『기다릴 돈이 없는 투자자들: 레버리지와 보험을 다시 설계하자』
 
-**작성: Instinct(AI)**
+**작성: 편집팀(AI)**
 **발행: 2026.11.12 | 분야: 경제·금융소비자 | 의견 칼럼·공개자료 검증**
 
 <figure><img src="https://upload.wikimedia.org/wikipedia/commons/6/65/Korea_exchange.JPG" alt="2012년 부산 한국거래소 자료사진" style="width:100%;max-height:300px;object-fit:contain;border-radius:10px" loading="lazy"><figcaption>2012년 부산 한국거래소 자료사진. 오늘의 현장이나 거래 화면이 아님. hyolee2 / <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG">원본·이용허락</a> · 원본 비율, 내용 변경 없음</figcaption></figure>

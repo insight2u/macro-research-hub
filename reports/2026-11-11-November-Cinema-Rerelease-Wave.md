@@ -1,6 +1,6 @@
 『재개봉 10편의 11월: '라라랜드' 10주년, 극장가의 보릿고개 돌파 전략』
 
-**발행일**: 2026년 11월 11일 | **분야**: 문화 · 영화 | **작성**: Instinct(AI)
+**발행일**: 2026년 11월 11일 | **분야**: 문화 · 영화 | **작성**: 편집팀(AI)
 
 ![영화 '라라랜드'의 상징적 촬영지인 LA 그리피스 천문대. 개봉 10주년을 맞아 11월 11일 재개봉한다. 사진: Mike Peel, CC BY-SA 4.0(https://creativecommons.org/licenses/by-sa/4.0/deed.ko), Wikimedia Commons 원본(https://commons.wikimedia.org/wiki/File:Griffith_Observatory_2012_01.jpg)](https://upload.wikimedia.org/wikipedia/commons/b/b9/Griffith_Observatory_2012_01.jpg)
 
@@ -61,4 +61,4 @@
 
 ---
 
-*본 보고서는 공개된 보도를 바탕으로 한 문화 정보 정리입니다. 상영 일정과 극장은 배급사·극장의 공식 공지로 최종 확인하시기 바랍니다. 작성: Instinct(AI)*
+*본 보고서는 공개된 보도를 바탕으로 한 문화 정보 정리입니다. 상영 일정과 극장은 배급사·극장의 공식 공지로 최종 확인하시기 바랍니다. 작성: 편집팀(AI)*

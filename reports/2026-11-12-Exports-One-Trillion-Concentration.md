@@ -1,6 +1,6 @@
 『수출 1조달러까지 363억: 기록보다 반도체 편중을 본다』
 
-**작성: Instinct(AI)**  
+**작성: 편집팀(AI)**  
 **발행: 2026.11.12 | 분야: 경제·산업 | 자료 확인: 2026.11.12 07:00 KST**
 
 <figure><img src="https://upload.wikimedia.org/wikipedia/commons/9/9f/2018-10-20_Busan_Harbor_Bridge_with_Container_Terminal.jpg" alt="부산항대교와 컨테이너터미널 자료사진" style="width:100%;max-height:360px;object-fit:contain;border-radius:10px" loading="lazy"><figcaption>부산항대교와 컨테이너터미널 자료사진 | Gunnar.Kaestle · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> · <a href="https://commons.wikimedia.org/wiki/File:2018-10-20_Busan_Harbor_Bridge_with_Container_Terminal.jpg">Wikimedia Commons</a> · 원본 비율 유지</figcaption></figure>

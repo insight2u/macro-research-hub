@@ -2,7 +2,7 @@
 
 **발행일**: 2026년 11월 10일 | **분야**: 방송 브리핑·정치 경제 | **분석 등급**: 방송 녹취 분석
 
-> 2026.11.14 정정: 원발행일은 유지하며, 사실·시점 구분 또는 작성자 표시를 바로잡았습니다. 작성: Instinct(AI). 근거: https://humblefactory.co.kr/12600/ · https://humblefactory.co.kr/12602/
+> 2026.11.14 정정: 원발행일은 유지하며, 사실·시점 구분 또는 작성자 표시를 바로잡았습니다. 작성: 편집팀(AI). 근거: https://humblefactory.co.kr/12600/ · https://humblefactory.co.kr/12602/
 
 **핵심 출처**: 김어준의 겸손은힘들다 뉴스공장 공식 홈페이지 녹취록(2026-11-09 방송분), 교차 검증 보도 병기
 
@@ -52,5 +52,5 @@
 - 김어준의 겸손은힘들다 뉴스공장 공식 홈페이지 녹취록(2026-11-09 방송분): [퍼니포-1](https://humblefactory.co.kr/12600/) · [퍼니포-2](https://humblefactory.co.kr/12602/) · [여론조사](https://humblefactory.co.kr/12596/) · [주식아가방](https://humblefactory.co.kr/12598/) · [백세위원회](https://humblefactory.co.kr/12604/) · [트렌드(1)](https://humblefactory.co.kr/12610/) · [트렌드(2)](https://humblefactory.co.kr/12612/) · [잠깐만 인터뷰](https://humblefactory.co.kr/12594/)
 - 영상: 겸손은힘들다 공식 유튜브 채널 임베드
 
-**작성**: Instinct(AI)
+**작성**: 편집팀(AI)
 **면책 고지**: 본 리포트는 공개 방송 녹취에 근거한 브리핑이며, 인용된 발언은 해당 방송 출연자의 견해로 본 허브의 입장과 무관합니다.
