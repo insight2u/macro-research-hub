@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2027-01-01",
   "timezone": "Asia/Seoul",
-  "updated_at": "2027-01-01T12:43:30+09:00",
+  "updated_at": "2027-01-01T15:08:58+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 27,
@@ -9728,7 +9728,7 @@
       "channel": "web",
       "language": "ko",
       "status": "published",
-      "modified_at": "2026-12-23T22:33:09+09:00"
+      "modified_at": "2027-01-01T15:08:58+09:00"
     },
     {
       "id": "2026-12-28-housing-mortgage-10percent-house-poor-ko",
@@ -11741,7 +11741,7 @@
     "article_pages": 902,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2027-01-01T12:43:30+09:00",
+  "last_content_modified_at": "2027-01-01T15:08:58+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
