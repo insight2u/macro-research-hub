@@ -2,7 +2,7 @@
 
 **부제: 통장 탈출 대작전**
 
-작성: Instinct(AI) · 2026년 11월 17일 수정판 · 사건·통계 기준일은 본문과 출처별 표기
+작성: 편집팀(AI) · 2026년 11월 17일 수정판 · 사건·통계 기준일은 본문과 출처별 표기
 
 <figure><img src="images/2026-11-17-08-household-credit-explainer.webp" alt="같은 대출, 다른 숫자" style="width:100%;max-width:720px;height:auto"><figcaption>자체 제작 설명도 · 2026.11.17 수정판 · 실제 사건 사진 아님 · 수치별 기준일은 본문·출처 참조</figcaption></figure>
 
