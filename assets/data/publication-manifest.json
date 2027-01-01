@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2027-01-01",
   "timezone": "Asia/Seoul",
-  "updated_at": "2027-01-01T19:10:20+09:00",
+  "updated_at": "2027-01-01T19:13:54+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 27,
@@ -24,7 +24,8 @@
       "status": "published_verified",
       "edition": "daily",
       "section": "저널 먼데이",
-      "title": "총을 내려놓은 주윤발, 뉴욕의 가을에 서다 — 『가을날의 동화』가 멜로의 고전이 된 이유"
+      "title": "총을 내려놓은 주윤발, 뉴욕의 가을에 서다 — 『가을날의 동화』가 멜로의 고전이 된 이유",
+      "modified_at": "2027-01-01T19:13:54+09:00"
     },
         {
       "id": "2027-01-01-entertainment-yearend-awards-2026-ko",
@@ -49,7 +50,8 @@
       "status": "published_verified",
       "edition": "daily",
       "section": "저널 먼데이 · 특집",
-      "title": "책받침 여신에서 칸과 오스카까지 — 홍콩 여배우 특집"
+      "title": "책받침 여신에서 칸과 오스카까지 — 홍콩 여배우 특집",
+      "modified_at": "2027-01-01T19:13:54+09:00"
     },
         {
       "id": "2027-01-01-hong-kong-cinema-special-ko",
@@ -61,7 +63,8 @@
       "status": "published_verified",
       "edition": "daily",
       "section": "저널 먼데이 · 특집",
-      "title": "바바리코트와 쌍권총, 그리고 유통기한 — 홍콩영화 특집"
+      "title": "바바리코트와 쌍권총, 그리고 유통기한 — 홍콩영화 특집",
+      "modified_at": "2027-01-01T19:13:54+09:00"
     },
         {
       "id": "2027-01-01-housing-cold-heating-cost-voucher-ko",
@@ -86,7 +89,8 @@
       "status": "published_verified",
       "edition": "daily",
       "section": "저널 먼데이",
-      "title": "아득한 바다 저 멀리, 엄마는 왜 아르헨티나에 있었나 — 엄마찾아 삼만리, 마르코의 52주"
+      "title": "아득한 바다 저 멀리, 엄마는 왜 아르헨티나에 있었나 — 엄마찾아 삼만리, 마르코의 52주",
+      "modified_at": "2027-01-01T19:13:54+09:00"
     },
         {
       "id": "2027-01-01-minky-momo-ko",
@@ -98,7 +102,8 @@
       "status": "published_verified",
       "edition": "daily",
       "section": "저널 먼데이",
-      "title": "꿈을 잃은 어른들 앞에 선 열두 살 공주 — 요술공주 밍키, 하늘 모모와 바다 모모의 44년"
+      "title": "꿈을 잃은 어른들 앞에 선 열두 살 공주 — 요술공주 밍키, 하늘 모모와 바다 모모의 44년",
+      "modified_at": "2027-01-01T19:13:54+09:00"
     },
         {
       "id": "2027-01-01-ranma-half-ko",
@@ -110,7 +115,8 @@
       "status": "published_verified",
       "edition": "daily",
       "section": "저널 먼데이",
-      "title": "찬물을 맞으면 여자가 된다 — 그 한 줄이 40년을 버텼다, 타카하시 루미코 『란마 1/2』"
+      "title": "찬물을 맞으면 여자가 된다 — 그 한 줄이 40년을 버텼다, 타카하시 루미코 『란마 1/2』",
+      "modified_at": "2027-01-01T19:13:54+09:00"
     },
         {
       "id": "2027-01-01-sports-afc-asian-cup-2027-saudi-ko",
@@ -149,7 +155,7 @@
       "edition": "daily",
       "section": "저널 먼데이",
       "title": "검열을 피하려 만든 촉수가 장르가 됐다 — 우로츠키동자와 성인 애니메이션의 산업사",
-      "modified_at": "2027-01-01T19:10:20+09:00"
+      "modified_at": "2027-01-01T19:13:54+09:00"
     },
         {
       "id": "2027-01-01-you-are-my-sunshine-ko",
@@ -11929,7 +11935,7 @@
     "article_pages": 902,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2027-01-01T19:10:20+09:00",
+  "last_content_modified_at": "2027-01-01T19:13:54+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
