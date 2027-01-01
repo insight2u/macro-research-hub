@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2027-01-01",
   "timezone": "Asia/Seoul",
-  "updated_at": "2027-01-01T11:01:00+09:00",
+  "updated_at": "2027-01-01T12:41:00+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 27,
@@ -14,6 +14,42 @@
     "article_pages_prepared": 8
   },
   "items": [
+    {
+      "id": "2027-01-01-life-sunrise-cancelled-crowds-ko",
+      "date": "2027-01-01",
+      "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-life-sunrise-cancelled-crowds-ko.html",
+      "published_at": "2027-01-01T12:30:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "edition": "daily",
+      "section": "라이프人정글",
+      "title": "행사는 취소됐는데 사람은 왔다 — 해맞이 취소가 바꾸는 것과 못 바꾸는 것"
+    },
+    {
+      "id": "2027-01-01-health-habit-trajectories-six-years-ko",
+      "date": "2027-01-01",
+      "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-health-habit-trajectories-six-years-ko.html",
+      "published_at": "2027-01-01T12:30:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "edition": "daily",
+      "section": "나 오래 살래!",
+      "title": "새해 결심은 하루, 몸은 6년을 기억한다 — 흡연·음주·활동 궤적과 심뇌혈관 위험"
+    },
+    {
+      "id": "2027-01-01-ztech-ces2027-physical-ai-ko",
+      "date": "2027-01-01",
+      "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-ztech-ces2027-physical-ai-ko.html",
+      "published_at": "2027-01-01T12:30:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "edition": "daily",
+      "section": "마이다스의 Z-Tech",
+      "title": "로봇이 전면에 섰다, 매출은 아직 뒤에 있다 — CES 2027 피지컬 AI와 한국 기업의 자리"
+    },
     {
       "id": "2027-01-01-economy-exports-1trillion-semiconductor-half-ko",
       "date": "2027-01-01",
@@ -11693,7 +11729,7 @@
     "article_pages": 902,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2027-01-01T11:01:00+09:00",
+  "last_content_modified_at": "2027-01-01T12:41:00+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
@@ -11850,4 +11886,5 @@
     "after_cutoff_extra": 14
   }
 }
+
 
