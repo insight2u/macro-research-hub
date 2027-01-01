@@ -63,4 +63,4 @@
 - **AI & 미래기술 (99개)**: arXiv, Hugging Face, Papers with Code, 테크크런치
 
 ---
-*Generated & maintained by Pickle for Instinct Publisher.*
+*Generated & maintained by the editorial team.*

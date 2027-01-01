@@ -566,14 +566,14 @@
 "ar": "نص المقال الكامل",
 "sw": "Makala kamili"
 },
-"작성: Instinct(AI)": {
-"en": "Written by Instinct (AI)",
-"zh": "作者：Instinct(AI)",
-"ja": "執筆：Instinct(AI)",
-"es": "Escrito por Instinct (AI)",
-"ru": "Автор: Instinct (AI)",
-"ar": "بقلم Instinct (AI)",
-"sw": "Imeandikwa na Instinct (AI)"
+"작성: 편집팀(AI)": {
+"en": "Written by the editorial team (AI)",
+"zh": "作者：编辑部(AI)",
+"ja": "執筆：編集部(AI)",
+"es": "Escrito por el equipo editorial (AI)",
+"ru": "Автор: редакция (AI)",
+"ar": "بقلم فريق التحرير (AI)",
+"sw": "Imeandikwa na timu ya uhariri (AI)"
 },
 "당시 발행본: 현재 사실과 다를 수 있음": {
 "en": "Edition as originally published; facts may differ now",
