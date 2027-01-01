@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2027-01-01",
   "timezone": "Asia/Seoul",
-  "updated_at": "2027-01-01T16:03:16+09:00",
+  "updated_at": "2027-01-01T16:36:08+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 27,
@@ -14,7 +14,45 @@
     "article_pages_prepared": 8
   },
   "items": [
+        {
+      "id": "2027-01-01-bookz-good-earth-pearl-buck-ko",
+      "date": "2027-01-01",
+      "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-bookz-good-earth-pearl-buck-ko.html",
+      "published_at": "2027-01-01T15:38:10+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "edition": "daily",
+      "section": "Today's Bookz",
+      "title": "미국에서는 모두의 책, 한국에서는 아직 저작권 안 — 펄 벅 『대지』를 다시 읽는 법",
+      "modified_at": "2027-01-01T16:36:08+09:00"
+    },
     {
+      "id": "2027-01-01-dopamine-public-domain-1931-monsters-ko",
+      "date": "2027-01-01",
+      "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-dopamine-public-domain-1931-monsters-ko.html",
+      "published_at": "2027-01-01T15:38:10+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "edition": "daily",
+      "section": "도파민성애자",
+      "title": "괴물들이 풀려난 새해 첫날 — 드라큘라·프랑켄슈타인·시티 라이트, 95년 만에 모두의 것이 됐다",
+      "modified_at": "2027-01-01T16:36:08+09:00"
+    },
+    {
+      "id": "2027-01-01-superrobot-getter-robo-armageddon-lineage-ko",
+      "date": "2027-01-01",
+      "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-superrobot-getter-robo-armageddon-lineage-ko.html",
+      "published_at": "2027-01-01T16:28:19+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "edition": "daily",
+      "section": "초합금의 변신은 무죄",
+      "title": "세 대가 한 몸이 되는 순간, 세계는 끝나기 시작했다 — 겟타로보에서 진 드래곤까지, 겟타머신 계보"
+    },
+{
       "id": "2027-01-01-superrobot-mazinger-z-korea-three-runs-ko",
       "date": "2027-01-01",
       "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-superrobot-mazinger-z-korea-three-runs-ko.html",
@@ -11742,7 +11780,7 @@
     "article_pages": 902,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2027-01-01T16:03:16+09:00",
+  "last_content_modified_at": "2027-01-01T16:36:08+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
