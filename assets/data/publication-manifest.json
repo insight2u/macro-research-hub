@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2027-01-01",
   "timezone": "Asia/Seoul",
-  "updated_at": "2027-01-01T16:36:08+09:00",
+  "updated_at": "2027-01-01T19:10:20+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 27,
@@ -14,6 +14,155 @@
     "article_pages_prepared": 8
   },
   "items": [
+        {
+      "id": "2027-01-01-autumns-tale-ko",
+      "date": "2027-01-01",
+      "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-autumns-tale-ko.html",
+      "published_at": "2027-01-01T17:35:19+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "edition": "daily",
+      "section": "저널 먼데이",
+      "title": "총을 내려놓은 주윤발, 뉴욕의 가을에 서다 — 『가을날의 동화』가 멜로의 고전이 된 이유"
+    },
+        {
+      "id": "2027-01-01-entertainment-yearend-awards-2026-ko",
+      "date": "2027-01-01",
+      "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-entertainment-yearend-awards-2026-ko.html",
+      "published_at": "2027-01-01T18:56:13+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "edition": "daily",
+      "section": "어울렁더울렁",
+      "title": "대상은 나눠 갖고 시청률은 갈렸다 — 2026 연말 시상식, 지상파가 잃은 것과 지킨 것",
+      "modified_at": "2027-01-01T19:10:20+09:00"
+    },
+        {
+      "id": "2027-01-01-hong-kong-actresses-special-ko",
+      "date": "2027-01-01",
+      "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-hong-kong-actresses-special-ko.html",
+      "published_at": "2027-01-01T17:41:48+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "edition": "daily",
+      "section": "저널 먼데이 · 특집",
+      "title": "책받침 여신에서 칸과 오스카까지 — 홍콩 여배우 특집"
+    },
+        {
+      "id": "2027-01-01-hong-kong-cinema-special-ko",
+      "date": "2027-01-01",
+      "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-hong-kong-cinema-special-ko.html",
+      "published_at": "2027-01-01T18:30:30+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "edition": "daily",
+      "section": "저널 먼데이 · 특집",
+      "title": "바바리코트와 쌍권총, 그리고 유통기한 — 홍콩영화 특집"
+    },
+        {
+      "id": "2027-01-01-housing-cold-heating-cost-voucher-ko",
+      "date": "2027-01-01",
+      "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-housing-cold-heating-cost-voucher-ko.html",
+      "published_at": "2027-01-01T18:56:13+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "edition": "daily",
+      "section": "의식주 솔루션",
+      "title": "영하 14도의 새해 첫날, 난방비는 누가 얼마까지 덜어주나 — 에너지바우처 신청은 어제 끝났고 사용은 5월까지",
+      "modified_at": "2027-01-01T19:10:20+09:00"
+    },
+        {
+      "id": "2027-01-01-marco-mother-ko",
+      "date": "2027-01-01",
+      "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-marco-mother-ko.html",
+      "published_at": "2027-01-01T16:57:37+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "edition": "daily",
+      "section": "저널 먼데이",
+      "title": "아득한 바다 저 멀리, 엄마는 왜 아르헨티나에 있었나 — 엄마찾아 삼만리, 마르코의 52주"
+    },
+        {
+      "id": "2027-01-01-minky-momo-ko",
+      "date": "2027-01-01",
+      "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-minky-momo-ko.html",
+      "published_at": "2027-01-01T16:57:37+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "edition": "daily",
+      "section": "저널 먼데이",
+      "title": "꿈을 잃은 어른들 앞에 선 열두 살 공주 — 요술공주 밍키, 하늘 모모와 바다 모모의 44년"
+    },
+        {
+      "id": "2027-01-01-ranma-half-ko",
+      "date": "2027-01-01",
+      "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-ranma-half-ko.html",
+      "published_at": "2027-01-01T16:57:37+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "edition": "daily",
+      "section": "저널 먼데이",
+      "title": "찬물을 맞으면 여자가 된다 — 그 한 줄이 40년을 버텼다, 타카하시 루미코 『란마 1/2』"
+    },
+        {
+      "id": "2027-01-01-sports-afc-asian-cup-2027-saudi-ko",
+      "date": "2027-01-01",
+      "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-sports-afc-asian-cup-2027-saudi-ko.html",
+      "published_at": "2027-01-01T18:56:13+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "edition": "daily",
+      "section": "스포츠의 계산대",
+      "title": "개막은 1년이 아니라 12월이다 — 사우디 아시안컵 계산서, 한국 E조와 상금·중계·경기장의 돈",
+      "modified_at": "2027-01-01T19:10:20+09:00"
+    },
+        {
+      "id": "2027-01-01-sunday-hong-kong-actresses-industry-ko",
+      "date": "2027-01-01",
+      "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-sunday-hong-kong-actresses-industry-ko.html",
+      "published_at": "2027-01-01T18:56:13+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "edition": "daily",
+      "section": "선데이저널",
+      "title": "여배우의 얼굴 뒤에 있던 산업의 크기 — 홍콩영화는 왜 그토록 컸고, 왜 그토록 빨리 작아졌나",
+      "modified_at": "2027-01-01T19:10:20+09:00"
+    },
+        {
+      "id": "2027-01-01-urotsukidoji-ko",
+      "date": "2027-01-01",
+      "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-urotsukidoji-ko.html",
+      "published_at": "2027-01-01T16:57:37+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "edition": "daily",
+      "section": "저널 먼데이",
+      "title": "검열을 피하려 만든 촉수가 장르가 됐다 — 우로츠키동자와 성인 애니메이션의 산업사",
+      "modified_at": "2027-01-01T19:10:20+09:00"
+    },
+        {
+      "id": "2027-01-01-you-are-my-sunshine-ko",
+      "date": "2027-01-01",
+      "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-you-are-my-sunshine-ko.html",
+      "published_at": "2027-01-01T17:33:02+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "edition": "daily",
+      "section": "저널 먼데이 · 영화리뷰",
+      "title": "펑펑 울었던 그 사랑은 왜 아직도 아프나 — 전도연·황정민 『너는 내 운명』 다시 보기"
+    },
         {
       "id": "2027-01-01-bookz-good-earth-pearl-buck-ko",
       "date": "2027-01-01",
@@ -11780,7 +11929,7 @@
     "article_pages": 902,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2027-01-01T16:36:08+09:00",
+  "last_content_modified_at": "2027-01-01T19:10:20+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
