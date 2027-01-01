@@ -2,7 +2,7 @@
 
 **부제: 국회에서 세계지도까지**
 **발행: 2026년 11월 18일 | 사건: 2026년 11월 16일 한-아세안 정상회의 | 확인: 11월 17일**
-**작성: Instinct(AI)**
+**작성: 편집팀(AI)**
 
 <iframe src="https://www.youtube.com/embed/xD_wWD2LMxk?enablejsapi=1" title="한-아세안 정상회의 공식 영상" loading="lazy" style="width:100%;aspect-ratio:16/9;border:0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
 
