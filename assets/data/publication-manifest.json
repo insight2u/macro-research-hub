@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2027-01-01",
   "timezone": "Asia/Seoul",
-  "updated_at": "2027-01-01T12:41:00+09:00",
+  "updated_at": "2027-01-01T12:43:30+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 27,
@@ -14,6 +14,18 @@
     "article_pages_prepared": 8
   },
   "items": [
+    {
+      "id": "2027-01-01-superrobot-mazinger-z-korea-three-runs-ko",
+      "date": "2027-01-01",
+      "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-superrobot-mazinger-z-korea-three-runs-ko.html",
+      "published_at": "2027-01-01T12:30:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "edition": "daily",
+      "section": "초합금의 변신은 무죄",
+      "title": "재패니움을 코레아늄으로 바꾼 로봇 — 마징가Z, 한국에서 세 번 방영된 기록"
+    },
     {
       "id": "2027-01-01-life-sunrise-cancelled-crowds-ko",
       "date": "2027-01-01",
@@ -11729,7 +11741,7 @@
     "article_pages": 902,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2027-01-01T12:41:00+09:00",
+  "last_content_modified_at": "2027-01-01T12:43:30+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
@@ -11886,5 +11898,6 @@
     "after_cutoff_extra": 14
   }
 }
+
 
 
