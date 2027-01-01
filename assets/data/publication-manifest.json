@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2027-01-01",
   "timezone": "Asia/Seoul",
-  "updated_at": "2027-01-01T15:23:46+09:00",
+  "updated_at": "2027-01-01T16:03:16+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 27,
@@ -36,7 +36,8 @@
       "status": "published_verified",
       "edition": "daily",
       "section": "라이프人정글",
-      "title": "행사는 취소됐는데 사람은 왔다 — 해맞이 취소가 바꾸는 것과 못 바꾸는 것"
+      "title": "행사는 취소됐는데 사람은 왔다 — 해맞이 취소가 바꾸는 것과 못 바꾸는 것",
+      "modified_at": "2027-01-01T16:03:16+09:00"
     },
     {
       "id": "2027-01-01-health-habit-trajectories-six-years-ko",
@@ -11741,7 +11742,7 @@
     "article_pages": 902,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2027-01-01T15:23:46+09:00",
+  "last_content_modified_at": "2027-01-01T16:03:16+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
