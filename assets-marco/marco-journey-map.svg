@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<rect width="1000" height="560" fill="#eef3f0"/>
+<text x="40" y="52" font-size="30" font-weight="700" fill="#172b31">마르코의 여정 — 제노바에서 투쿠만까지</text>
+<text x="40" y="84" font-size="16" fill="#54666b">자체 제작 도표 · 경로는 작품 줄거리의 주요 지점을 개략화한 것으로 실제 항로도가 아님</text>
+<path d="M120 210 C260 150 360 300 520 330 C650 355 760 300 880 190" fill="none" stroke="#086b70" stroke-width="5" stroke-dasharray="12 8"/>
+<g font-size="17" font-weight="700" fill="#172b31" text-anchor="middle">
+<circle cx="120" cy="210" r="16" fill="#a7814d"/><text x="120" y="180">제노바</text><text x="120" y="252" font-size="13" font-weight="400">이탈리아 · 출발</text>
+<circle cx="330" cy="250" r="13" fill="#fff" stroke="#086b70" stroke-width="4"/><text x="330" y="220">대서양 횡단</text><text x="330" y="285" font-size="13" font-weight="400">이민선 3등칸</text>
+<circle cx="520" cy="330" r="16" fill="#a7814d"/><text x="520" y="300">부에노스아이레스</text><text x="520" y="372" font-size="13" font-weight="400">주소 확인 · 엇갈림</text>
+<circle cx="660" cy="335" r="13" fill="#fff" stroke="#086b70" stroke-width="4"/><text x="660" y="305">로사리오</text>
+<circle cx="770" cy="285" r="13" fill="#fff" stroke="#086b70" stroke-width="4"/><text x="770" y="255">코르도바</text>
+<circle cx="880" cy="190" r="18" fill="#b33a3a"/><text x="880" y="155">투쿠만</text><text x="880" y="232" font-size="13" font-weight="400">엄마 안나와 재회</text>
+</g>
+<rect x="40" y="430" width="920" height="86" rx="12" fill="#fff" stroke="#bfc9c9"/>
+<text x="65" y="465" font-size="17" fill="#172b31">바다를 건너는 것으로 끝나지 않는다. 도착한 뒤에도 주소는 바뀌고, 사람은 떠나고, 길은 북쪽으로 이어진다.</text>
+<text x="65" y="495" font-size="15" fill="#54666b">52부작의 답답함은 이 두 번째 거리 — 정보가 닿지 않는 거리 — 에서 만들어진다.</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<rect width="1000" height="560" fill="#f7f5ef"/>
+<text x="40" y="52" font-size="30" font-weight="700" fill="#172b31">한국에서 마르코는 세대를 건너 다시 왔다</text>
+<g font-size="17" fill="#172b31">
+<rect x="40" y="100" width="920" height="72" rx="12" fill="#fff" stroke="#bfc9c9"/><text x="65" y="145"><tspan font-weight="700">1976 TBC</tspan>  일본 방영과 같은 해 한국어 더빙 시작 — 동시대 수입의 속도</text>
+<rect x="40" y="190" width="920" height="72" rx="12" fill="#fff" stroke="#bfc9c9"/><text x="65" y="235"><tspan font-weight="700">KBS2 · 애니원</tspan>  재방영으로 다음 세대의 일요일 기억이 됨</text>
+<rect x="40" y="280" width="920" height="72" rx="12" fill="#fff" stroke="#bfc9c9"/><text x="65" y="325"><tspan font-weight="700">2008 EBS</tspan>  ‘추억의 애니메이션’ 재더빙 — 부모 세대의 재시청</text>
+<rect x="40" y="370" width="920" height="72" rx="12" fill="#172b31"/><text x="65" y="415" fill="#fff"><tspan font-weight="700">2017 대원방송</tspan>  또 한 번의 재더빙 — 마르코의 목소리가 세대마다 바뀐다</text>
+</g>
+<text x="40" y="500" font-size="15" fill="#54666b">자체 제작 도표. 방영 이력은 한국 위키 자료와 EBS 공식 안내를 대조해 정리했다.</text>
+</svg>

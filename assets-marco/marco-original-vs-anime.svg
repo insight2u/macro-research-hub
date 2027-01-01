@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<rect width="1000" height="560" fill="#eef3f0"/>
+<text x="40" y="52" font-size="30" font-weight="700" fill="#172b31">원작 단편과 1976년 애니메이션은 무엇이 다른가</text>
+<rect x="40" y="90" width="440" height="380" rx="14" fill="#fff" stroke="#bfc9c9"/>
+<rect x="520" y="90" width="440" height="380" rx="14" fill="#172b31"/>
+<text x="70" y="135" font-size="22" font-weight="700" fill="#172b31">1886 원작 「아펜니노에서 안데스까지」</text>
+<text x="550" y="135" font-size="22" font-weight="700" fill="#fff">1976 애니메이션 52화</text>
+<g font-size="17" fill="#33474d">
+<text x="70" y="190">· 『쿠오레』의 월례 이야기 한 편</text>
+<text x="70" y="235">· 열세 살 마르코, 처음부터 끝까지 혼자</text>
+<text x="70" y="280">· 편지가 끊긴 이유를 끝내 말하지 않음</text>
+<text x="70" y="325">· 애국·교훈의 틀 안에서 읽히는 이야기</text>
+<text x="70" y="370">· 도착과 수술, 재회가 빠르게 수렴</text>
+</g>
+<g font-size="17" fill="#e8f0ee">
+<text x="550" y="190">· 한 해 동안 매주 이어지는 여정</text>
+<text x="550" y="235">· 원숭이 아메데오와 페피노 일행 추가</text>
+<text x="550" y="280">· 엇갈림과 노동, 만남과 이별을 확장</text>
+<text x="550" y="325">· 애국색을 걷어내고 생활의 현실로</text>
+<text x="550" y="370">· 기다림 자체가 작품의 시간이 됨</text>
+</g>
+<text x="40" y="520" font-size="15" fill="#54666b">자체 제작 도표. 각색의 핵심은 분량을 늘린 것이 아니라, 혼자의 길을 사람들의 길로 바꾼 데 있다.</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" font-family="sans-serif">
+<rect width="1000" height="520" fill="#f7f5ef"/>
+<text x="40" y="52" font-size="30" font-weight="700" fill="#172b31">한 편의 짧은 이야기가 52부작이 되기까지</text>
+<line x1="70" y1="250" x2="930" y2="250" stroke="#086b70" stroke-width="5"/>
+<g text-anchor="middle" font-size="16" fill="#172b31">
+<circle cx="130" cy="250" r="15" fill="#a7814d"/><text x="130" y="205" font-weight="700">1886</text><text x="130" y="300">데 아미치스</text><text x="130" y="325">『쿠오레』</text>
+<circle cx="330" cy="250" r="15" fill="#086b70"/><text x="330" y="205" font-weight="700">1974 하이디</text><text x="330" y="300">다카하타 연출</text><text x="330" y="325">미야자키 레이아웃</text>
+<circle cx="520" cy="250" r="15" fill="#086b70"/><text x="520" y="205" font-weight="700">1975 플란다스의 개</text><text x="520" y="300">세계명작극장</text><text x="520" y="325">닛폰애니메이션 출범기</text>
+<circle cx="710" cy="250" r="18" fill="#b33a3a"/><text x="710" y="200" font-weight="700">1976 엄마찾아 삼만리</text><text x="710" y="300">후지TV 52화</text><text x="710" y="325">한국 TBC 동년 방영</text>
+<circle cx="890" cy="250" r="15" fill="#a7814d"/><text x="890" y="205" font-weight="700">1978 코난</text><text x="890" y="300">미야자키</text><text x="890" y="325">첫 TV 감독</text>
+</g>
+<text x="40" y="430" font-size="16" fill="#54666b">자체 제작 도표. 하이디→플란다스의 개→마르코→미래소년 코난으로 이어지는 1970년대 명작 노선의 한가운데에 이 작품이 있다.</text>
+</svg>
