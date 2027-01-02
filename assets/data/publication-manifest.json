@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2027-01-02",
   "timezone": "Asia/Seoul",
-  "updated_at": "2027-01-02T14:58:32+09:00",
+  "updated_at": "2027-01-02T18:06:00+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 27,
@@ -18,40 +18,40 @@
       "id": "2027-01-02-life-coldwave-checkin-566k-ko",
       "date": "2027-01-02",
       "url": "https://insight2u.github.io/macro-research-hub/2027-01-02-life-coldwave-checkin-566k-ko.html",
-      "published_at": "2027-01-02T14:58:32+09:00",
+      "published_at": "2027-01-02T18:00:00+09:00",
       "channel": "web",
       "language": "ko",
       "status": "published_verified",
       "edition": "daily",
       "section": "라이프人정글",
       "title": "영하 10도 주말, 안부 전화는 누구에게 닿는가 — 56만6천 명과 4,011명 사이",
-      "modified_at": "2027-01-02T14:58:32+09:00"
+      "modified_at": "2027-01-02T18:00:00+09:00"
     },
     {
       "id": "2027-01-02-health-flu-norovirus-winter-ko",
       "date": "2027-01-02",
       "url": "https://insight2u.github.io/macro-research-hub/2027-01-02-health-flu-norovirus-winter-ko.html",
-      "published_at": "2027-01-02T14:58:32+09:00",
+      "published_at": "2027-01-02T18:00:00+09:00",
       "channel": "web",
       "language": "ko",
       "status": "published_verified",
       "edition": "daily",
       "section": "나 오래 살래!",
       "title": "독감은 줄었는데 왜 아직 안심 못 하나 — 41.5명과 노로 289명이 말하는 겨울 건강",
-      "modified_at": "2027-01-02T14:58:32+09:00"
+      "modified_at": "2027-01-02T18:00:00+09:00"
     },
     {
       "id": "2027-01-02-ztech-ai-power-transformer-800v-ko",
       "date": "2027-01-02",
       "url": "https://insight2u.github.io/macro-research-hub/2027-01-02-ztech-ai-power-transformer-800v-ko.html",
-      "published_at": "2027-01-02T14:58:32+09:00",
+      "published_at": "2027-01-02T18:00:00+09:00",
       "channel": "web",
       "language": "ko",
       "status": "published_verified",
       "edition": "daily",
       "section": "마이다스의 Z-Tech",
       "title": "AI의 다음 병목은 칩이 아니라 변압기다 — 수주잔고 38조원과 800V 직류의 시험",
-      "modified_at": "2027-01-02T14:58:32+09:00"
+      "modified_at": "2027-01-02T18:00:00+09:00"
     },
     {
       "id": "2027-01-02-trend-value-consumption-checkcard-ko",
@@ -12143,7 +12143,7 @@
     "article_pages": 902,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2027-01-02T14:22:00+09:00",
+  "last_content_modified_at": "2027-01-02T18:06:00+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
