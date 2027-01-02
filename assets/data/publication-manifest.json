@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2027-01-02",
   "timezone": "Asia/Seoul",
-  "updated_at": "2027-01-02T13:22:19+09:00",
+  "updated_at": "2027-01-02T14:22:00+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 27,
@@ -18,40 +18,40 @@
       "id": "2027-01-02-trend-value-consumption-checkcard-ko",
       "date": "2027-01-02",
       "url": "https://insight2u.github.io/macro-research-hub/2027-01-02-trend-value-consumption-checkcard-ko.html",
-      "published_at": "2027-01-02T13:22:19+09:00",
+      "published_at": "2027-01-02T14:19:00+09:00",
       "channel": "web",
       "language": "ko",
       "status": "published_verified",
       "edition": "daily",
       "section": "트렌드人체크카드",
       "title": "일상은 5,000원 이하, 취향은 249만9,000원 — 2027 소비 양극화를 숫자로 재다",
-      "modified_at": "2027-01-02T13:22:19+09:00"
+      "modified_at": "2027-01-02T14:19:00+09:00"
     },
     {
       "id": "2027-01-02-yeouido-kospi-range-first-trading-ko",
       "date": "2027-01-02",
       "url": "https://insight2u.github.io/macro-research-hub/2027-01-02-yeouido-kospi-range-first-trading-ko.html",
-      "published_at": "2027-01-02T13:22:19+09:00",
+      "published_at": "2027-01-02T14:19:00+09:00",
       "channel": "web",
       "language": "ko",
       "status": "published_verified",
       "edition": "daily",
       "section": "여의도 한 입·외교 한 접시",
       "title": "코스피 전망 4,300과 9,000 사이 — 1월 4일 첫 개장, 세 개의 시험대",
-      "modified_at": "2027-01-02T13:22:19+09:00"
+      "modified_at": "2027-01-02T14:19:00+09:00"
     },
     {
       "id": "2027-01-02-global-eichengreen-diversification-ko",
       "date": "2027-01-02",
       "url": "https://insight2u.github.io/macro-research-hub/2027-01-02-global-eichengreen-diversification-ko.html",
-      "published_at": "2027-01-02T13:22:19+09:00",
+      "published_at": "2027-01-02T14:19:00+09:00",
       "channel": "web",
       "language": "ko",
       "status": "published_verified",
       "edition": "daily",
       "section": "돈 벌러 세계속으로",
       "title": "세계성장 3.0%의 넓은 신뢰구간 — 아이컨그린이 한국 가계에 남긴 분산의 조건",
-      "modified_at": "2027-01-02T13:22:19+09:00"
+      "modified_at": "2027-01-02T14:19:00+09:00"
     },
     {
       "id": "2027-01-02-culture-full-metal-panic-four-studios-ko",
@@ -12104,7 +12104,7 @@
     "article_pages": 902,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2027-01-02T13:22:19+09:00",
+  "last_content_modified_at": "2027-01-02T14:22:00+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
