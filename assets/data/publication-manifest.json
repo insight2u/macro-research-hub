@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "date": "2027-01-02",
   "timezone": "Asia/Seoul",
-  "updated_at": "2027-01-02T18:20:00+09:00",
+  "updated_at": "2027-01-02T18:37:00+09:00",
   "targets": {
     "article_topics_minimum": 10,
-    "article_topics_published": 27,
-    "article_pages_published": 27,
+    "article_topics_published": 31,
+    "article_pages_published": 31,
     "languages": [
       "ko"
     ],
@@ -14,6 +14,58 @@
     "article_pages_prepared": 8
   },
   "items": [
+    {
+      "id": "2027-01-02-superalloy-great-mazinger-ko",
+      "date": "2027-01-02",
+      "url": "https://insight2u.github.io/macro-research-hub/2027-01-02-superalloy-great-mazinger-ko.html",
+      "published_at": "2027-01-02T18:37:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "edition": "daily",
+      "section": "초합금의 변신은 무죄",
+      "title": "형보다 시청률은 높았는데 왜 ‘2인자’로 남았나 — 그레이트 마징가 56화와 초합금의 계보",
+      "modified_at": "2027-01-02T18:37:00+09:00"
+    },
+    {
+      "id": "2027-01-02-culture-korean-cinema-2026-boxoffice-ko",
+      "date": "2027-01-02",
+      "url": "https://insight2u.github.io/macro-research-hub/2027-01-02-culture-korean-cinema-2026-boxoffice-ko.html",
+      "published_at": "2027-01-02T18:37:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "edition": "daily",
+      "section": "어울렁더울렁",
+      "title": "천만 영화 두 편이 만든 반등, 그 아래 허리는 비었다 — 2026년 한국 극장가 결산과 2027년의 분모",
+      "modified_at": "2027-01-02T18:37:00+09:00"
+    },
+    {
+      "id": "2027-01-02-sports-winter-leagues-attendance-money-ko",
+      "date": "2027-01-02",
+      "url": "https://insight2u.github.io/macro-research-hub/2027-01-02-sports-winter-leagues-attendance-money-ko.html",
+      "published_at": "2027-01-02T18:37:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "edition": "daily",
+      "section": "스포츠의 계산대",
+      "title": "겨울 체육관에 166만 명이 왔는데 돈은 왜 모기업에서 오는가 — 프로농구·프로배구 관중과 계산의 분모",
+      "modified_at": "2027-01-02T18:37:00+09:00"
+    },
+    {
+      "id": "2027-01-02-sunday-yearend-tax-settlement-check-ko",
+      "date": "2027-01-02",
+      "url": "https://insight2u.github.io/macro-research-hub/2027-01-02-sunday-yearend-tax-settlement-check-ko.html",
+      "published_at": "2027-01-02T18:37:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "edition": "daily",
+      "section": "선데이저널",
+      "title": "1월 15일 열리는 46종, 화면에 없는 영수증이 환급을 가른다 — 2026년 귀속 연말정산 검증",
+      "modified_at": "2027-01-02T18:37:00+09:00"
+    },
     {
       "id": "2027-01-02-bookz-yes24-new-year-five-books-ko",
       "date": "2027-01-02",
@@ -12169,7 +12221,7 @@
     "article_pages": 902,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2027-01-02T18:20:00+09:00",
+  "last_content_modified_at": "2027-01-02T18:06:00+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
