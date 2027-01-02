@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2027-01-02",
   "timezone": "Asia/Seoul",
-  "updated_at": "2027-01-02T18:15:28+09:00",
+  "updated_at": "2027-01-02T18:20:00+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 27,
@@ -18,27 +18,27 @@
       "id": "2027-01-02-bookz-yes24-new-year-five-books-ko",
       "date": "2027-01-02",
       "url": "https://insight2u.github.io/macro-research-hub/2027-01-02-bookz-yes24-new-year-five-books-ko.html",
-      "published_at": "2027-01-02T18:15:28+09:00",
+      "published_at": "2027-01-02T18:16:00+09:00",
       "channel": "web",
       "language": "ko",
       "status": "published_verified",
       "edition": "daily",
       "section": "Today's Bookz",
       "title": "새해 첫 책 다섯 권, 한 권은 아직 나오지 않았다 — 예스24 PD 추천과 1조8,456억 원의 분모",
-      "modified_at": "2027-01-02T18:15:28+09:00"
+      "modified_at": "2027-01-02T18:16:00+09:00"
     },
     {
       "id": "2027-01-02-history-luna1-1959-moon-miss-ko",
       "date": "2027-01-02",
       "url": "https://insight2u.github.io/macro-research-hub/2027-01-02-history-luna1-1959-moon-miss-ko.html",
-      "published_at": "2027-01-02T18:15:28+09:00",
+      "published_at": "2027-01-02T18:16:00+09:00",
       "channel": "web",
       "language": "ko",
       "status": "published_verified",
       "edition": "daily",
       "section": "역사로 오늘을 읽다",
       "title": "달을 빗나간 ‘꿈’, 태양을 도는 첫 인공물이 되다 — 1959년 1월 2일 루나 1호",
-      "modified_at": "2027-01-02T18:15:28+09:00"
+      "modified_at": "2027-01-02T18:16:00+09:00"
     },
     {
       "id": "2027-01-02-life-coldwave-checkin-566k-ko",
@@ -12169,7 +12169,7 @@
     "article_pages": 902,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2027-01-02T18:06:00+09:00",
+  "last_content_modified_at": "2027-01-02T18:20:00+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
