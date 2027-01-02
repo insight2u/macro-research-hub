@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2027-01-02",
   "timezone": "Asia/Seoul",
-  "updated_at": "2027-01-02T10:36:00+09:00",
+  "updated_at": "2027-01-02T09:37:26+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 27,
@@ -14,10 +14,59 @@
     "article_pages_prepared": 8
   },
   "items": [
-        {"id": "2027-01-02-living-alone-housing-tenure-ko", "date": "2027-01-02", "url": "https://insight2u.github.io/macro-research-hub/2027-01-02-living-alone-housing-tenure-ko.html", "published_at": "2027-01-02T10:05:00+09:00", "channel": "web", "language": "ko", "status": "published_verified", "edition": "daily", "section": "의식주 솔루션(소득 투자)", "title": "1인 가구 36.6% 시대 — 열 집 중 여섯 집은 여전히 세입자다", "modified_at": "2027-01-02T10:36:00+09:00"},
-        {"id": "2027-01-02-economy-thermometer-kiep-world-2027-3-2-ko", "date": "2027-01-02", "url": "https://insight2u.github.io/macro-research-hub/2027-01-02-economy-thermometer-kiep-world-2027-3-2-ko.html", "published_at": "2027-01-02T10:05:00+09:00", "channel": "web", "language": "ko", "status": "published_verified", "edition": "daily", "section": "경제 체온계", "title": "2027년 세계경제 3.2% — 0.1%포인트를 올린 것은 AI 투자, 누른 것은 비용 부담", "modified_at": "2027-01-02T10:36:00+09:00"},
-        {"id": "2027-01-02-leon-film-analysis-ko", "date": "2027-01-02", "url": "https://insight2u.github.io/macro-research-hub/2027-01-02-leon-film-analysis-ko.html", "published_at": "2027-01-02T00:05:00+09:00", "channel": "web", "language": "ko", "status": "published_verified", "edition": "daily", "section": "저널 먼데이 · 특집", "title": "화분을 든 킬러, 문을 두드린 소녀 — 『레옹』, 보호와 이용의 경계가 흔들리는 영화", "modified_at": "2027-01-02T08:00:00+09:00"},
-        {
+    {
+      "id": "2027-01-02-economy-inflation-rates-thermometer-ko",
+      "date": "2027-01-02",
+      "url": "https://insight2u.github.io/macro-research-hub/2027-01-02-economy-inflation-rates-thermometer-ko.html",
+      "published_at": "2027-01-02T09:37:26+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "edition": "daily",
+      "section": "경제 체온계",
+      "title": "성장률 4%와 금리 인상 전망이 함께 온 새해 — 물가 2.9%, 근원 3.0%의 체온",
+      "modified_at": "2027-01-02T09:37:26+09:00"
+    },
+    {
+      "id": "2027-01-02-briefing-ko",
+      "date": "2027-01-02",
+      "url": "https://insight2u.github.io/macro-research-hub/briefing/2027-01-02.html",
+      "published_at": "2027-01-02T09:37:26+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "edition": "daily",
+      "section": "Daily News Briefing",
+      "title": "1월 2일 아침 브리핑 — 서울 -12도 한파와 서해안 눈, 뉴욕증시 나흘 연속 하락으로 맞은 새해",
+      "modified_at": "2027-01-02T09:37:26+09:00"
+    },
+    {
+      "id": "2027-01-02-politics-new-year-address-clash",
+      "date": "2027-01-02",
+      "url": "https://insight2u.github.io/macro-research-hub/journal-monday/2027-01-02-politics-new-year-address-clash.html",
+      "published_at": "2027-01-02T09:37:26+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "edition": "daily",
+      "section": "저널 먼데이 · 정치권 막후",
+      "title": "16분 신년사의 정치적 계산 — ‘K-성장’ 선언과 여야의 첫날 공방",
+      "modified_at": "2027-01-02T09:37:26+09:00"
+    },
+    {
+      "id": "2027-01-02-leon-film-analysis-ko",
+      "date": "2027-01-02",
+      "url": "https://insight2u.github.io/macro-research-hub/2027-01-02-leon-film-analysis-ko.html",
+      "published_at": "2027-01-02T00:05:00+09:00",
+      "channel": "web",
+      "language": "ko",
+      "status": "published_verified",
+      "edition": "daily",
+      "section": "저널 먼데이 · 특집",
+      "title": "화분을 든 킬러, 문을 두드린 소녀 — 『레옹』, 보호와 이용의 경계가 흔들리는 영화",
+      "modified_at": "2027-01-02T08:00:00+09:00"
+    },
+    {
       "id": "2027-01-01-wong-kar-wai-special-ko",
       "date": "2027-01-01",
       "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-wong-kar-wai-special-ko.html",
@@ -30,7 +79,7 @@
       "title": "유통기한을 사랑한 남자 — 왕가위 감독 특집",
       "modified_at": "2027-01-01T23:05:43+09:00"
     },
-        {
+    {
       "id": "2027-01-01-chaebol-treasury-share-cancellation-ko",
       "date": "2027-01-01",
       "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-chaebol-treasury-share-cancellation-ko.html",
@@ -43,7 +92,7 @@
       "title": "자사주 소각 의무화 10개월, 기업 금고에는 아직 82.6%가 남았다 — 2027년 9월 시한과 주총 예외의 갈림길",
       "modified_at": "2027-01-01T22:16:47+09:00"
     },
-        {
+    {
       "id": "2027-01-01-factory-exports-beyond-semiconductor-ko",
       "date": "2027-01-01",
       "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-factory-exports-beyond-semiconductor-ko.html",
@@ -56,7 +105,7 @@
       "title": "수출 1조1,931억 달러의 공장들 — 반도체 44.8% 밖에서 자동차는 줄고 선박·철강은 버텼다",
       "modified_at": "2027-01-01T22:16:47+09:00"
     },
-        {
+    {
       "id": "2027-01-01-opinion-export-record-felt-economy-ko",
       "date": "2027-01-01",
       "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-opinion-export-record-felt-economy-ko.html",
@@ -69,7 +118,7 @@
       "title": "수출 1조1,931억 달러의 새해 첫날, 왜 지갑은 그 기록을 모르는가",
       "modified_at": "2027-01-01T22:16:47+09:00"
     },
-        {
+    {
       "id": "2027-01-01-autumns-tale-ko",
       "date": "2027-01-01",
       "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-autumns-tale-ko.html",
@@ -82,7 +131,7 @@
       "title": "총을 내려놓은 주윤발, 뉴욕의 가을에 서다 — 『가을날의 동화』가 멜로의 고전이 된 이유",
       "modified_at": "2027-01-01T19:13:54+09:00"
     },
-        {
+    {
       "id": "2027-01-01-entertainment-yearend-awards-2026-ko",
       "date": "2027-01-01",
       "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-entertainment-yearend-awards-2026-ko.html",
@@ -95,7 +144,7 @@
       "title": "대상은 나눠 갖고 시청률은 갈렸다 — 2026 연말 시상식, 지상파가 잃은 것과 지킨 것",
       "modified_at": "2027-01-01T23:11:06+09:00"
     },
-        {
+    {
       "id": "2027-01-01-hong-kong-actresses-special-ko",
       "date": "2027-01-01",
       "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-hong-kong-actresses-special-ko.html",
@@ -108,7 +157,7 @@
       "title": "책받침 여신에서 칸과 오스카까지 — 홍콩 여배우 특집",
       "modified_at": "2027-01-01T19:13:54+09:00"
     },
-        {
+    {
       "id": "2027-01-01-hong-kong-cinema-special-ko",
       "date": "2027-01-01",
       "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-hong-kong-cinema-special-ko.html",
@@ -121,7 +170,7 @@
       "title": "바바리코트와 쌍권총, 그리고 유통기한 — 홍콩영화 특집",
       "modified_at": "2027-01-01T19:13:54+09:00"
     },
-        {
+    {
       "id": "2027-01-01-housing-cold-heating-cost-voucher-ko",
       "date": "2027-01-01",
       "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-housing-cold-heating-cost-voucher-ko.html",
@@ -134,7 +183,7 @@
       "title": "영하 14도의 새해 첫날, 난방비는 누가 얼마까지 덜어주나 — 에너지바우처 신청은 어제 끝났고 사용은 5월까지",
       "modified_at": "2027-01-01T19:10:20+09:00"
     },
-        {
+    {
       "id": "2027-01-01-marco-mother-ko",
       "date": "2027-01-01",
       "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-marco-mother-ko.html",
@@ -147,7 +196,7 @@
       "title": "아득한 바다 저 멀리, 엄마는 왜 아르헨티나에 있었나 — 엄마찾아 삼만리, 마르코의 52주",
       "modified_at": "2027-01-01T19:13:54+09:00"
     },
-        {
+    {
       "id": "2027-01-01-minky-momo-ko",
       "date": "2027-01-01",
       "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-minky-momo-ko.html",
@@ -160,7 +209,7 @@
       "title": "꿈을 잃은 어른들 앞에 선 열두 살 공주 — 요술공주 밍키, 하늘 모모와 바다 모모의 44년",
       "modified_at": "2027-01-01T19:13:54+09:00"
     },
-        {
+    {
       "id": "2027-01-01-ranma-half-ko",
       "date": "2027-01-01",
       "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-ranma-half-ko.html",
@@ -173,7 +222,7 @@
       "title": "찬물을 맞으면 여자가 된다 — 그 한 줄이 40년을 버텼다, 타카하시 루미코 『란마 1/2』",
       "modified_at": "2027-01-01T19:13:54+09:00"
     },
-        {
+    {
       "id": "2027-01-01-sports-afc-asian-cup-2027-saudi-ko",
       "date": "2027-01-01",
       "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-sports-afc-asian-cup-2027-saudi-ko.html",
@@ -186,7 +235,7 @@
       "title": "개막은 1년이 아니라 12월이다 — 사우디 아시안컵 계산서, 한국 E조와 상금·중계·경기장의 돈",
       "modified_at": "2027-01-01T19:10:20+09:00"
     },
-        {
+    {
       "id": "2027-01-01-sunday-hong-kong-actresses-industry-ko",
       "date": "2027-01-01",
       "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-sunday-hong-kong-actresses-industry-ko.html",
@@ -199,7 +248,7 @@
       "title": "여배우의 얼굴 뒤에 있던 산업의 크기 — 홍콩영화는 왜 그토록 컸고, 왜 그토록 빨리 작아졌나",
       "modified_at": "2027-01-01T19:10:20+09:00"
     },
-        {
+    {
       "id": "2027-01-01-urotsukidoji-ko",
       "date": "2027-01-01",
       "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-urotsukidoji-ko.html",
@@ -212,7 +261,7 @@
       "title": "검열을 피하려 만든 촉수가 장르가 됐다 — 우로츠키동자와 성인 애니메이션의 산업사",
       "modified_at": "2027-01-01T19:13:54+09:00"
     },
-        {
+    {
       "id": "2027-01-01-you-are-my-sunshine-ko",
       "date": "2027-01-01",
       "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-you-are-my-sunshine-ko.html",
@@ -224,7 +273,7 @@
       "section": "저널 먼데이 · 영화리뷰",
       "title": "펑펑 울었던 그 사랑은 왜 아직도 아프나 — 전도연·황정민 『너는 내 운명』 다시 보기"
     },
-        {
+    {
       "id": "2027-01-01-bookz-good-earth-pearl-buck-ko",
       "date": "2027-01-01",
       "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-bookz-good-earth-pearl-buck-ko.html",
@@ -262,7 +311,7 @@
       "section": "초합금의 변신은 무죄",
       "title": "세 대가 한 몸이 되는 순간, 세계는 끝나기 시작했다 — 겟타로보에서 진 드래곤까지, 겟타머신 계보"
     },
-{
+    {
       "id": "2027-01-01-superrobot-mazinger-z-korea-three-runs-ko",
       "date": "2027-01-01",
       "url": "https://insight2u.github.io/macro-research-hub/2027-01-01-superrobot-mazinger-z-korea-three-runs-ko.html",
@@ -11990,7 +12039,7 @@
     "article_pages": 902,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2027-01-02T10:36:00+09:00",
+  "last_content_modified_at": "2027-01-02T08:00:00+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
@@ -12147,6 +12196,3 @@
     "after_cutoff_extra": 14
   }
 }
-
-
-
