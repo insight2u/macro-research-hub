@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "date": "2027-01-02",
   "timezone": "Asia/Seoul",
-  "updated_at": "2027-01-02T08:00:00+09:00",
+  "updated_at": "2027-01-02T10:05:00+09:00",
   "targets": {
     "article_topics_minimum": 10,
     "article_topics_published": 27,
@@ -14,6 +14,8 @@
     "article_pages_prepared": 8
   },
   "items": [
+        {"id": "2027-01-02-living-alone-housing-tenure-ko", "date": "2027-01-02", "url": "https://insight2u.github.io/macro-research-hub/2027-01-02-living-alone-housing-tenure-ko.html", "published_at": "2027-01-02T10:05:00+09:00", "channel": "web", "language": "ko", "status": "published_verified", "edition": "daily", "section": "의식주 솔루션(소득 투자)", "title": "1인 가구 36.6% 시대 — 열 집 중 여섯 집은 여전히 세입자다", "modified_at": "2027-01-02T10:05:00+09:00"},
+        {"id": "2027-01-02-economy-thermometer-kiep-world-2027-3-2-ko", "date": "2027-01-02", "url": "https://insight2u.github.io/macro-research-hub/2027-01-02-economy-thermometer-kiep-world-2027-3-2-ko.html", "published_at": "2027-01-02T10:05:00+09:00", "channel": "web", "language": "ko", "status": "published_verified", "edition": "daily", "section": "경제 체온계", "title": "2027년 세계경제 3.2% — 0.1%포인트를 올린 것은 AI 투자, 누른 것은 비용 부담", "modified_at": "2027-01-02T10:05:00+09:00"},
         {"id": "2027-01-02-leon-film-analysis-ko", "date": "2027-01-02", "url": "https://insight2u.github.io/macro-research-hub/2027-01-02-leon-film-analysis-ko.html", "published_at": "2027-01-02T00:05:00+09:00", "channel": "web", "language": "ko", "status": "published_verified", "edition": "daily", "section": "저널 먼데이 · 특집", "title": "화분을 든 킬러, 문을 두드린 소녀 — 『레옹』, 보호와 이용의 경계가 흔들리는 영화", "modified_at": "2027-01-02T08:00:00+09:00"},
         {
       "id": "2027-01-01-wong-kar-wai-special-ko",
@@ -11988,7 +11990,7 @@
     "article_pages": 902,
     "scope": "existing manifest plus article HTML with publication metadata"
   },
-  "last_content_modified_at": "2027-01-02T08:00:00+09:00",
+  "last_content_modified_at": "2027-01-02T10:05:00+09:00",
   "revision_history": [
     {
       "modified_at": "2026-11-29T23:49:20+09:00",
